@@ -100,7 +100,7 @@ export function LandingPage() {
                   className="h-4 w-4 text-[var(--accent-gold-ink)]"
                   aria-hidden="true"
                 />
-                Jelajahi Ekosistem
+                Telusuri Ruang Tumbuh
               </Link>
               <Link
                 href="/tentang"
@@ -159,9 +159,9 @@ export function LandingPage() {
               Mengapa Teras Makna Hadir?
             </h2>
             <p className="mt-4 max-w-[60ch] text-base leading-relaxed text-[var(--text-secondary)]">
-              Kita hidup di dunia yang penuh informasi dan standar keberhasilan,
-              namun banyak pertanyaan paling mendasar jarang mendapat ruang yang
-              aman untuk dijawab.
+              Kita hidup di tengah riuh kabar dan tolok ukur keberhasilan, namun
+              pertanyaan paling jujur dalam hati justru jarang mendapat beranda
+              yang aman untuk diutarakan.
             </p>
           </Reveal>
 
@@ -226,15 +226,16 @@ export function LandingPage() {
           <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
             <Reveal className="max-w-2xl">
               <span className="font-sans text-xs font-semibold uppercase tracking-[0.16em] text-[var(--accent-gold-ink)]">
-                03 · Sebuah Ekosistem, Bukan Sekadar Komunitas
+                03 · Rumah Tumbuh Bersama, Bukan Sekadar Perkumpulan
               </span>
               <h2 className="mt-3 font-serif text-[1.85rem] leading-[1.18] font-semibold text-[var(--text-primary)] sm:text-4xl lg:text-[2.625rem]">
                 Enam Ruang Pertumbuhan
               </h2>
               <p className="mt-4 max-w-[60ch] text-base leading-relaxed text-[var(--text-secondary)]">
-                Pengetahuan bertemu pengalaman. Sains berdialog dengan filsafat.
-                Psikologi bertemu kesadaran diri. Spiritualitas berdampingan
-                dengan kreativitas dan kontribusi nyata.
+                Ilmu bersua dengan pengalaman hidup. Nalar jernih bercakap akrab
+                dengan olah batin. Ilmu jiwa menyapa kesadaran diri, sementara
+                laku rohani berjalan beriringan dengan daya cipta dan bakti
+                nyata.
               </p>
             </Reveal>
 
@@ -243,7 +244,7 @@ export function LandingPage() {
                 href="/ekosistem"
                 className="inline-flex items-center gap-2 rounded-full border border-[var(--border-strong)] bg-[var(--bg-card)] px-5 py-3 text-xs font-semibold uppercase tracking-[0.1em] text-[var(--accent-gold-ink)] transition-colors hover:border-[var(--accent-gold)] hover:bg-[var(--accent-gold-soft)]"
               >
-                Buka Graf Makna &amp; Detail
+                Lihat Peta Makna Selengkapnya
                 <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             </Reveal>
@@ -313,7 +314,7 @@ export function LandingPage() {
                 <div className="flex flex-col justify-center p-8 sm:p-12 lg:col-span-6">
                   <span className="inline-flex w-fit items-center gap-1.5 rounded-full border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] px-3 py-1 font-sans text-xs font-semibold uppercase tracking-[0.12em] text-[var(--accent-gold-ink)]">
                     <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-                    Inklusif &amp; Setara
+                    Terbuka &amp; Setara
                   </span>
 
                   <h2 className="mt-5 font-serif text-3xl leading-[1.18] font-semibold text-[var(--text-primary)] sm:text-4xl">
@@ -321,8 +322,8 @@ export function LandingPage() {
                   </h2>
 
                   <p className="mt-4 max-w-[54ch] text-base leading-relaxed text-[var(--text-secondary)]">
-                    Kamu tidak harus memiliki gelar akademis, menjadi ahli, atau
-                    memiliki prestasi luar biasa untuk dianggap berharga.
+                    Kamu tak perlu membawa gelar tinggi, menjadi serba ahli,
+                    atau punya capaian mentereng untuk dianggap berharga.
                   </p>
 
                   <blockquote className="mt-5 border-l-2 border-[var(--accent-gold)] pl-4 font-serif text-xl italic leading-relaxed text-[var(--text-primary)]">
@@ -334,7 +335,7 @@ export function LandingPage() {
                       href="/komunitas"
                       className="inline-flex items-center gap-2 rounded-full bg-[var(--brand-gold-btn)] px-5 py-2.5 text-sm font-semibold text-[var(--text-on-gold)] transition-opacity hover:opacity-90"
                     >
-                      Kenali Komunitas
+                      Kenali Paguyuban
                       <ArrowRight className="h-4 w-4" aria-hidden="true" />
                     </Link>
                     <Link
@@ -362,7 +363,7 @@ export function LandingPage() {
             <Reveal className="lg:col-span-5">
               <div className="lg:sticky lg:top-28">
                 <span className="font-sans text-xs font-semibold uppercase tracking-[0.16em] text-[var(--accent-gold-ink)]">
-                  04 · Kompas Bersama
+                  04 · Penunjuk Arah Bersama
                 </span>
                 <h2 className="mt-3 font-serif text-[1.85rem] leading-[1.18] font-semibold text-[var(--text-primary)] sm:text-4xl lg:text-[2.625rem]">
                   Visi &amp; Misi Kami
@@ -389,7 +390,7 @@ export function LandingPage() {
                     href="/program"
                     className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.1em] text-[var(--accent-teal)] hover:underline"
                   >
-                    7 Pilar Program
+                    7 Ragam Kegiatan
                     <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                   </Link>
                 </div>
@@ -424,9 +425,9 @@ export function LandingPage() {
                   Mari Bertumbuh Bersama
                 </span>
                 <h2 className="mt-3 font-serif text-3xl leading-[1.18] font-semibold text-[var(--text-primary)] sm:text-4xl lg:text-[2.625rem]">
-                  Ruang Tempat Setiap Pertumbuhan Berpeluang Menjadi{" "}
+                  Beranda Tempat Setiap Langkah Tumbuh Menemukan{" "}
                   <span className="italic text-[var(--accent-gold)]">
-                    Bermakna
+                    Maknanya
                   </span>
                 </h2>
                 <p className="mx-auto mt-4 max-w-[58ch] text-base leading-relaxed text-[var(--text-secondary)]">
@@ -447,7 +448,7 @@ export function LandingPage() {
                     href="/ekosistem"
                     className="inline-flex items-center justify-center gap-2 rounded-full border border-[var(--border-strong)] bg-[var(--bg-secondary)]/80 px-7 py-3.5 text-sm font-medium text-[var(--text-primary)] transition-colors hover:border-[var(--accent-gold)] hover:text-[var(--accent-gold-ink)]"
                   >
-                    Jelajahi Graf Jejaring Makna
+                    Telusuri Peta Jejaring Makna
                   </Link>
                 </div>
               </div>

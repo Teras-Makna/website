@@ -21,7 +21,7 @@ export default function PerjalananPage() {
         eyebrow="Akar & Perjalanan"
         title="Berawal dari Bojonegoro,"
         highlight="Bertumbuh untuk Kehidupan yang Lebih Bermakna"
-        subtitle="Setiap perjalanan besar selalu memiliki titik awal. Bojonegoro adalah akar tempat kegelisahan dan harapan ini tumbuh—untuk menjangkau lebih banyak manusia melampaui batas geografis."
+        subtitle="Setiap perjalanan besar selalu memiliki titik awal. Bojonegoro adalah akar tempat kegelisahan dan harapan ini tumbuh — untuk menjangkau lebih banyak manusia menembus batas wilayah."
         breadcrumb="Perjalanan"
         variant="centered"
       />
@@ -97,7 +97,7 @@ export default function PerjalananPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal className="mx-auto mb-10 max-w-2xl text-center">
             <span className="font-sans text-xs font-semibold uppercase tracking-[0.16em] text-[var(--accent-teal)]">
-              02 · Peta Perjalanan Individu
+              02 · Tahapan Tumbuh Setiap Orang
             </span>
             <h2 className="mt-3 font-serif text-[1.85rem] leading-[1.18] font-semibold sm:text-4xl lg:text-[2.625rem]">
               Dari Mengenal Diri Menuju{" "}

@@ -1,6 +1,6 @@
 export const pagesData = {
   /* ============================================================
-     1. BERANDA (HOME)
+     1. BERANDA
      ============================================================ */
   home: {
     reflectiveQuestions: [
@@ -8,135 +8,135 @@ export const pagesData = {
         id: "siapa-aku",
         question: "Siapa sebenarnya diriku?",
         resonance:
-          "Di balik peran sosial, ekspektasi keluarga, dan gelar yang menempel, setiap manusia berhak memiliki ruang hening untuk mengenali jati dirinya yang otentik.",
-        tag: "Identitas",
+          "Di balik tuntutan keluarga, anggapan tetangga, dan gelar yang menempel, setiap orang berhak punya jeda yang tenang untuk mengenali dirinya yang sebenar-benarnya.",
+        tag: "Jati Diri",
       },
       {
         id: "potensi",
-        question: "Apa potensi dan kemampuan yang kumiliki?",
+        question: "Apa bakat dan daya yang sebenarnya kumiliki?",
         resonance:
-          "Potensi tidak selalu tampak sejak awal. Sebagian baru terlihat ketika kita berani mencoba di lingkungan yang aman dan mendukung.",
-        tag: "Potensi",
+          "Daya dan bakat tak selalu kelihatan sejak mula. Sebagian baru menyembul ketika kita berani mencoba di tengah lingkungan yang hangat dan saling menopang.",
+        tag: "Daya Diri",
       },
       {
         id: "arah-hidup",
         question: "Apa yang sungguh-sungguh ingin kulakukan dalam hidup?",
         resonance:
-          "Banyak orang punya banyak pengetahuan namun belum menemukan arah. Dialog lintas perspektif membantu menjernihkan kompas kehidupan.",
+          "Banyak orang menyimpan banyak pengetahuan, namun belum benar-benar tahu ke mana hendak melangkah. Obrolan dari beragam sudut pandang membantu menjernihkan arah hidup.",
         tag: "Arah",
       },
       {
         id: "otentik",
-        question: "Bagaimana aku bisa berkembang tanpa harus menjadi orang lain?",
+        question: "Bagaimana aku bisa bertumbuh tanpa harus menjadi orang lain?",
         resonance:
-          "Pertumbuhan bukan perlombaan meniru standar keberhasilan orang lain, melainkan proses merawat keunikan diri sendiri secara sehat.",
+          "Bertumbuh bukan perlombaan meniru ukuran sukses orang lain, melainkan laku merawat warna unik diri sendiri dengan sehat.",
         tag: "Keunikan",
       },
       {
         id: "manfaat",
-        question: "Bagaimana kemampuan dan kehidupanku bisa memberikan manfaat bagi sesama?",
+        question: "Bagaimana kemampuan dan hidupku bisa berguna bagi sesama?",
         resonance:
-          "Mengenal diri adalah awal, bertumbuh adalah proses, dan menghadirkan manfaat bagi sesama serta Tuhan adalah wujud kehidupan yang bermakna.",
-        tag: "Kontribusi",
+          "Mengenal diri adalah langkah mula, bertumbuh adalah perjalanannya, dan menghadirkan guna bagi sesama serta Tuhan adalah wujud hidup yang bermakna.",
+        tag: "Bakti",
       },
     ],
 
     beliefs: [
       {
         number: "01",
-        title: "Martabat yang Melekat",
-        text: "Setiap manusia memiliki nilai yang melekat pada dirinya—terlepas dari pendidikan, status sosial, jabatan, pencapaian, maupun kemampuan yang dimiliki.",
+        title: "Berharga Sejak Hadir",
+        text: "Setiap manusia berharga sejak ia hadir di dunia — tanpa diukur dari ijazah, kedudukan, jabatan, capaian, ataupun kecakapan yang ia punya.",
       },
       {
         number: "02",
-        title: "Potensi Tumbuh Lewat Proses",
-        text: "Potensi tidak selalu terlihat sejak awal. Sebagian ditemukan lewat pengalaman, sebagian tumbuh lewat belajar, sebagian muncul saat diberi ruang yang mendukung.",
+        title: "Bakat Tumbuh di Jalannya",
+        text: "Daya diri tak selalu tampak sejak awal. Ada yang ditemukan lewat jatuh bangun pengalaman, ada yang tumbuh lewat belajar, dan ada yang mekar saat diberi tanah yang subur.",
       },
       {
         number: "03",
-        title: "Pengetahuan Melampaui Akademis",
-        text: "Pengalaman hidup, keterampilan, pengamatan, kreativitas, dan perenungan juga merupakan bagian berharga dari perjalanan manusia memahami kehidupan.",
+        title: "Ilmu Tak Hanya di Bangku Sekolah",
+        text: "Pengalaman hidup, kecakapan tangan, kepekaan membaca keadaan, daya cipta, dan perenungan batin juga merupakan guru yang berharga dalam memahami hidup.",
       },
       {
         number: "04",
         title: "Bertumbuh Bukan Perlombaan",
-        text: "Pertumbuhan bukan ajang menjadi lebih hebat dari orang lain, melainkan proses menjadi pribadi yang semakin sadar, dewasa, bertanggung jawab, dan bermanfaat.",
+        text: "Bertumbuh bukan ajang saling mendahului, melainkan jalan menjadi pribadi yang kian sadar, matang, amanah, dan ringan tangan bagi sesama.",
       },
       {
         number: "05",
-        title: "Makna Melampaui Pencapaian",
-        text: "Mengenal diri adalah awal, bertumbuh adalah proses, dan memberikan manfaat bagi sesama serta kehidupan adalah wujud nyata kehidupan yang bermakna.",
+        title: "Makna Melampaui Capaian",
+        text: "Mengenal diri adalah pintu masuk, bertumbuh adalah laku sehari-hari, dan menebar manfaat bagi sesama serta semesta adalah buah hidup yang bermakna.",
       },
     ],
 
     sixStages: [
       {
         step: "01",
-        en: "Awakening",
         idTitle: "Terbangun",
+        subtitle: "Sadar & Terjaga",
         summary:
-          "Menyadari bahwa hidup bukan sekadar mengikuti arus, tuntutan sosial, atau standar keberhasilan orang lain.",
+          "Tersadar bahwa hidup bukan sekadar ikut arus, menuruti omongan ramai, atau mengejar ukuran sukses orang lain.",
         reflection:
-          "Titik balik saat seseorang mulai berhenti sejenak dan berani mengajukan pertanyaan jujur tentang arah hidupnya.",
+          "Titik balik saat kita mulai berhenti sejenak dan berani mengajukan pertanyaan jujur tentang arah hidup sendiri.",
       },
       {
         step: "02",
-        en: "Self Discovery",
         idTitle: "Mengenal Diri",
+        subtitle: "Menyelami Diri",
         summary:
-          "Mengenali jati diri, nilai, karakter, minat, bakat, kekuatan, keterbatasan, dan potensi yang dimiliki.",
+          "Mengenali jati diri, nilai yang dipegang, watak, minat, bakat, kekuatan, kerapuhan, serta daya terpendam dalam diri.",
         reflection:
-          "Melihat diri secara jernih—bukan untuk menghakimi, melainkan untuk memahami peta batin sendiri.",
+          "Melihat diri secara jernih — bukan untuk menghakimi, melainkan untuk memahami peta batin sendiri.",
       },
       {
         step: "03",
-        en: "Self Acceptance",
         idTitle: "Menerima Diri",
+        subtitle: "Rukun dengan Diri",
         summary:
-          "Belajar menerima diri secara sehat, berdamai dengan proses, memahami keunikan, dan berani menjadi diri sendiri.",
+          "Belajar merangkul diri dengan sehat, berdamai dengan jatuh bangun perjalanan, memahami keunikan, dan berani tampil apa adanya.",
         reflection:
-          "Penerimaan bukan berarti menyerah pada keadaan, melainkan fondasi kokoh untuk bertumbuh tanpa membenci diri sendiri.",
+          "Penerimaan bukanlah menyerah pada keadaan, melainkan pijakan kokoh untuk bertumbuh tanpa membenci diri sendiri.",
       },
       {
         step: "04",
-        en: "Self Development",
-        idTitle: "Mengembangkan Diri",
+        idTitle: "Mengasah Diri",
+        subtitle: "Menumbuhkan Diri",
         summary:
-          "Mengolah potensi, meningkatkan kemampuan, memperbaiki karakter, membangun kedewasaan, dan tanggung jawab.",
+          "Mengolah daya diri, memperkaya kecakapan, menempa watak, serta menumbuhkan kematangan dan tanggung jawab.",
         reflection:
-          "Disiplin lembut yang mengubah kesadaran menjadi kualitas diri, kebiasaan sehat, dan keterampilan nyata.",
+          "Ketekunan lembut yang mengubah kesadaran menjadi mutu diri, kebiasaan baik, dan kecakapan nyata.",
       },
       {
         step: "05",
-        en: "Self Expression",
-        idTitle: "Mengekspresikan Diri",
+        idTitle: "Berbagi Karya",
+        subtitle: "Mewujudkan Rasa",
         summary:
-          "Berani berkarya, berkreasi, mencoba hal baru, menunjukkan kemampuan, dan mengambil bagian dalam kehidupan.",
+          "Berani mencipta, berkarya, menjajal hal baru, menunjukkan kemampuan, dan mengambil peran dalam kehidupan.",
         reflection:
-          "Menghadirkan potensi ke dunia lewat tulisan, seni, gagasan, dan keberanian mengambil peran tanpa takut dihakimi.",
+          "Melahirkan daya diri ke dunia lewat tulisan, seni, gagasan, dan keberanian hadir tanpa takut dihakimi.",
       },
       {
         step: "06",
-        en: "Life Dedication",
         idTitle: "Menghidupi Makna",
+        subtitle: "Membaktikan Hidup",
         summary:
-          "Menggunakan pengetahuan, pengalaman, dan seluruh potensi untuk memberi manfaat bagi sesama sebagai bentuk pengabdian kepada Tuhan.",
+          "Mendayagunakan ilmu, pengalaman, dan segenap kemampuan untuk menebar manfaat bagi sesama sebagai jalan bakti kepada Tuhan.",
         reflection:
-          "Puncak pertumbuhan yang tidak berhenti pada diri sendiri, melainkan mengalir menjadi kebaikan yang lebih luas.",
+          "Puncak pertumbuhan yang tak berhenti pada diri sendiri, melainkan mengalir menjadi kebaikan yang lebih luas.",
       },
     ],
 
     vision:
-      "Menjadi ekosistem pertumbuhan manusia yang terbuka, inklusif, dan berkelanjutan—yang membantu setiap individu membangun kesadaran diri, menemukan dan mengembangkan potensinya, serta menghidupi kehidupan yang bermakna melalui karakter, karya, kolaborasi, dan kontribusi bagi sesama dan Tuhan.",
+      "Menjadi rumah tumbuh bersama yang terbuka bagi siapa saja — tempat setiap orang belajar mengenal diri, mengasah kemampuan, merawat budi pekerti, dan berkarya demi kebaikan sesama serta pengabdian kepada Tuhan.",
 
     missions: [
-      "Membangun kesadaran tentang pentingnya mengenal, menerima, dan mengembangkan diri.",
-      "Menghadirkan ruang yang aman, terbuka, inklusif, dan saling menghargai bagi setiap individu untuk menyampaikan pemikiran, pengalaman, serta pertanyaan hidupnya.",
-      "Mempertemukan pengetahuan akademis, pengalaman hidup, sains, filsafat, psikologi, kreativitas, dan spiritualitas dalam dialog yang konstruktif.",
-      "Membantu individu mengenali serta mengembangkan potensi, keterampilan, karakter, dan arah hidup yang berlandaskan nilai ketuhanan.",
-      "Mendorong keberanian berekspresi, lahirnya karya, kreativitas, kolaborasi, dan peluang tanpa budaya saling menghakimi.",
-      "Menumbuhkan kepedulian, kedewasaan, tanggung jawab, dan kesadaran untuk memberikan kontribusi nyata bagi sesama serta lingkungan sekitar.",
-      "Membangun ekosistem lintas daerah yang terus berkembang melalui partisipasi, kolaborasi, dan keberlanjutan.",
+      "Menumbuhkan kesadaran betapa berharganya mengenal, berdamai dengan, dan mengasah diri sendiri.",
+      "Menghadirkan beranda yang teduh, terbuka, ramah bagi semua, dan saling menghormati — tempat siapa pun leluasa menitipkan buah pikir, kisah hidup, serta pertanyaan hatinya.",
+      "Mempertemukan ilmu bangku kuliah, pengalaman sehari-hari, nalar ilmiah, renungan filsafat, ilmu jiwa, daya cipta, dan laku batin dalam obrolan yang hangat dan membangun.",
+      "Menemani setiap orang mengenali dan mengasah bakat, kecakapan, watak, serta arah hidupnya dengan berpegang pada nilai-nilai ketuhanan.",
+      "Menyalakan keberanian bersuara dan mencipta, melahirkan karya, membuka jalan kerja bersama, serta memperluas peluang tanpa budaya saling menghakimi.",
+      "Merawat kepedulian, kematangan sikap, rasa amanah, dan kesadaran untuk menghadirkan bakti nyata bagi sesama serta lingkungan sekitar.",
+      "Menghubungkan warga dari berbagai daerah agar lingkar belajar dan gotong royong ini terus hidup dari waktu ke waktu.",
     ],
   },
 
@@ -147,15 +147,15 @@ export const pagesData = {
     namePhilosophy: [
       {
         word: "Teras",
-        subtitle: "Ruang Perjumpaan yang Cair & Hangat",
+        subtitle: "Beranda Tempat Singgah yang Akrab & Hangat",
         description:
-          "Tempat seseorang dapat berhenti sejenak, membuka diri, menyambut orang lain, berbincang tanpa sekat senioritas maupun gelar akademis, dan menikmati kehidupan secara setara.",
+          "Tempat kita bisa berhenti sejenak, membuka diri, menyambut sesama, berbincang tanpa jarak umur, pangkat, maupun gelar sekolah, dan menikmati hidup secara setara.",
       },
       {
         word: "Makna",
         subtitle: "Kedalaman di Balik Perjalanan Hidup",
         description:
-          "Kedalaman yang kita cari di balik keberadaan, pengalaman, keputusan, dan titik temu antara logika, kesehatan batin, spiritualitas, serta ekspresi karya.",
+          "Kedalaman yang kita cari di balik jalan hidup sehari-hari, pengalaman, pilihan, serta titik temu antara akal sehat, ketenangan batin, kedekatan dengan Tuhan, dan buah karya nyata.",
       },
     ],
 
@@ -163,58 +163,58 @@ export const pagesData = {
       {
         number: "01",
         title: "Kesadaran",
-        desc: "Memahami diri dan kehidupan sebagai titik awal dari setiap pertumbuhan yang sejati.",
+        desc: "Memahami diri dan kehidupan sebagai titik awal dari setiap langkah bertumbuh yang sejati.",
       },
       {
         number: "02",
         title: "Penerimaan",
-        desc: "Menghargai martabat setiap manusia dan keunikan ritme perjalanan masing-masing.",
+        desc: "Menghormati harga diri setiap orang dan langkah hidupnya yang berbeda-beda.",
       },
       {
         number: "03",
         title: "Pertumbuhan",
-        desc: "Mengembangkan potensi, pengetahuan, karakter, dan kedewasaan sepanjang hayat.",
+        desc: "Mengasah bakat, pengetahuan, budi pekerti, dan kedewasaan seumur hidup.",
       },
       {
         number: "04",
-        title: "Kolaborasi",
-        desc: "Membangun hubungan yang saling mendukung, melengkapi, dan membuka kesempatan bersama.",
+        title: "Gotong Royong",
+        desc: "Membangun hubungan yang saling menopang, melengkapi, dan membuka kesempatan bersama.",
       },
       {
         number: "05",
-        title: "Dedikasi",
-        desc: "Menggunakan apa yang dimiliki untuk memberi manfaat dan menghidupi makna bagi sesama dan Tuhan.",
+        title: "Pengabdian",
+        desc: "Menggunakan apa yang dimiliki untuk memberi manfaat dan menghidupi makna bagi sesama serta Tuhan.",
       },
     ],
 
     sevenPurposes: [
-      "Membantu individu merasa diterima dan memiliki keberanian untuk menyuarakan pemikirannya.",
-      "Mempertemukan orang-orang dengan pengalaman, pengetahuan, dan perspektif yang beragam.",
-      "Membangun kesadaran bahwa setiap individu memiliki potensi dan sesuatu yang bernilai untuk dikembangkan.",
-      "Mendorong proses pengenalan, penerimaan, dan pengembangan diri secara sehat.",
-      "Melahirkan lingkungan yang sehat untuk bertukar gagasan, belajar, dan berkolaborasi.",
-      "Mengarahkan potensi individu menjadi karya dan kontribusi nyata.",
-      "Menumbuhkan generasi yang lebih sadar diri, dewasa, bertanggung jawab, serta memiliki orientasi hidup bermakna.",
+      "Membuat tiap orang merasa diterima dan berani menyampaikan isi hati serta pikirannya.",
+      "Mempertemukan orang-orang dengan pengalaman, pengetahuan, dan sudut pandang yang beragam.",
+      "Membangun kesadaran bahwa setiap orang punya bakat dan bekal berharga yang bisa terus diasah.",
+      "Mengajak setiap orang belajar mengenal diri, berdamai dengan dirinya, dan bertumbuh secara wajar.",
+      "Melahirkan lingkungan yang sehat untuk bertukar pikiran, belajar bersama, dan bahu-membahu.",
+      "Mengubah bakat tiap orang menjadi karya dan sumbangsih yang terasa langsung.",
+      "Menumbuhkan orang-orang yang lebih mengenal dirinya, dewasa, amanah, serta punya arah hidup yang berarti.",
     ],
 
     fourImpacts: [
       {
-        scope: "Lingkup 01 · Personal",
+        scope: "Lingkup 01 · Diri Sendiri",
         title: "Manusia yang Lebih Mengenal Dirinya",
-        desc: "Meningkatnya kesadaran diri, keberanian berekspresi, penerimaan diri, kemampuan berpikir kritis, serta kesadaran atas potensi dan tanggung jawab hidup.",
+        desc: "Orang menjadi lebih jernih mengenali diri, berani bersuara, berdamai dengan keadaannya, tajam berpikir, serta sadar akan kemampuan dan tanggung jawab hidupnya.",
       },
       {
-        scope: "Lingkup 02 · Relasional",
+        scope: "Lingkup 02 · Pergaulan & Sesama",
         title: "Lingkungan yang Terbuka & Saling Menghargai",
-        desc: "Terbangunnya budaya mendengarkan, berdialog, menerima perbedaan, saling belajar, dan mengurangi kebiasaan saling menghakimi.",
+        desc: "Tumbuhnya kebiasaan mau mendengar, ngobrol setara dari hati ke hati, menerima perbedaan, saling belajar, dan mengurangi sikap saling menghakimi.",
       },
       {
-        scope: "Lingkup 03 · Kolektif",
-        title: "Lahirnya Kolaborasi & Kontribusi",
-        desc: "Bertemunya berbagai potensi yang melahirkan karya, kegiatan edukasi, gerakan sosial, dan solusi kreatif yang bermanfaat bagi lingkungan.",
+        scope: "Lingkup 03 · Warga & Kebersamaan",
+        title: "Lahirnya Kerja Sama & Kebaikan Nyata",
+        desc: "Bertemunya beragam kemampuan yang melahirkan karya, kegiatan belajar bersama, gerak kepedulian, dan jalan keluar yang segar bagi sekitar.",
       },
       {
-        scope: "Lingkup 04 · Eksistensial",
+        scope: "Lingkup 04 · Makna Hidup & Pengabdian",
         title: "Kehidupan yang Lebih Bermakna",
         desc: "Tumbuhnya kesadaran menggunakan kemampuan, pengetahuan, dan karya bukan hanya bagi diri sendiri, tetapi bagi sesama sebagai bentuk pengabdian kepada Tuhan.",
       },
@@ -222,66 +222,66 @@ export const pagesData = {
 
     commitments: [
       "Menghargai setiap orang tanpa memandang latar belakangnya.",
-      "Tidak menjadikan pencapaian atau gelar sebagai syarat untuk diterima.",
-      "Mendorong pembelajaran yang terbuka dan bertanggung jawab.",
-      "Menghargai perbedaan perspektif dalam dialog yang setara.",
-      "Tidak menoleransi perendahan, diskriminasi, maupun eksploitasi.",
-      "Memberikan kesempatan berkembang dan berkontribusi secara adil.",
-      "Mengutamakan integritas dalam pengetahuan, kegiatan, dan kolaborasi.",
+      "Tidak menjadikan prestasi, pangkat, atau gelar sebagai syarat untuk diterima.",
+      "Mendorong kebiasaan belajar yang terbuka dan bertanggung jawab.",
+      "Menghargai beda sudut pandang saat berbincang secara setara.",
+      "Menolak keras sikap merendahkan, pilih kasih, maupun memanfaatkan orang lain demi keuntungan sendiri.",
+      "Memberikan kesempatan bertumbuh dan ikut berperan secara adil.",
+      "Menjaga kejujuran dan amanah dalam berbagi ilmu, berkegiatan, dan bekerja sama.",
     ],
   },
 
   /* ============================================================
-     3. EKOSISTEM (/ekosistem)
+     3. RUANG TUMBUH (/ekosistem)
      ============================================================ */
   ecosystemSpaces: [
     {
       number: "01",
       id: "kesadaran-diri",
       title: "Kesadaran & Pengenalan Diri",
-      tagline: "Mengenal diri merupakan langkah awal untuk memahami kehidupan.",
+      tagline: "Mengenal diri adalah langkah awal untuk memahami kehidupan.",
       description:
-        "Ruang ini mengajak setiap individu mengeksplorasi identitas, karakter, nilai kehidupan, pola pikir, emosi, minat, bakat, kekuatan, keterbatasan, dan tujuan hidup.",
+        "Ruang ini mengajak setiap orang menyelami jati diri, watak, nilai hidup, alur pikir, rasa hati, minat, bakat, kekuatan, kerapuhan, serta tujuan hidupnya.",
       topics: [
-        "Self-Awareness",
-        "Self-Discovery",
-        "Refleksi Diri",
-        "Kecerdasan Emosional",
-        "Karakter & Nilai",
+        "Kesadaran Diri",
+        "Mengenal Jati Diri",
+        "Perenungan Diri",
+        "Kepekaan Rasa",
+        "Watak & Nilai",
         "Tujuan Hidup",
       ],
-      connection: "Menjadi kompas batin bagi seluruh ruang lainnya.",
+      connection: "Menjadi penunjuk arah batin bagi seluruh ruang lainnya.",
     },
     {
       number: "02",
       id: "pengetahuan-kebijaksanaan",
       title: "Pengetahuan & Kebijaksanaan",
-      tagline: "Pengetahuan memahami dunia; kebijaksanaan menggunakannya dengan bertanggung jawab.",
+      tagline: "Ilmu memahami dunia; kebijaksanaan menggunakannya dengan amanah.",
       description:
-        "Ruang ini mempertemukan sains, filsafat, pendidikan, literasi, sejarah, pemikiran kritis, dan berbagai perspektif untuk memperluas pemahaman manusia.",
+        "Ruang ini mempertemukan ilmu alam, filsafat, pendidikan, budaya baca, sejarah, nalar jernih, dan beragam sudut pandang untuk memperluas pemahaman manusia.",
       topics: [
-        "Sains & Neurosains",
+        "Ilmu Alam & Otak",
         "Filsafat",
         "Pendidikan",
-        "Literasi",
-        "Logika & Berpikir Kritis",
-        "Kebijaksanaan Praktis",
+        "Budaya Baca & Tulis",
+        "Akal Sehat & Nalar Jernih",
+        "Kearifan Sehari-hari",
       ],
-      connection: "Melatih kejernihan nalar tanpa kesombongan intelektual.",
+      connection: "Melatih kejernihan nalar tanpa merasa paling pintar.",
     },
     {
       number: "03",
       id: "psikologi-kesejahteraan",
-      title: "Psikologi & Kesejahteraan Diri",
-      tagline: "Memahami manusia berarti merawat proses psikologis dan pemulihannya.",
+      title: "Ilmu Jiwa & Kesejahteraan Diri",
+      tagline: "Memahami manusia berarti merawat perjalanan batin dan pemulihannya.",
       description:
-        "Ruang ini membahas perkembangan psikologis, kesehatan mental, hubungan interpersonal, regulasi emosi, penyembuhan diri (termasuk TRE & letting-in), dan keseimbangan hidup.",
+        "Ruang ini membahas gerak batin, kesehatan jiwa, hubungan antarsesama, cara merawat gejolak rasa, pemulihan diri (termasuk olah tubuh pelepas tegang TRE & seni merengkuh rasa letting-in), dan keseimbangan hidup.",
       topics: [
-        "Psikologi",
-        "Kesehatan Mental",
-        "TRE & Somatik",
-        "Letting-In",
-        "Resilience",
+        "Ilmu Jiwa",
+        "Kesehatan Jiwa",
+        "Olah Tubuh (TRE)",
+        "Merengkuh Rasa",
+        "Daya Lenting Batin",
         "Hubungan Sehat",
       ],
       connection: "Menjaga kesehatan batin agar pertumbuhan berlangsung utuh.",
@@ -289,16 +289,16 @@ export const pagesData = {
     {
       number: "04",
       id: "spiritualitas-nilai",
-      title: "Spiritualitas & Nilai Kehidupan",
-      tagline: "Kehidupan bukan hanya tentang apa yang dicapai, melainkan nilai yang menghidupinya.",
+      title: "Laku Batin & Nilai Kehidupan",
+      tagline: "Hidup bukan hanya tentang apa yang dicapai, melainkan nilai yang menghidupinya.",
       description:
-        "Ruang ini mengajak individu merefleksikan kesadaran spiritual, hubungan dengan Sang Pencipta, nilai universal, kebijaksanaan, moralitas, dan tanggung jawab terhadap sesama serta alam.",
+        "Ruang ini mengajak kita merenungkan kesadaran rohani, hubungan dengan Sang Pencipta, nilai kemanusiaan bersama, kebijaksanaan, budi pekerti, dan tanggung jawab terhadap sesama serta alam.",
       topics: [
-        "Spiritualitas & Sufisme",
-        "Nilai Universal",
+        "Laku Batin & Tasawuf",
+        "Nilai Luhur Bersama",
         "Hubungan dengan Tuhan",
-        "Refleksi & Kontemplasi",
-        "Etika Kehidupan",
+        "Perenungan & Hening",
+        "Adab Kehidupan",
         "Tanggung Jawab Semesta",
       ],
       connection: "Memberi kedalaman rasa, kerendahan hati, dan arah pengabdian.",
@@ -306,41 +306,41 @@ export const pagesData = {
     {
       number: "05",
       id: "seni-kreativitas",
-      title: "Seni, Kreativitas & Karya",
+      title: "Seni, Daya Cipta & Karya",
       tagline: "Tidak semua hal dapat diungkapkan melalui kata-kata.",
       description:
-        "Seni dan kreativitas menjadi ruang bagi manusia untuk mengekspresikan pemikiran, emosi, pengalaman, imajinasi, serta membuka kesempatan bereksperimen dan menghasilkan karya.",
+        "Seni dan daya cipta menjadi ruang untuk menuangkan pikiran, perasaan, pengalaman, angan-angan, serta membuka kesempatan mencoba hal baru dan melahirkan karya.",
       topics: [
         "Seni Rupa",
         "Musik",
-        "Fotografi",
-        "Desain",
-        "Sastra & Penulisan",
-        "Fashion & Kerajinan",
+        "Foto & Rupa",
+        "Gambar & Rancang",
+        "Sastra & Tulisan",
+        "Busana & Kriya",
       ],
-      connection: "Menerjemahkan kedalaman batin menjadi ekspresi nyata.",
+      connection: "Menerjemahkan kedalaman batin menjadi wujud karya nyata.",
     },
     {
       number: "06",
       id: "kolaborasi-ekonomi",
-      title: "Kolaborasi, Ekonomi & Kontribusi",
-      tagline: "Potensi semakin bermakna ketika diwujudkan dan memberi manfaat.",
+      title: "Gotong Royong, Usaha & Sumbangsih",
+      tagline: "Bakat semakin bermakna ketika diwujudkan dan memberi manfaat.",
       description:
-        "Ruang ini menghubungkan individu, keterampilan, karya, ide, peluang, dan kebutuhan masyarakat melalui kolaborasi, ekonomi kreatif, pengembangan karier, serta pemberdayaan.",
+        "Ruang ini mempertemukan orang-orang, kecakapan, karya, gagasan, peluang, dan kebutuhan warga lewat kerja bersama, usaha karya cipta, pengembangan pekerjaan, serta penguatan warga.",
       topics: [
-        "Pengembangan Karier",
-        "Kewirausahaan",
-        "Networking",
-        "Ekonomi Kreatif",
-        "Proyek Kolaboratif",
-        "Kegiatan Sosial",
+        "Jalan Kerja & Keahlian",
+        "Kemandirian Usaha",
+        "Merajut Jejaring",
+        "Usaha Karya Cipta",
+        "Garapan Gotong Royong",
+        "Bakti Warga",
       ],
-      connection: "Mengubah potensi dan karya menjadi dampak nyata di masyarakat.",
+      connection: "Mengubah bakat dan karya menjadi kebaikan nyata di masyarakat.",
     },
   ],
 
   /* ============================================================
-     4. KOMUNITAS (/komunitas)
+     4. PAGUYUBAN (/komunitas)
      ============================================================ */
   community: {
     characters: [
@@ -350,7 +350,7 @@ export const pagesData = {
       },
       {
         role: "Para Pemikir & Pengamat",
-        brings: "Sudut pandang segar, refleksi mendalam, dan gagasan kritis",
+        brings: "Sudut pandang segar, perenungan mendalam, dan gagasan jernih",
       },
       {
         role: "Para Pembelajar",
@@ -361,43 +361,43 @@ export const pagesData = {
         brings: "Pengalaman hidup nyata dan pelajaran berharga dari perjalanan",
       },
       {
-        role: "Para Kreator & Seniman",
-        brings: "Ide, kreativitas, ekspresi rasa, dan karya otentik",
+        role: "Para Pencipta & Seniman",
+        brings: "Gagasan, daya cipta, ungkapan rasa, dan karya yang jujur",
       },
       {
-        role: "Para Profesional & Akademisi",
-        brings: "Pengetahuan, keahlian praktis, serta wawasan keilmuan",
+        role: "Para Praktisi & Pengajar Ilmu",
+        brings: "Pengetahuan, kecakapan lapangan, serta wawasan keilmuan",
       },
       {
-        role: "Pemuda yang Mencari Arah",
-        brings: "Semangat bertumbuh dan keberanian mengeksplorasi potensi",
+        role: "Anak Muda yang Mencari Arah",
+        brings: "Semangat bertumbuh dan keberanian menjajaki kemampuan diri",
       },
       {
-        role: "Individu yang Ingin Berkontribusi",
-        brings: "Kepedulian dan keinginan nyata menghadirkan manfaat",
+        role: "Mereka yang Ingin Berbagi Manfaat",
+        brings: "Kepedulian dan keinginan nyata menghadirkan kebaikan",
       },
     ],
 
     entryPoints: [
       {
         title: "Datang untuk Belajar",
-        desc: "Menjadi pendengar, mengajukan pertanyaan, mengikuti diskusi, dan memperluas wawasan tanpa tekanan.",
+        desc: "Menjadi pendengar, mengajukan pertanyaan, mengikuti obrolan, dan memperluas wawasan tanpa tekanan.",
       },
       {
         title: "Datang untuk Mengenal Diri",
-        desc: "Mengeksplorasi minat, bakat, nilai, dan potensi yang mungkin belum pernah kamu kenali sebelumnya.",
+        desc: "Menggali minat, bakat, nilai, dan kemampuan diri yang mungkin belum pernah kamu kenali sebelumnya.",
       },
       {
         title: "Datang untuk Berbagi",
-        desc: "Menceritakan pengalaman hidup, pemikiran, atau keterampilan—karena pengalaman hidup pun adalah guru.",
+        desc: "Menceritakan pengalaman hidup, pemikiran, atau keterampilan — karena pengalaman hidup pun adalah guru.",
       },
       {
         title: "Datang untuk Berkarya",
-        desc: "Mencoba, bereksperimen, memperkenalkan karya, dan mengembangkan kreativitas di ruang yang suportif.",
+        desc: "Mencoba hal baru, memperkenalkan karya, dan menumbuhkan daya cipta di ruang yang saling menguatkan.",
       },
       {
-        title: "Datang untuk Berkolaborasi",
-        desc: "Menemukan teman perjalanan, mentor, partner gagasan, dan peluang menciptakan hal bermanfaat bersama.",
+        title: "Datang untuk Bekerja Bersama",
+        desc: "Menemukan teman seperjalanan, pendamping belajar, kawan bertukar gagasan, dan peluang mencipta hal bermanfaat bersama.",
       },
     ],
 
@@ -405,32 +405,32 @@ export const pagesData = {
       {
         num: "01",
         title: "Ruang untuk Menjadi Diri Sendiri",
-        desc: "Kesempatan menyampaikan pemikiran, pengalaman, dan perspektif tanpa takut direndahkan karena perbedaan latar belakang.",
+        desc: "Kesempatan menyampaikan pemikiran, pengalaman, dan sudut pandang tanpa takut direndahkan karena perbedaan latar belakang.",
       },
       {
         num: "02",
-        title: "Wawasan & Perspektif Baru",
-        desc: "Belajar memahami kehidupan melalui diskusi, bacaan, pengalaman nyata, pengetahuan, dan perjumpaan lintas bidang.",
+        title: "Wawasan & Sudut Pandang Baru",
+        desc: "Belajar memahami kehidupan melalui obrolan, bacaan, pengalaman nyata, pengetahuan, dan perjumpaan lintas bidang.",
       },
       {
         num: "03",
-        title: "Kesempatan Mengenal & Mengembangkan Diri",
-        desc: "Memahami nilai, karakter, minat, bakat, potensi, serta arah pertumbuhan pribadi secara bertahap.",
+        title: "Kesempatan Mengenal & Mengasah Diri",
+        desc: "Memahami nilai, watak, minat, bakat, serta arah pertumbuhan pribadi secara bertahap.",
       },
       {
         num: "04",
-        title: "Ruang Ekspresi & Aktualisasi",
-        desc: "Kesempatan membagikan tulisan, karya, ide, dan kreativitas yang selama ini mungkin belum berani ditampilkan.",
+        title: "Ruang Berkarya & Menunjukkan Diri",
+        desc: "Kesempatan membagikan tulisan, kerajinan, gagasan, dan buah tangan yang selama ini mungkin masih disimpan sendiri karena ragu.",
       },
       {
         num: "05",
-        title: "Relasi & Kolaborasi",
-        desc: "Bertemu orang-orang dengan minat, keahlian, dan latar belakang berbeda yang memungkinkan lahirnya kolaborasi.",
+        title: "Pertemanan & Kerja Bersama",
+        desc: "Bertemu orang-orang dengan minat, pengalaman, keahlian, dan latar belakang berbeda yang melahirkan kerja sama.",
       },
       {
         num: "06",
         title: "Kesempatan Menghadirkan Manfaat",
-        desc: "Mengembangkan kemampuan dan gagasan menjadi karya, kegiatan, serta kontribusi nyata bagi masyarakat.",
+        desc: "Mengembangkan kemampuan dan gagasan menjadi karya, kegiatan, serta sumbangsih nyata bagi masyarakat.",
       },
     ],
 
@@ -440,70 +440,70 @@ export const pagesData = {
       "Menghargai proses, bukan hanya hasil.",
       "Menghormati perbedaan dan batas pribadi.",
       "Berbagi dengan kerendahan hati dan tanggung jawab.",
-      "Mendukung pertumbuhan tanpa memaksakan standar yang sama.",
-      "Membangun kolaborasi yang saling menghargai.",
+      "Mendukung pertumbuhan tanpa memaksakan takaran yang sama.",
+      "Membangun kerja sama yang saling menghargai.",
     ],
   },
 
   /* ============================================================
-     5. PROGRAM & KEGIATAN (/program)
+     5. KEGIATAN (/program)
      ============================================================ */
   programs: [
     {
       number: "01",
       category: "Pembelajaran",
-      title: "Learning & Knowledge Sharing",
+      title: "Belajar & Berbagi Wawasan",
       description:
-        "Ruang pembelajaran dan pertukaran wawasan melalui diskusi tematik, kelas, seminar, literasi, dan forum pengetahuan lintas disiplin.",
-      formats: ["Diskusi Tematik", "Kelas & Seminar", "Forum Literasi"],
+        "Ruang belajar dan bertukar pengetahuan melalui obrolan bertema, kelas, temu wicara, budaya baca, dan gelanggang tukar ilmu lintas bidang.",
+      formats: ["Obrolan Bertema", "Kelas & Temu Wicara", "Lingkar Baca & Tulis"],
     },
     {
       number: "02",
       category: "Pertumbuhan Diri",
-      title: "Self Discovery & Personal Growth",
+      title: "Mengenal & Mengasah Diri",
       description:
-        "Kegiatan refleksi diri, pengenalan potensi, pengembangan karakter, komunikasi, kepemimpinan, penyembuhan batin, dan kedewasaan pribadi.",
-      formats: ["Refleksi Terpandu", "Pengenalan Potensi", "Pengembangan Karakter"],
+        "Kegiatan perenungan diri, pengenalan bakat, penempaan watak, cara bertutur dan mendengar, pemulihan batin, serta kedewasaan pribadi.",
+      formats: ["Perenungan Terpandu", "Pengenalan Bakat", "Penempaan Watak"],
     },
     {
       number: "03",
-      category: "Kreativitas",
-      title: "Creative Workshop & Expression",
+      category: "Daya Cipta",
+      title: "Bengkel Karya & Daya Cipta",
       description:
-        "Ruang eksplorasi seni, musik, fotografi, desain, penulisan, kerajinan, dan berbagai bentuk kreativitas yang menghidupkan ekspresi diri.",
-      formats: ["Workshop Kreatif", "Ruang Eksperimen", "Karya Lintas Medium"],
+        "Ruang menjelajah seni, musik, foto, gambar, tulisan, kerajinan, dan berbagai olah cipta yang menghidupkan ungkapan diri.",
+      formats: ["Bengkel Karya", "Ruang Uji Coba", "Karya Lintas Wadah"],
     },
     {
       number: "04",
-      category: "Komunitas",
-      title: "Community Gathering & Dialogue",
+      category: "Paguyuban",
+      title: "Kopdar Warga & Lingkar Cerita",
       description:
-        "Pertemuan tatap muka (kopdar) dan lingkar dialog yang mempertemukan beragam latar belakang untuk membangun hubungan dan memperluas pemahaman.",
-      formats: ["Kopdar Tatap Muka", "Lingkar Dialog", "Perjumpaan Lintas Generasi"],
+        "Pertemuan tatap muka (kopdar) dan lingkar bincang yang mempertemukan beragam latar belakang untuk membangun kedekatan dan memperluas pemahaman.",
+      formats: ["Kopdar Tatap Muka", "Lingkar Cerita", "Temu Tua-Muda"],
     },
     {
       number: "05",
-      category: "Kolaborasi",
-      title: "Career, Mentorship & Collaboration",
+      category: "Kerja Bersama",
+      title: "Bimbingan, Karier & Kerja Bersama",
       description:
-        "Ruang untuk mempertemukan individu dengan mentor, profesional, rekan kerja, partner usaha, dan peluang proyek kolaboratif.",
-      formats: ["Mentoring", "Jejaring Profesional", "Proyek Bersama"],
+        "Ruang yang mempertemukan kawan-kawan dengan pendamping belajar, pelaku berpengalaman, rekan kerja, mitra usaha, dan peluang garapan bersama.",
+      formats: ["Pendampingan Sebaya", "Jejaring Rekan Karya", "Prakarsa Bersama"],
     },
     {
       number: "06",
-      category: "Kreativitas",
-      title: "Showcase & Creative Economy",
+      category: "Daya Cipta",
+      title: "Pameran Karya & Usaha Kreatif",
       description:
-        "Kesempatan memperkenalkan karya, menampilkan kreativitas, mengembangkan produk, serta menjangkau peluang ekonomi kreatif yang bermakna.",
-      formats: ["Pameran Karya", "Kurasi Produk", "Peluang Ekonomi"],
+        "Kesempatan memperkenalkan buah tangan, menampilkan daya cipta, meracik karya bernilai guna, serta membuka jalan usaha mandiri.",
+      formats: ["Gelar Karya", "Pendampingan Karya", "Peluang Usaha Mandiri"],
     },
     {
       number: "07",
-      category: "Kolaborasi",
-      title: "Social Contribution & Community Projects",
+      category: "Kerja Bersama",
+      title: "Aksi Sosial & Gotong Royong",
       description:
-        "Kegiatan kolaboratif untuk mengembangkan kepedulian sosial, pemberdayaan, dan kontribusi nyata bagi harmoni masyarakat sekitar.",
-      formats: ["Aksi Sosial", "Pemberdayaan", "Proyek Komunitas"],
+        "Kegiatan gotong royong untuk menumbuhkan kepedulian sosial, penguatan kemandirian warga, dan sumbangsih nyata bagi kerukunan sekitar.",
+      formats: ["Aksi Sosial", "Penguatan Warga", "Gerakan Bersama"],
     },
   ],
 
@@ -514,82 +514,82 @@ export const pagesData = {
     eightPrinciples: [
       {
         num: "01",
-        en: "Human Dignity",
+        tag: "Kemuliaan Insan",
         idTitle: "Martabat Manusia",
-        desc: "Setiap orang memiliki nilai dan martabat yang tidak ditentukan oleh gelar, jabatan, kekayaan, kemampuan, maupun pencapaian.",
+        desc: "Setiap orang memiliki harga diri yang tak ditentukan oleh gelar, jabatan, kekayaan, kemampuan, maupun pencapaian.",
       },
       {
         num: "02",
-        en: "Inclusivity",
+        tag: "Merangkul Semua",
         idTitle: "Keterbukaan",
         desc: "Kami menghargai keberagaman latar belakang, pengalaman, usia, pendidikan, budaya, dan keyakinan.",
       },
       {
         num: "03",
-        en: "Lifelong Learning",
-        idTitle: "Pembelajaran Sepanjang Hayat",
-        desc: "Kami percaya setiap orang selalu memiliki kesempatan untuk belajar, memperbaiki diri, dan memperluas pemahaman.",
+        tag: "Tak Usai Belajar",
+        idTitle: "Belajar Sepanjang Hayat",
+        desc: "Kami percaya setiap orang selalu punya kesempatan untuk belajar, memperbaiki diri, dan memperluas pemahaman.",
       },
       {
         num: "04",
-        en: "Intellectual Humility",
-        idTitle: "Kerendahan Hati Intelektual",
-        desc: "Tidak seorang pun memiliki seluruh jawaban. Kami mendorong dialog, keterbukaan terhadap bukti, dan kesediaan mengoreksi diri.",
+        tag: "Tahu Batas Tahu",
+        idTitle: "Rendah Hati dalam Berilmu",
+        desc: "Tak seorang pun tahu segalanya. Di sini kita biasa bertukar pikiran, terbuka pada kenyataan yang jernih, dan legawa mengakui bila keliru.",
       },
       {
         num: "05",
-        en: "Integrity",
-        idTitle: "Integritas",
-        desc: "Kami menghargai kejujuran, tanggung jawab, sumber pengetahuan, dan batas kompetensi dalam menyampaikan informasi.",
+        tag: "Lurus Hati",
+        idTitle: "Kejujuran & Amanah",
+        desc: "Kami menjunjung kejujuran, tanggung jawab, kejelasan sumber ilmu, dan batas keahlian saat menyampaikan keterangan.",
       },
       {
         num: "06",
-        en: "Collaboration",
-        idTitle: "Kolaborasi",
-        desc: "Kami mendorong hubungan yang saling mendukung, berbagi kesempatan, dan menciptakan manfaat bersama.",
+        tag: "Jalan Bersama",
+        idTitle: "Gotong Royong",
+        desc: "Kami mendorong hubungan yang saling menopang, berbagi kesempatan, dan melahirkan manfaat bersama.",
       },
       {
         num: "07",
-        en: "Responsibility",
+        tag: "Sadar Dampak",
         idTitle: "Tanggung Jawab",
-        desc: "Setiap kebebasan dan kemampuan perlu disertai kesadaran terhadap dampak tindakan kita bagi orang lain dan lingkungan.",
+        desc: "Setiap kebebasan dan kemampuan perlu disertai kesadaran akan akibat tindakan kita bagi orang lain dan lingkungan.",
       },
       {
         num: "08",
-        en: "Meaningful Contribution",
-        idTitle: "Kontribusi Bermakna",
-        desc: "Kami mendorong setiap individu menggunakan kemampuan, pengalaman, dan sumber daya yang dimiliki untuk memberi manfaat bagi kehidupan.",
+        tag: "Membawa Manfaat",
+        idTitle: "Sumbangsih Bermakna",
+        desc: "Kami mengajak setiap orang menggunakan kemampuan, pengalaman, dan bekal yang dimiliki untuk kebaikan kehidupan.",
       },
     ],
 
     sevenTogetherness: [
       {
-        title: "Inklusif",
-        desc: "Setiap orang memiliki kesempatan yang sama untuk hadir dan berpartisipasi.",
+        title: "Terbuka bagi Semua",
+        desc: "Setiap orang memiliki kesempatan yang sama untuk hadir dan ambil bagian.",
       },
       {
         title: "Saling Menghargai",
-        desc: "Tidak merendahkan seseorang karena perbedaan latar belakang atau pemikiran.",
+        desc: "Tidak merendahkan sesama karena perbedaan latar belakang atau pemikiran.",
       },
       {
-        title: "Terbuka",
-        desc: "Bersedia mendengar dan mempertimbangkan perspektif baru dengan lapang.",
+        title: "Lapang Menerima",
+        desc: "Bersedia mendengar dan menimbang sudut pandang baru dengan hati lapang.",
       },
       {
-        title: "Kritis",
-        desc: "Tidak menerima gagasan begitu saja, tetapi mau mempelajari dan mengujinya.",
+        title: "Jernih Menimbang",
+        desc: "Tidak menelan gagasan begitu saja, tetapi mau mempelajari dan mengujinya.",
       },
       {
         title: "Bertanggung Jawab",
-        desc: "Membedakan pengalaman pribadi, opini, dan informasi yang memiliki dasar ilmiah.",
+        desc: "Membedakan pengalaman pribadi, pendapat pribadi, dan keterangan berdasar bukti nyata.",
       },
       {
-        title: "Kolaboratif",
-        desc: "Mengembangkan potensi bersama, bukan berlomba merasa paling unggul.",
+        title: "Saling Menopang",
+        desc: "Mengasah kemampuan bersama, bukan berlomba merasa paling unggul.",
       },
       {
-        title: "Bermakna",
-        desc: "Mengarahkan pengetahuan, potensi, dan karya untuk menghadirkan manfaat.",
+        title: "Membawa Manfaat",
+        desc: "Mengarahkan pengetahuan, bakat, dan karya untuk menghadirkan kebaikan nyata.",
       },
     ],
   },
@@ -603,31 +603,31 @@ export const pagesData = {
         phase: "Bab 01 · Titik Awal",
         title: "Kegelisahan & Harapan dari Bojonegoro",
         quote: "Setiap perjalanan besar selalu memiliki titik awal.",
-        body: "Teras Makna tumbuh dari Bojonegoro—lahir dari sebuah kegelisahan sekaligus harapan: bagaimana jika lebih banyak manusia, khususnya generasi muda, memiliki ruang aman untuk mengenal dirinya, menyadari potensinya, dan menemukan arah kehidupan yang benar-benar bermakna?",
+        body: "Teras Makna tumbuh dari Bojonegoro — lahir dari kegelisahan sekaligus harapan: bagaimana jika lebih banyak orang, khususnya anak-anak muda, punya ruang aman untuk mengenal diri, menyadari bakat dan kemampuannya, serta menemukan arah hidup yang sungguh bermakna?",
       },
       {
         phase: "Bab 02 · Kesadaran Daerah",
-        title: "Potensi Ada di Setiap Daerah",
+        title: "Bakat & Kebaikan Ada di Setiap Daerah",
         quote: "Bukan karena tiada bakat, melainkan karena belum ada ruang yang aman.",
-        body: "Di setiap daerah terdapat begitu banyak manusia dengan gagasan, keterampilan, dan cerita hidup yang berharga. Ada yang punya ide namun belum menemukan ruang menyampaikannya; ada yang kaya pengalaman namun tak sadar bahwa kisahnya bisa menjadi cahaya bagi orang lain.",
+        body: "Di setiap daerah terdapat begitu banyak manusia dengan gagasan, keterampilan, dan cerita hidup yang berharga. Ada yang punya gagasan namun belum menemukan ruang menyampaikannya; ada yang kaya pengalaman namun tak sadar bahwa kisahnya bisa menjadi pelita bagi orang lain.",
       },
       {
         phase: "Bab 03 · Melampaui Batas",
         title: "Dari Bojonegoro untuk Perjalanan yang Lebih Luas",
-        quote: "Bojonegoro adalah akar, namun nilainya melampaui batas geografis.",
-        body: "Kami ingin gagasan ini bertumbuh, menjangkau lebih banyak wilayah di Indonesia, dan menjadi ruang yang dapat diakses siapa pun—tanpa dibatasi usia, gelar pendidikan, pekerjaan, status sosial, maupun pengalaman hidup.",
+        quote: "Bojonegoro adalah akar, namun nilainya menembus batas wilayah.",
+        body: "Kami ingin gagasan ini bertumbuh, menjangkau lebih banyak wilayah di Indonesia, dan menjadi ruang yang bisa disinggahi siapa saja — tanpa terhalang usia, gelar pendidikan, pekerjaan, derajat hidup, maupun pengalaman.",
       },
       {
-        phase: "Bab 04 · Transformasi",
-        title: "Dari Ruang Perjumpaan Menjadi Ekosistem",
-        quote: "Dari perkenalan → pembelajaran → pertumbuhan → karya → kontribusi.",
-        body: "Teras Makna tidak berhenti sebagai tempat berkumpul. Kami menumbuhkan ekosistem tempat orang dapat belajar tanpa merasa rendah diri, bertanya tanpa takut dihakimi, berkarya tanpa harus sempurna, dan berbagi tanpa merasa paling tahu.",
+        phase: "Bab 04 · Bertumbuh Lebih Utuh",
+        title: "Dari Tempat Bertemu Menjadi Rumah Tumbuh",
+        quote: "Dari kenalan → belajar bersama → bertumbuh → berkarya → memberi manfaat.",
+        body: "Teras Makna tidak berhenti sebagai tempat berkumpul. Kami merawat lingkungan tempat orang bisa belajar tanpa merasa rendah diri, bertanya tanpa takut dihakimi, berkarya tanpa harus sempurna, dan berbagi tanpa merasa paling tahu.",
       },
       {
-        phase: "Bab 05 · Keberlanjutan",
+        phase: "Bab 05 · Menjaga Nyala",
         title: "Perjalanan yang Terus Dilanjutkan",
         quote: "Bukan tentang siapa yang membangunnya, melainkan berapa banyak manusia yang bertumbuh melaluinya.",
-        body: "Teras Makna bukan gagasan yang selesai dalam satu waktu. Ia adalah perjalanan hidup yang terus dibangun, dipelajari, dan dikembangkan bersama oleh setiap manusia yang hadir di dalamnya.",
+        body: "Teras Makna bukan gagasan yang selesai dalam satu waktu. Ia adalah perjalanan hidup yang terus dibangun, dipelajari, dan dirawat bersama oleh setiap orang yang hadir di dalamnya.",
       },
     ],
   },
@@ -638,18 +638,18 @@ export const pagesData = {
   join: {
     whatYouFind: [
       "Kesempatan belajar dan memperluas wawasan lintas bidang.",
-      "Ruang yang aman untuk mengenal dan mengembangkan diri.",
-      "Lingkungan perjumpaan dengan beragam perspektif dan generasi.",
-      "Kesempatan mengeksplorasi minat, bakat, dan kreativitas.",
-      "Relasi, teman perjalanan, mentor, dan peluang kolaborasi.",
+      "Ruang yang aman untuk mengenal dan mengasah diri.",
+      "Lingkungan perjumpaan dengan beragam sudut pandang dan lintas usia.",
+      "Kesempatan menggali minat, bakat, dan daya cipta.",
+      "Kenalan baru, teman seperjalanan, pendamping belajar, dan peluang berkarya bersama.",
       "Ruang untuk berbagi pengalaman dan memperkenalkan karya.",
-      "Kesempatan mengambil bagian dalam kegiatan sosial yang bermanfaat.",
+      "Kesempatan ikut serta dalam kegiatan kebaikan bagi masyarakat sekitar.",
     ],
     whatWeHope: [
-      "Kesediaan untuk saling menghormati sesama tanpa memandang latar belakang.",
-      "Sikap terbuka untuk terus belajar dan mendengarkan perspektif baru.",
-      "Menjaga integritas dan tanggung jawab dalam berbagi gagasan.",
-      "Ikut merawat ruang yang aman, hangat, dan suportif bersama-sama.",
+      "Kesediaan saling menghormati sesama tanpa memandang latar belakang.",
+      "Sikap terbuka untuk terus belajar dan mendengarkan sudut pandang baru.",
+      "Menjaga kejujuran dan tanggung jawab saat berbagi gagasan.",
+      "Ikut merawat ruang yang aman, hangat, dan saling mendukung bersama-sama.",
     ],
   },
 } as const;

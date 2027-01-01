@@ -8,9 +8,9 @@ const categories = [
   "Semua",
   "Pembelajaran",
   "Pertumbuhan Diri",
-  "Kreativitas",
-  "Komunitas",
-  "Kolaborasi",
+  "Daya Cipta",
+  "Paguyuban",
+  "Kerja Bersama",
 ] as const;
 
 export function InteractiveProgramsFilter() {
@@ -59,8 +59,8 @@ export function InteractiveProgramsFilter() {
         aria-live="polite"
         className="mb-8 text-center text-xs text-[var(--text-muted)]"
       >
-        Menampilkan {filtered.length} dari {pagesData.programs.length} pilar
-        program
+        Menampilkan {filtered.length} dari {pagesData.programs.length} ragam
+        kegiatan
       </p>
 
       {/* Symmetrical Program Cards Grid (zero orphan #07!) */}
@@ -91,7 +91,7 @@ export function InteractiveProgramsFilter() {
                   <div className="flex items-center justify-between gap-2">
                     <span className="font-mono text-sm font-medium text-[var(--accent-gold-ink)]">
                       {prog.number}
-                      {isFeatured && " · Program Aktif Utama"}
+                      {isFeatured && " · Kegiatan Utama yang Berjalan"}
                     </span>
                     <span className="rounded-full border border-[var(--border-subtle)] bg-[var(--bg-secondary)] px-3 py-1 font-sans text-xs font-medium text-[var(--accent-teal)]">
                       {prog.category}

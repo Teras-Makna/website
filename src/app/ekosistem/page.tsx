@@ -8,9 +8,9 @@ import { KnowledgeGraph } from "@/components/KnowledgeGraph";
 import { Reveal } from "@/components/Reveal";
 
 export const metadata: Metadata = {
-  title: "Ekosistem Teras Makna",
+  title: "Ruang Tumbuh Teras Makna",
   description:
-    "Enam ruang pertumbuhan yang saling terhubung, graf jejaring makna 7 perspektif, dan peta jalan platform digital Teras Makna.",
+    "Enam ruang pertumbuhan yang saling terhubung, peta jejaring makna 7 sudut pandang, dan rencana wadah digital Teras Makna.",
 };
 
 const productIcons = {
@@ -23,14 +23,14 @@ export default function EkosistemPage() {
   return (
     <div>
       <PageHero
-        eyebrow="Ekosistem Pertumbuhan"
+        eyebrow="Rumah Tumbuh Bersama"
         title="Enam Ruang yang"
         highlight="Saling Terhubung"
-        subtitle="Manusia adalah kesatuan yang utuh. Pikiran, emosi, tubuh, kesadaran, nilai kehidupan, kreativitas, dan kontribusi saling memengaruhi—karena itu pertumbuhan tidak dibangun hanya dari satu bidang."
-        breadcrumb="Ekosistem"
+        subtitle="Manusia adalah kesatuan yang utuh. Pikiran, perasaan, tubuh, kesadaran, nilai hidup, daya cipta, dan sumbangsih saling memengaruhi — karena itu pertumbuhan tidak dibangun hanya dari satu bidang."
+        breadcrumb="Ruang Tumbuh"
         imageSrc="/images/ecosystem-spiral.webp"
         imageAlt="Ilustrasi astrolab geometri sakral ekosistem Teras Makna"
-        imageCaption="Satu Ekosistem · Banyak Pintu Masuk"
+        imageCaption="Satu Rumah Tumbuh · Banyak Pintu Masuk"
       />
 
       {/* 01 · Interactive 6 Spaces Explorer (Horizontal tabs) */}
@@ -41,7 +41,7 @@ export default function EkosistemPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal className="mb-10 max-w-2xl">
             <span className="font-sans text-xs font-semibold uppercase tracking-[0.16em] text-[var(--accent-gold-ink)]">
-              01 · Eksplorasi 6 Ruang
+              01 · Menjelajahi 6 Ruang
             </span>
             <h2 className="mt-3 font-serif text-[1.85rem] leading-[1.18] font-semibold sm:text-4xl lg:text-[2.625rem]">
               Pilih Ruang yang Menyapamu Hari Ini
@@ -62,15 +62,17 @@ export default function EkosistemPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal className="mb-10 max-w-2xl">
             <span className="font-sans text-xs font-semibold uppercase tracking-[0.16em] text-[var(--accent-teal)]">
-              02 · Kerangka 7 Perspektif
+              02 · Kerangka 7 Sudut Pandang
             </span>
             <h2 className="mt-3 font-serif text-[1.85rem] leading-[1.18] font-semibold sm:text-4xl lg:text-[2.625rem]">
-              Graf Jejaring Makna
+              Peta Jejaring Makna
             </h2>
             <p className="mt-3 max-w-[62ch] text-base leading-relaxed text-[var(--text-secondary)]">
-              Ketujuh perspektif ini adalah jendela untuk memahami manusia dan
-              kehidupan—termasuk <strong>Psikologi &amp; Penyembuhan</strong>{" "}
-              (TRE, Letting-In, Shadow &amp; Inner Child).
+              Ketujuh sudut pandang ini adalah jendela untuk memahami manusia
+              dan kehidupan — termasuk{" "}
+              <strong>Ilmu Jiwa &amp; Pemulihan</strong> (olah tubuh pelepas
+              tegang TRE, merengkuh rasa letting-in, serta sisi gelap &amp; luka
+              masa kecil).
             </p>
           </Reveal>
 
@@ -88,7 +90,7 @@ export default function EkosistemPage() {
               03 · Peta Jalan Digital
             </span>
             <h2 className="mt-3 font-serif text-[1.85rem] leading-[1.18] font-semibold sm:text-4xl lg:text-[2.625rem]">
-              Platform yang Sedang Kami Tumbuhkan
+              Wadah Digital yang Sedang Kami Tumbuhkan
             </h2>
             <p className="mt-4 max-w-[60ch] text-base leading-relaxed text-[var(--text-secondary)]">
               Selain lingkar perjumpaan dan kegiatan komunitas, kami menyiapkan
@@ -128,13 +130,15 @@ export default function EkosistemPage() {
                     </div>
 
                     <div className="flex md:col-span-3 md:justify-end">
-                      <Link
-                        href={`/bergabung?interest=${prod.id}`}
+                      <a
+                        href={siteConfig.links.telegramCommunity}
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border-strong)] bg-[var(--bg-card)] px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.1em] text-[var(--accent-gold-ink)] transition-colors hover:border-[var(--accent-gold)] hover:bg-[var(--accent-gold-soft)]"
                       >
-                        Daftar Akses Awal
+                        Ikuti Kabar di Telegram
                         <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                      </Link>
+                      </a>
                     </div>
                   </article>
                 </Reveal>

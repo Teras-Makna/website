@@ -6,20 +6,20 @@ import { InteractiveProgramsFilter } from "@/components/InteractiveProgramsFilte
 import { Reveal } from "@/components/Reveal";
 
 export const metadata: Metadata = {
-  title: "Program & Kegiatan",
+  title: "Agenda & Kegiatan",
   description:
-    "Tujuh pilar program dan kegiatan Teras Makna: pembelajaran, refleksi diri, workshop kreatif, kopdar dialog, mentoring, showcase karya, dan kontribusi sosial.",
+    "Tujuh ragam kegiatan Teras Makna: belajar bersama, perenungan diri, bengkel karya, kopdar warga, pendampingan, pameran karya, dan aksi sosial gotong royong.",
 };
 
 export default function ProgramPage() {
   return (
     <div>
       <PageHero
-        eyebrow="Program & Kegiatan"
+        eyebrow="Agenda & Kegiatan"
         title="Menghidupkan Gagasan Melalui"
         highlight="Pengalaman Nyata"
         subtitle="Teras Makna tidak berhenti sebagai kumpulan gagasan. Kami menghadirkan ruang pengalaman tempat setiap orang belajar, mencoba, gagal, berdiskusi, berkarya, dan bertumbuh bersama."
-        breadcrumb="Program"
+        breadcrumb="Kegiatan"
         variant="editorial"
       />
 
@@ -28,10 +28,10 @@ export default function ProgramPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal className="mx-auto mb-10 max-w-2xl text-center">
             <span className="font-sans text-xs font-semibold uppercase tracking-[0.16em] text-[var(--accent-gold-ink)]">
-              01 · Tujuh Pilar Kegiatan
+              01 · Tujuh Ragam Kegiatan
             </span>
             <h2 className="mt-3 font-serif text-[1.85rem] leading-[1.18] font-semibold sm:text-4xl lg:text-[2.625rem]">
-              Eksplorasi Program Kami
+              Jelajahi Kegiatan Kami
             </h2>
           </Reveal>
 
@@ -53,7 +53,7 @@ export default function ProgramPage() {
                 <div className="lg:col-span-7">
                   <span className="inline-flex items-center gap-2 rounded-full border border-[var(--accent-teal)] bg-[var(--accent-teal-soft)] px-3.5 py-1 font-sans text-xs font-semibold uppercase tracking-[0.12em] text-[var(--accent-teal)]">
                     <Users className="h-3.5 w-3.5" aria-hidden="true" />
-                    Aktif Berjalan · Kopdar &amp; Dialog
+                    Aktif Berjalan · Kopdar &amp; Obrolan Hangat
                   </span>
                   <h2 className="mt-4 font-serif text-3xl leading-[1.18] font-semibold sm:text-4xl">
                     Bertumbuh Melalui Perjumpaan
@@ -72,14 +72,14 @@ export default function ProgramPage() {
                     href="/bergabung"
                     className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[var(--brand-gold-btn)] px-6 py-3.5 text-sm font-semibold text-[var(--text-on-gold)] transition-opacity hover:opacity-90 sm:w-auto"
                   >
-                    Gabung Telegram &amp; Info Kopdar
+                    Gabung Telegram &amp; Kabar Kopdar
                     <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                   </Link>
                   <Link
                     href="/komunitas"
                     className="inline-flex w-full items-center justify-center gap-1.5 rounded-full border border-[var(--border-strong)] px-6 py-3 text-sm font-medium text-[var(--text-primary)] hover:border-[var(--accent-gold)] hover:text-[var(--accent-gold-ink)] sm:w-auto"
                   >
-                    Kenali Budaya Komunitas
+                    Kenali Budaya Paguyuban
                   </Link>
                 </div>
               </div>

@@ -142,7 +142,7 @@ export function InteractiveQuestions() {
               <div>
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border-strong)] bg-[var(--bg-secondary)] px-3 py-1 font-sans text-xs font-semibold uppercase tracking-[0.12em] text-[var(--accent-gold-ink)]">
                   <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-                  Resonansi · {active.tag}
+                  Gema Renungan · {active.tag}
                 </span>
 
                 <p className="mt-6 text-lg leading-relaxed text-[var(--text-primary)]">
@@ -157,10 +157,9 @@ export function InteractiveQuestions() {
                     aria-hidden="true"
                   />
                   <p className="text-sm leading-relaxed text-[var(--text-secondary)]">
-                    Kami percaya bahwa manusia tidak hanya membutuhkan tempat
-                    untuk memperoleh pengetahuan, tetapi juga ruang yang aman
-                    untuk mengenal dirinya, menemukan arah, dan bertumbuh
-                    bersama.
+                    Kami percaya manusia bukan hanya butuh tempat menimba ilmu,
+                    melainkan juga beranda yang aman untuk mengenal dirinya
+                    sendiri, meraba arah, dan bertumbuh bersama.
                   </p>
                 </div>
               </div>

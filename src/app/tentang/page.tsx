@@ -31,7 +31,7 @@ export default function TentangPage() {
         breadcrumb="Tentang"
         imageSrc="/images/community-terrace.webp"
         imageAlt="Ilustrasi ruang perjumpaan Teras Makna"
-        imageCaption="Teras Makna Indonesia · Ruang Perjumpaan & Refleksi"
+        imageCaption="Teras Makna Indonesia · Beranda Singgah & Perenungan"
       />
 
       {/* 01 · Mengapa Nama Teras Makna */}
@@ -39,7 +39,7 @@ export default function TentangPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal className="max-w-2xl">
             <span className="font-sans text-xs font-semibold uppercase tracking-[0.16em] text-[var(--accent-gold-ink)]">
-              01 · Filosofi Nama
+              01 · Arti di Balik Nama
             </span>
             <h2 className="mt-3 font-serif text-[1.85rem] leading-[1.18] font-semibold sm:text-4xl lg:text-[2.625rem]">
               Mengapa Nama Teras Makna?
@@ -52,7 +52,7 @@ export default function TentangPage() {
                 <article className="surface-card h-full rounded-3xl p-8 sm:p-10">
                   <div className="flex items-center justify-between">
                     <span className="font-mono text-xs font-medium text-[var(--accent-gold-ink)]">
-                      0{idx + 1} · Esensi Kata
+                      0{idx + 1} · Makna Kata
                     </span>
                     <TerasEmblem className="h-8 w-8 text-[var(--accent-gold)] opacity-75" />
                   </div>
@@ -87,13 +87,13 @@ export default function TentangPage() {
             <Reveal className="lg:col-span-4">
               <div className="lg:sticky lg:top-28">
                 <span className="font-sans text-xs font-semibold uppercase tracking-[0.16em] text-[var(--accent-gold-ink)]">
-                  02 · Landasan Filosofis
+                  02 · Pijakan Dasar
                 </span>
                 <h2 className="mt-3 font-serif text-[1.85rem] leading-[1.18] font-semibold sm:text-4xl lg:text-[2.625rem]">
-                  Lima Gagasan Utama
+                  Lima Pegangan Kami
                 </h2>
                 <p className="mt-4 max-w-[38ch] text-base leading-relaxed text-[var(--text-secondary)]">
-                  Pijakan yang menyatukan arah berpikir, berelasi, dan berkarya
+                  Pijakan yang menyatukan cara berpikir, bergaul, dan berkarya
                   di seluruh ruang Teras Makna.
                 </p>
               </div>
@@ -131,7 +131,7 @@ export default function TentangPage() {
               03 · Perubahan yang Ingin Dihadirkan
             </span>
             <h2 className="mt-3 font-serif text-[1.85rem] leading-[1.18] font-semibold sm:text-4xl lg:text-[2.625rem]">
-              Empat Lingkup Dampak bagi Kehidupan
+              Empat Jejak Kebaikan bagi Kehidupan
             </h2>
           </Reveal>
 
@@ -185,13 +185,13 @@ export default function TentangPage() {
               <div className="surface-card h-full rounded-3xl p-7 sm:p-9">
                 <span className="inline-flex items-center gap-1.5 font-sans text-xs font-semibold uppercase tracking-[0.14em] text-[var(--accent-teal)]">
                   <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" />
-                  Komitmen &amp; Orientasi Kehidupan
+                  Janji &amp; Arah Hidup
                 </span>
                 <p className="mt-4 text-[15px] leading-relaxed text-[var(--text-secondary)]">
-                  Spiritualitas bagi Teras Makna bukan alat untuk membandingkan
-                  manusia, melainkan ruang refleksi tentang nilai, kesadaran,
-                  hubungan dengan Sang Pencipta, dan tanggung jawab terhadap
-                  kehidupan.
+                  Penghayatan batin bagi Teras Makna bukan alat untuk
+                  membandingkan manusia, melainkan ruang perenungan tentang
+                  nilai, kesadaran, hubungan dengan Sang Pencipta, dan tanggung
+                  jawab terhadap kehidupan.
                 </p>
                 <ul className="mt-6 space-y-3.5">
                   {commitments.map((c, i) => (

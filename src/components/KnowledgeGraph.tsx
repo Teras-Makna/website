@@ -27,7 +27,7 @@ const categoryMeta: Record<
     dotColor: "var(--accent-gold)",
   },
   logika: {
-    label: "Dimensi Logika",
+    label: "Sisi Nalar & Kenyataan",
     badgeClass:
       "border-[var(--accent-teal)] bg-[var(--accent-teal-soft)] text-[var(--accent-teal)]",
     dotColor: "var(--accent-teal)",
@@ -39,13 +39,13 @@ const categoryMeta: Record<
     dotColor: "var(--accent-gold)",
   },
   penyembuhan: {
-    label: "Psikologi & Pemulihan",
+    label: "Ilmu Jiwa & Pemulihan",
     badgeClass:
       "border-[var(--accent-teal)] bg-[var(--accent-teal-soft)] text-[var(--accent-teal)]",
     dotColor: "var(--accent-teal)",
   },
   ekspresi: {
-    label: "Ekspresi & Karya",
+    label: "Ungkapan Rasa & Karya",
     badgeClass:
       "border-[var(--border-strong)] bg-[var(--accent-gold-soft)] text-[var(--accent-gold-ink)]",
     dotColor: "var(--accent-gold)",
@@ -245,7 +245,7 @@ export function KnowledgeGraph() {
       <div className="space-y-3 md:hidden">
         <div className="flex items-center gap-2 font-sans text-xs font-semibold uppercase tracking-[0.14em] text-[var(--accent-gold-ink)]">
           <Share2 className="h-3.5 w-3.5" aria-hidden="true" />
-          Eksplorasi 7 Bidang &amp; Sub-Simpul
+          Jelajahi 7 Bidang &amp; Cabangnya
         </div>
         {positionedNodes.map((node) => {
           const isOpen = node.id === activeParentId;
@@ -274,7 +274,7 @@ export function KnowledgeGraph() {
                       {node.label}
                     </div>
                     <div className="text-xs text-[var(--text-muted)]">
-                      {node.positionedChildren.length} cabang sub-simpul
+                      {node.positionedChildren.length} cabang bahasan
                     </div>
                   </div>
                 </div>
@@ -340,10 +340,10 @@ export function KnowledgeGraph() {
           <div className="mb-3 flex flex-wrap items-center justify-between gap-2 text-xs">
             <span className="inline-flex items-center gap-1.5 font-sans font-semibold uppercase tracking-[0.14em] text-[var(--accent-gold-ink)]">
               <Share2 className="h-3.5 w-3.5" aria-hidden="true" />
-              Graf Jejaring Makna · 2 Tingkat
+              Peta Keterhubungan Makna · 2 Lapis
             </span>
             <span className="text-[var(--text-muted)]">
-              Klik bidang untuk membuka cabang sub-simpul
+              Klik tiap bidang untuk melihat cabang bahasannya
             </span>
           </div>
 
@@ -484,7 +484,7 @@ export function KnowledgeGraph() {
                             aria-pressed={isExpanded ? isSubSelected : undefined}
                             aria-label={
                               isExpanded
-                                ? `Sub-simpul ${child.label} di bawah ${parent.label}`
+                                ? `Cabang ${child.label} di bawah ${parent.label}`
                                 : undefined
                             }
                             onKeyDown={(e) => {
@@ -744,7 +744,7 @@ export function KnowledgeGraph() {
                         onClick={() => setActiveSubId(null)}
                         className="text-xs text-[var(--text-muted)] underline-offset-4 hover:text-[var(--accent-gold-ink)] hover:underline"
                       >
-                        Kembali ke induk
+                        Kembali ke topik utama
                       </button>
                     )}
                   </div>

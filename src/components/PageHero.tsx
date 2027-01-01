@@ -38,7 +38,7 @@ export function PageHero({
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Semantic Breadcrumb */}
         <nav
-          aria-label="Breadcrumb"
+          aria-label="Jejak halaman"
           className={`mb-5 ${mode === "centered" ? "flex justify-center" : ""}`}
         >
           <ol className="flex items-center gap-1.5 font-sans text-xs text-[var(--text-muted)]">

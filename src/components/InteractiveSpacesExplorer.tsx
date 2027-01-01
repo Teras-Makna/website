@@ -98,7 +98,7 @@ function InteractiveSpacesInner() {
             <div className="space-y-6 lg:col-span-5 lg:border-l lg:border-[var(--border-subtle)] lg:pl-8">
               <div>
                 <div className="mb-3 font-sans text-xs font-semibold uppercase tracking-[0.14em] text-[var(--text-muted)]">
-                  Topik Eksplorasi Utama
+                  Pokok Bahasan Utama
                 </div>
                 <div className="flex flex-wrap gap-2">
                   {active.topics.map((topic) => (

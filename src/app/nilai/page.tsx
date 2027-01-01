@@ -20,7 +20,7 @@ export default function NilaiPage() {
         eyebrow="Nilai & Prinsip"
         title="Pertumbuhan yang Sehat Membutuhkan"
         highlight="Fondasi yang Kuat"
-        subtitle="Keterbukaan membutuhkan tanggung jawab. Kebebasan membutuhkan etika. Pertumbuhan membutuhkan nilai yang menjadi pegangan bersama agar ruang ini tetap aman dan bermartabat."
+        subtitle="Keterbukaan membutuhkan tanggung jawab. Kebebasan membutuhkan adab. Pertumbuhan membutuhkan nilai yang menjadi pegangan bersama agar ruang ini tetap aman dan bermartabat."
         breadcrumb="Nilai & Prinsip"
         variant="centered"
       />
@@ -47,7 +47,7 @@ export default function NilaiPage() {
                         {p.num}
                       </span>
                       <span className="font-sans text-xs font-medium text-[var(--accent-teal)]">
-                        {p.en}
+                        {p.tag}
                       </span>
                     </div>
                     <h3 className="mt-4 font-serif text-2xl font-semibold text-[var(--text-primary)]">
@@ -118,10 +118,10 @@ export default function NilaiPage() {
                 </h2>
                 <p className="mx-auto mt-4 max-w-[64ch] text-base leading-relaxed text-[var(--text-secondary)]">
                   Aman bukan berarti bebas dari perbedaan pendapat atau kritik.
-                  Aman berarti setiap orang dapat belajar, bertanya, berekspresi,
-                  dan berkembang tanpa direndahkan, dipermalukan,
-                  didiskriminasi, atau dieksploitasi. Kami menghargai manusia
-                  sekaligus tetap kritis terhadap gagasan.
+                  Aman berarti setiap orang dapat belajar, bertanya,
+                  menyatakan diri, dan bertumbuh tanpa direndahkan, dipermalukan,
+                  dibeda-bedakan, atau dimanfaatkan sepihak. Kami menghormati
+                  manusianya sekaligus tetap jernih menguji gagasannya.
                 </p>
 
                 <blockquote className="mt-7 font-serif text-2xl italic leading-snug text-[var(--accent-gold)] sm:text-3xl">

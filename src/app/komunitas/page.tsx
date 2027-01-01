@@ -7,9 +7,9 @@ import { InteractiveCharacterGrid } from "@/components/InteractiveCharacterGrid"
 import { Reveal } from "@/components/Reveal";
 
 export const metadata: Metadata = {
-  title: "Komunitas Teras Makna",
+  title: "Paguyuban Teras Makna",
   description:
-    "Tidak harus hebat untuk bisa menjadi bagian dari Teras Makna. Kenali siapa yang tepat berada di sini, jalur masuk, manfaat, dan budaya komunitas kami.",
+    "Tidak harus hebat untuk bisa menjadi bagian dari Teras Makna. Kenali siapa yang tepat berada di sini, pintu masuk, manfaat, dan budaya paguyuban kami.",
 };
 
 export default function KomunitasPage() {
@@ -18,11 +18,11 @@ export default function KomunitasPage() {
   return (
     <div>
       <PageHero
-        eyebrow="Komunitas Teras Makna"
+        eyebrow="Paguyuban Teras Makna"
         title="Tidak Harus Hebat untuk"
         highlight="Menjadi Bagian dari Kami"
-        subtitle="Pelajar, mahasiswa, pekerja, profesional, pengusaha, seniman, orang tua, pendidik, maupun kamu yang sedang mencari arah baru—semua memiliki tempat yang setara di sini."
-        breadcrumb="Komunitas"
+        subtitle="Pelajar, mahasiswa, pekerja, pelaku usaha, seniman, orang tua, pendidik, maupun kamu yang sedang mencari arah baru — semua memiliki tempat yang setara di sini."
+        breadcrumb="Paguyuban"
         variant="editorial"
       />
 
@@ -37,8 +37,8 @@ export default function KomunitasPage() {
               Beragam Peran, Satu Meja Setara
             </h2>
             <p className="mt-3 max-w-[60ch] text-base leading-relaxed text-[var(--text-secondary)]">
-              Kamu tidak harus memiliki semua karakter ini. Bahkan seseorang
-              yang hanya ingin belajar mendengarkan pun tetap memiliki tempat.
+              Kamu tidak harus memiliki semua peran ini. Bahkan seseorang yang
+              hanya ingin belajar mendengarkan pun tetap memiliki tempat.
             </p>
           </Reveal>
 
@@ -99,7 +99,7 @@ export default function KomunitasPage() {
               Enam Ruang Pengalaman bagi Anggota
             </h2>
             <p className="mt-3 max-w-[60ch] text-base leading-relaxed text-[var(--text-secondary)]">
-              Kami tidak menjanjikan perubahan instan, namun kami menyediakan
+              Kami tidak menjanjikan perubahan seketika, namun kami menyediakan
               lingkungan yang mendukung proses bertumbuhmu.
             </p>
           </Reveal>
@@ -134,22 +134,22 @@ export default function KomunitasPage() {
                 </h2>
                 <p className="mt-3 max-w-[46ch] text-[15px] leading-relaxed text-[var(--text-secondary)]">
                   Mendengarkan adalah bagian dari belajar. Bertanya adalah
-                  bagian dari kontribusi. Berbagi pengalaman adalah sumber
-                  inspirasi.
+                  bagian dari sumbangsih. Berbagi pengalaman adalah pelita
+                  belajar bersama.
                 </p>
                 <div className="mt-7 flex flex-wrap gap-3">
                   <Link
                     href="/bergabung"
                     className="inline-flex items-center gap-2 rounded-full bg-[var(--brand-gold-btn)] px-6 py-3 text-sm font-semibold text-[var(--text-on-gold)] transition-opacity hover:opacity-90"
                   >
-                    Gabung Komunitas
+                    Gabung Paguyuban
                     <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                   </Link>
                   <Link
                     href="/program"
                     className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border-strong)] px-5 py-3 text-sm font-medium text-[var(--text-primary)] hover:border-[var(--accent-gold)] hover:text-[var(--accent-gold-ink)]"
                   >
-                    Lihat Program
+                    Lihat Kegiatan
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </Link>
                 </div>

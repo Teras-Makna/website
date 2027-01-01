@@ -20,7 +20,7 @@ export function InteractiveSixStages() {
           <div
             className="relative aspect-square w-full max-w-[300px]"
             role="region"
-            aria-label="Diagram interaktif 6 tahapan perjalanan pertumbuhan diri Teras Makna"
+            aria-label="Lingkaran 6 tahap perjalanan bertumbuh Teras Makna"
           >
             <svg viewBox="0 0 300 300" className="h-full w-full">
               {/* Outer guide ring */}
@@ -76,7 +76,7 @@ export function InteractiveSixStages() {
                     role="button"
                     tabIndex={0}
                     aria-current={isActive ? "step" : undefined}
-                    aria-label={`Tahap ${stage.step}: ${stage.en} (${stage.idTitle})`}
+                    aria-label={`Tahap ${stage.step}: ${stage.idTitle}`}
                     onKeyDown={(e) => {
                       if (e.key === "Enter" || e.key === " ") {
                         e.preventDefault();
@@ -181,7 +181,7 @@ export function InteractiveSixStages() {
               >
                 <div className="inline-flex items-center gap-1.5 font-sans text-xs font-semibold uppercase tracking-[0.14em] text-[var(--accent-gold-ink)]">
                   <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-                  {current.en}
+                  Langkah {current.step} · {current.subtitle}
                 </div>
 
                 <h3 className="mt-2 font-serif text-3xl font-semibold text-[var(--text-primary)] sm:text-4xl">

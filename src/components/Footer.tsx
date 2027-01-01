@@ -49,7 +49,7 @@ export function Footer() {
               </a>
               <a
                 href={`mailto:${siteConfig.links.email}`}
-                aria-label="Email Teras Makna"
+                aria-label="Kirim surel ke Teras Makna"
                 className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[var(--border-subtle)] bg-[var(--bg-card)] text-[var(--accent-gold-ink)] transition-colors hover:border-[var(--accent-gold)]"
               >
                 <Mail className="h-4 w-4" aria-hidden="true" />
@@ -107,7 +107,7 @@ export function Footer() {
           {/* Ruang & Partisipasi */}
           <div className="md:col-span-4">
             <h2 className="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-[var(--accent-gold-ink)]">
-              Ruang &amp; Partisipasi
+              Ruang &amp; Kebersamaan
             </h2>
             <ul className="mt-4 space-y-2.5 text-sm text-[var(--text-secondary)]">
               <li>
@@ -115,7 +115,7 @@ export function Footer() {
                   href="/ekosistem"
                   className="hover:text-[var(--accent-gold-ink)]"
                 >
-                  Ekosistem &amp; Graf Makna
+                  Ruang Tumbuh &amp; Peta Makna
                 </Link>
               </li>
               <li>
@@ -123,7 +123,7 @@ export function Footer() {
                   href="/komunitas"
                   className="hover:text-[var(--accent-gold-ink)]"
                 >
-                  Komunitas Teras Makna
+                  Paguyuban Teras Makna
                 </Link>
               </li>
               <li>
@@ -131,7 +131,7 @@ export function Footer() {
                   href="/program"
                   className="hover:text-[var(--accent-gold-ink)]"
                 >
-                  Program &amp; Kegiatan
+                  Agenda &amp; Kegiatan
                 </Link>
               </li>
               <li>
@@ -152,7 +152,7 @@ export function Footer() {
             {siteConfig.domain}
           </span>
           <span className="font-sans text-xs">
-            Ruang Refleksi, Pertumbuhan &amp; Kolaborasi
+            Ruang Merenung, Bertumbuh &amp; Berkarya Bersama
           </span>
         </div>
       </div>

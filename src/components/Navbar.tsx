@@ -46,7 +46,7 @@ export function Navbar() {
       }`}
     >
       <nav
-        aria-label="Navigasi Utama"
+        aria-label="Menu Utama"
         className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8"
       >
         {/* Brand */}
@@ -93,8 +93,8 @@ export function Navbar() {
             onClick={toggleTheme}
             aria-label={
               theme === "dark"
-                ? "Beralih ke mode terang"
-                : "Beralih ke mode gelap"
+                ? "Ganti ke tampilan terang"
+                : "Ganti ke tampilan gelap"
             }
             className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[var(--border-subtle)] bg-[var(--bg-card)] text-[var(--accent-gold-ink)] transition-colors hover:border-[var(--border-strong)]"
           >
@@ -122,7 +122,7 @@ export function Navbar() {
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-label={
-              mobileOpen ? "Tutup menu navigasi" : "Buka menu navigasi"
+              mobileOpen ? "Tutup menu" : "Buka menu"
             }
             aria-expanded={mobileOpen}
             aria-controls="mobile-nav-drawer"
@@ -172,7 +172,7 @@ export function Navbar() {
                 onClick={() => setMobileOpen(false)}
                 className="mt-3 inline-flex items-center justify-center gap-1.5 rounded-full bg-[var(--brand-gold-btn)] px-4 py-2.5 text-sm font-semibold text-[var(--text-on-gold)]"
               >
-                Bergabung Bersama Kami
+                Mari Bergabung
                 <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             </div>
