@@ -15,6 +15,7 @@ import { pagesData } from "@/config/pages";
 import { TorusKnotCanvas } from "./TorusKnotCanvas";
 import { InteractiveQuestions } from "./InteractiveQuestions";
 import { TerasArchDivider } from "./SacredGeometry";
+import { OfficialLogoSvg } from "./OfficialLogoSvg";
 import { Reveal } from "./Reveal";
 
 export function LandingPage() {
@@ -112,26 +113,20 @@ export function LandingPage() {
             </motion.div>
           </div>
 
-          {/* Official Teras Makna Logo Medallion (preserved exactly as provided) */}
+          {/* Official Teras Makna Logo — Transparent Precision Vector SVG */}
           <motion.div
             initial={{ opacity: 0, scale: 0.96 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.7, delay: 0.16 }}
-            className="flex justify-center md:col-span-5 md:justify-end"
+            className="flex flex-col items-center justify-center md:col-span-5 md:items-end"
           >
-            <div className="surface-card relative overflow-hidden rounded-3xl p-2.5 shadow-[0_0_50px_var(--glow-gold)]">
-              <div className="relative overflow-hidden rounded-2xl border border-[var(--border-subtle)] bg-[#0c2a42]">
-                <img
-                  src="/images/logo-teras-makna.jpg"
-                  alt="Logo Teras Makna — Ruang Refleksi & Kolaborasi"
-                  width={1024}
-                  height={571}
-                  fetchPriority="high"
-                  decoding="async"
-                  className="h-auto w-full max-w-[340px] object-contain sm:max-w-[380px] lg:max-w-[420px]"
-                />
-              </div>
-              <div className="px-3 pt-2.5 pb-1 text-center font-sans text-xs font-medium tracking-[0.12em] text-[var(--text-muted)]">
+            <div className="relative flex w-full max-w-[300px] flex-col items-center sm:max-w-[360px] lg:max-w-[410px]">
+              <div
+                aria-hidden="true"
+                className="ambient-gold-orb pointer-events-none absolute inset-0 -m-10 rounded-full opacity-75"
+              />
+              <OfficialLogoSvg className="relative h-auto w-full text-[var(--accent-gold)] drop-shadow-[0_10px_30px_rgba(0,0,0,0.18)]" />
+              <div className="mt-4 text-center font-sans text-xs font-medium tracking-[0.12em] text-[var(--text-muted)]">
                 Berakar di Bojonegoro · Indonesia
               </div>
             </div>
