@@ -119,7 +119,7 @@ export function InteractiveSixStages() {
                     <text
                       y="4"
                       textAnchor="middle"
-                      className="select-none font-mono text-[11px] font-semibold"
+                      className="select-none font-sans text-[11px] font-semibold tabular-nums"
                       fill={
                         isActive
                           ? "var(--text-on-gold)"
@@ -134,17 +134,25 @@ export function InteractiveSixStages() {
                 );
               })}
 
-              {/* Center readout with proper HTML wrapping via foreignObject */}
-              <foreignObject x="82" y="106" width="136" height="88">
-                <div className="flex h-full w-full flex-col items-center justify-center text-center">
-                  <span className="font-sans text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--accent-gold-ink)]">
-                    Tahap {current.step} / 06
-                  </span>
-                  <span className="mt-1 font-serif text-lg leading-tight font-semibold text-[var(--text-primary)]">
-                    {current.idTitle}
-                  </span>
-                </div>
-              </foreignObject>
+              {/* Center readout using pure SVG text (iOS Safari safe, zero foreignObject!) */}
+              <text
+                x="150"
+                y="138"
+                textAnchor="middle"
+                className="select-none font-sans text-[11px] font-semibold uppercase tracking-[0.14em]"
+                fill="var(--accent-gold-ink)"
+              >
+                Tahap {current.step} / 06
+              </text>
+              <text
+                x="150"
+                y="162"
+                textAnchor="middle"
+                className="select-none font-serif text-[19px] font-semibold"
+                fill="var(--text-primary)"
+              >
+                {current.idTitle}
+              </text>
             </svg>
           </div>
         </div>
@@ -159,7 +167,7 @@ export function InteractiveSixStages() {
                 aria-current={idx === activeIndex ? "step" : undefined}
                 aria-pressed={idx === activeIndex}
                 onClick={() => setActiveIndex(idx)}
-                className={`rounded-full border px-3 py-1.5 font-sans text-xs transition-colors ${
+                className={`inline-flex min-h-[44px] items-center rounded-full border px-3.5 py-2 font-sans text-xs transition-colors ${
                   idx === activeIndex
                     ? "border-[var(--accent-gold)] bg-[var(--brand-gold-btn)] font-semibold text-[var(--text-on-gold)]"
                     : "border-[var(--border-subtle)] text-[var(--text-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]"

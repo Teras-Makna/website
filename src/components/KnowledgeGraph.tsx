@@ -266,8 +266,11 @@ export function KnowledgeGraph() {
               >
                 <div className="flex items-center gap-3">
                   <span
-                    className="h-2.5 w-2.5 shrink-0 rounded-full"
-                    style={{ backgroundColor: categoryMeta[node.category].dotColor }}
+                    className={`h-2.5 w-2.5 shrink-0 rounded-full ${
+                      node.category === "penyembuhan"
+                        ? "bg-[var(--accent-teal)]"
+                        : "bg-[var(--accent-gold)]"
+                    }`}
                   />
                   <div>
                     <div className="font-serif text-lg font-semibold text-[var(--text-primary)]">
@@ -403,7 +406,7 @@ export function KnowledgeGraph() {
               />
               <circle cx={CX} cy={CY} r={108} fill="url(#graphCoreGlow)" />
 
-              {/* Level-1 Edges */}
+              {/* Level-1 Edges (curved quadratic Bézier when passing near center to prevent occlusion) */}
               {edges.map((edge) => {
                 const from = positionedNodes.find((n) => n.id === edge.from);
                 const to = positionedNodes.find((n) => n.id === edge.to);
@@ -412,13 +415,28 @@ export function KnowledgeGraph() {
                 const highlighted =
                   edge.from === focusedParentId || edge.to === focusedParentId;
 
+                const isAntipode =
+                  edge.from !== "kesadaran" &&
+                  edge.to !== "kesadaran" &&
+                  Math.hypot((from.x + to.x) / 2 - CX, (from.y + to.y) / 2 - CY) < 36;
+
+                let d = `M ${from.x} ${from.y} L ${to.x} ${to.y}`;
+                if (isAntipode) {
+                  const dx = to.x - from.x;
+                  const dy = to.y - from.y;
+                  const len = Math.hypot(dx, dy) || 1;
+                  const nx = -dy / len;
+                  const ny = dx / len;
+                  const cpx = (from.x + to.x) / 2 + nx * 92;
+                  const cpy = (from.y + to.y) / 2 + ny * 92;
+                  d = `M ${from.x} ${from.y} Q ${cpx} ${cpy} ${to.x} ${to.y}`;
+                }
+
                 return (
-                  <line
+                  <path
                     key={`${edge.from}-${edge.to}`}
-                    x1={from.x}
-                    y1={from.y}
-                    x2={to.x}
-                    y2={to.y}
+                    d={d}
+                    fill="none"
                     stroke={
                       highlighted
                         ? "var(--accent-gold)"

@@ -4,10 +4,13 @@ import React from "react";
 import Link from "next/link";
 import { Github, Instagram, Mail, Send } from "lucide-react";
 import { siteConfig } from "@/config/site";
+import { useLocale } from "@/i18n/LocaleProvider";
 
 export function Footer() {
+  const { dict } = useLocale();
+
   return (
-    <footer className="border-t border-[var(--border-subtle)] bg-[var(--bg-secondary)]/65">
+    <footer className="border-t border-[var(--border-subtle)] bg-[var(--bg-secondary)]">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
           {/* Brand column */}
@@ -25,13 +28,12 @@ export function Footer() {
                   TERAS MAKNA
                 </div>
                 <div className="font-sans text-xs font-medium tracking-[0.08em] text-[var(--accent-gold-ink)]">
-                  {siteConfig.fullName}
+                  {dict.site.fullName}
                 </div>
               </div>
             </Link>
             <p className="mt-4 max-w-sm font-serif text-lg italic leading-relaxed text-[var(--text-secondary)]">
-              &ldquo;Berakar di Bojonegoro. Bertumbuh bersama manusia. Bergerak
-              menuju kehidupan yang lebih bermakna.&rdquo;
+              &ldquo;{dict.ui.footerTagline}&rdquo;
             </p>
             <div className="mt-5 flex items-center gap-2.5">
               <a
@@ -39,7 +41,7 @@ export function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Grup Telegram Teras Makna"
-                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[var(--border-subtle)] bg-[var(--bg-card)] text-[var(--accent-gold-ink)] transition-colors hover:border-[var(--accent-gold)]"
+                className="surface-card-interactive inline-flex h-11 w-11 items-center justify-center rounded-full text-[var(--accent-gold-ink)]"
               >
                 <Send className="h-4 w-4" aria-hidden="true" />
               </a>
@@ -48,14 +50,14 @@ export function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram Teras Makna"
-                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[var(--border-subtle)] bg-[var(--bg-card)] text-[var(--accent-gold-ink)] transition-colors hover:border-[var(--accent-gold)]"
+                className="surface-card-interactive inline-flex h-11 w-11 items-center justify-center rounded-full text-[var(--accent-gold-ink)]"
               >
                 <Instagram className="h-4 w-4" aria-hidden="true" />
               </a>
               <a
                 href={`mailto:${siteConfig.links.email}`}
                 aria-label="Kirim surel ke Teras Makna"
-                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[var(--border-subtle)] bg-[var(--bg-card)] text-[var(--accent-gold-ink)] transition-colors hover:border-[var(--accent-gold)]"
+                className="surface-card-interactive inline-flex h-11 w-11 items-center justify-center rounded-full text-[var(--accent-gold-ink)]"
               >
                 <Mail className="h-4 w-4" aria-hidden="true" />
               </a>
@@ -64,7 +66,7 @@ export function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="GitHub Teras Makna"
-                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[var(--border-subtle)] bg-[var(--bg-card)] text-[var(--accent-gold-ink)] transition-colors hover:border-[var(--accent-gold)]"
+                className="surface-card-interactive inline-flex h-11 w-11 items-center justify-center rounded-full text-[var(--accent-gold-ink)]"
               >
                 <Github className="h-4 w-4" aria-hidden="true" />
               </a>
@@ -74,36 +76,39 @@ export function Footer() {
           {/* Siapa Kami */}
           <div className="md:col-span-3">
             <h2 className="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-[var(--accent-gold-ink)]">
-              Siapa Kami
+              {dict.ui.footerColAbout}
             </h2>
-            <ul className="mt-4 space-y-2.5 text-sm text-[var(--text-secondary)]">
+            <ul className="mt-4 space-y-2 text-sm text-[var(--text-secondary)]">
               <li>
-                <Link href="/" className="hover:text-[var(--accent-gold-ink)]">
-                  Beranda
+                <Link
+                  href="/"
+                  className="inline-flex min-h-[36px] items-center hover:text-[var(--accent-gold-ink)]"
+                >
+                  {dict.nav["/"] ?? "Beranda"}
                 </Link>
               </li>
               <li>
                 <Link
-                  href="/tentang"
-                  className="hover:text-[var(--accent-gold-ink)]"
+                  href="/tentang/"
+                  className="inline-flex min-h-[36px] items-center hover:text-[var(--accent-gold-ink)]"
                 >
-                  Tentang Teras Makna
+                  {dict.nav["/tentang"] ?? "Tentang Teras Makna"}
                 </Link>
               </li>
               <li>
                 <Link
-                  href="/nilai"
-                  className="hover:text-[var(--accent-gold-ink)]"
+                  href="/nilai/"
+                  className="inline-flex min-h-[36px] items-center hover:text-[var(--accent-gold-ink)]"
                 >
-                  Nilai &amp; Prinsip
+                  {dict.nav["/nilai"] ?? "Nilai & Prinsip"}
                 </Link>
               </li>
               <li>
                 <Link
-                  href="/perjalanan"
-                  className="hover:text-[var(--accent-gold-ink)]"
+                  href="/perjalanan/"
+                  className="inline-flex min-h-[36px] items-center hover:text-[var(--accent-gold-ink)]"
                 >
-                  Akar &amp; Perjalanan (Bojonegoro)
+                  {dict.nav["/perjalanan"] ?? "Akar & Perjalanan"}
                 </Link>
               </li>
             </ul>
@@ -112,39 +117,39 @@ export function Footer() {
           {/* Ruang & Partisipasi */}
           <div className="md:col-span-4">
             <h2 className="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-[var(--accent-gold-ink)]">
-              Ruang &amp; Kebersamaan
+              {dict.ui.footerColSpace}
             </h2>
-            <ul className="mt-4 space-y-2.5 text-sm text-[var(--text-secondary)]">
+            <ul className="mt-4 space-y-2 text-sm text-[var(--text-secondary)]">
               <li>
                 <Link
-                  href="/ekosistem"
-                  className="hover:text-[var(--accent-gold-ink)]"
+                  href="/ekosistem/"
+                  className="inline-flex min-h-[36px] items-center hover:text-[var(--accent-gold-ink)]"
                 >
-                  Ruang Tumbuh &amp; Peta Makna
+                  {dict.nav["/ekosistem"] ?? "Ruang Tumbuh"}
                 </Link>
               </li>
               <li>
                 <Link
-                  href="/komunitas"
-                  className="hover:text-[var(--accent-gold-ink)]"
+                  href="/komunitas/"
+                  className="inline-flex min-h-[36px] items-center hover:text-[var(--accent-gold-ink)]"
                 >
-                  Paguyuban Teras Makna
+                  {dict.nav["/komunitas"] ?? "Paguyuban"}
                 </Link>
               </li>
               <li>
                 <Link
-                  href="/program"
-                  className="hover:text-[var(--accent-gold-ink)]"
+                  href="/program/"
+                  className="inline-flex min-h-[36px] items-center hover:text-[var(--accent-gold-ink)]"
                 >
-                  Agenda &amp; Kegiatan
+                  {dict.nav["/program"] ?? "Agenda & Kegiatan"}
                 </Link>
               </li>
               <li>
                 <Link
-                  href="/bergabung"
-                  className="font-semibold text-[var(--accent-gold-ink)] hover:underline"
+                  href="/bergabung/"
+                  className="inline-flex min-h-[36px] items-center font-semibold text-[var(--accent-gold-ink)] hover:underline"
                 >
-                  Mari Bergabung →
+                  {dict.ui.footerJoinLink}
                 </Link>
               </li>
             </ul>
@@ -153,12 +158,10 @@ export function Footer() {
 
         <div className="mt-10 flex flex-col items-center justify-between gap-3 border-t border-[var(--border-subtle)] pt-6 text-xs text-[var(--text-muted)] sm:flex-row">
           <span>
-            © {new Date().getFullYear()} {siteConfig.fullName} ·{" "}
+            © {new Date().getFullYear()} {dict.site.fullName} ·{" "}
             {siteConfig.domain}
           </span>
-          <span className="font-sans text-xs">
-            Ruang Merenung, Bertumbuh &amp; Berkarya Bersama
-          </span>
+          <span className="font-sans text-xs">{dict.ui.footerMotto}</span>
         </div>
       </div>
     </footer>

@@ -7,20 +7,22 @@ import {
 } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
+import { LocaleProvider } from "@/i18n/LocaleProvider";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { I18nUiText } from "@/components/I18nText";
 import { siteConfig } from "@/config/site";
 
 const cinzel = Cinzel({
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
+  weight: ["600"],
   variable: "--font-cinzel",
   display: "swap",
 });
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["400", "600"],
   style: ["normal", "italic"],
   variable: "--font-cormorant",
   display: "swap",
@@ -28,7 +30,7 @@ const cormorant = Cormorant_Garamond({
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["400", "500", "600"],
   variable: "--font-jakarta",
   display: "swap",
 });
@@ -82,7 +84,7 @@ export const metadata: Metadata = {
   keywords: [
     "Teras Makna",
     "Teras Makna Indonesia",
-    "paguyuban Bojonegoro",
+    "paguyuban Indonesia",
     "ruang tumbuh diri",
     "kesadaran diri",
     "ilmu jiwa",
@@ -92,7 +94,7 @@ export const metadata: Metadata = {
     "tasawuf",
     "filsafat",
     "ilmu otak dan saraf",
-    "kopdar Bojonegoro",
+    "kopdar lintas generasi",
     "ruang merenung",
   ],
   openGraph: {
@@ -158,9 +160,9 @@ const jsonLd = {
       image: `${siteConfig.url}/images/og-image.jpg`,
       description: siteConfig.description,
       email: siteConfig.links.email,
-      foundingLocation: {
-        "@type": "Place",
-        name: "Bojonegoro, Jawa Timur, Indonesia",
+      areaServed: {
+        "@type": "Country",
+        name: "Indonesia",
       },
       sameAs: [
         siteConfig.links.telegramCommunity,
@@ -203,19 +205,21 @@ export default function RootLayout({
       </head>
       <body className="antialiased">
         <ThemeProvider>
-          <a
-            href="#main-content"
-            className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:rounded-full focus:bg-[var(--brand-gold-btn)] focus:px-5 focus:py-2.5 focus:text-sm focus:font-semibold focus:text-[var(--text-on-gold)]"
-          >
-            Lewati ke konten utama
-          </a>
-          <div className="flex min-h-screen flex-col bg-[var(--bg-primary)] text-[var(--text-primary)]">
-            <Navbar />
-            <main id="main-content" tabIndex={-1} className="flex-1 outline-none">
-              {children}
-            </main>
-            <Footer />
-          </div>
+          <LocaleProvider>
+            <a
+              href="#main-content"
+              className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:rounded-full focus:bg-[var(--brand-gold-btn)] focus:px-5 focus:py-2.5 focus:text-sm focus:font-semibold focus:text-[var(--text-on-gold)]"
+            >
+              <I18nUiText k="skipToContent" />
+            </a>
+            <div className="flex min-h-screen flex-col">
+              <Navbar />
+              <main id="main-content" tabIndex={-1} className="flex-1 outline-none">
+                {children}
+              </main>
+              <Footer />
+            </div>
+          </LocaleProvider>
         </ThemeProvider>
       </body>
     </html>

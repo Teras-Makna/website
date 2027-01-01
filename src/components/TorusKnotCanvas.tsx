@@ -246,9 +246,14 @@ export function TorusKnotCanvas({ className = "" }: TorusKnotCanvasProps) {
 
     drawRef.current = draw;
 
-    const tick = () => {
+    let lastTimestamp = 0;
+
+    const tick = (now: number) => {
       if (!isRunning) return;
-      time += 0.012;
+      if (lastTimestamp === 0) lastTimestamp = now;
+      const dt = Math.min((now - lastTimestamp) / 1000, 0.05);
+      lastTimestamp = now;
+      time += dt * 0.72;
       draw();
       animationFrameId = requestAnimationFrame(tick);
     };
@@ -257,6 +262,7 @@ export function TorusKnotCanvas({ className = "" }: TorusKnotCanvasProps) {
       const shouldRun = !prefersReducedMotion && isInView && isTabVisible;
       if (shouldRun && !isRunning) {
         isRunning = true;
+        lastTimestamp = 0;
         animationFrameId = requestAnimationFrame(tick);
       } else if (!shouldRun && isRunning) {
         isRunning = false;

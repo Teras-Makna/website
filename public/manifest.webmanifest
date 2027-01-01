@@ -3,11 +3,10 @@
   "short_name": "Teras Makna",
   "description": "Ruang untuk Mengenal Diri, Bertumbuh, Berkarya, dan Menghidupi Makna.",
   "start_url": "/",
-  "scope": "/",
   "display": "standalone",
+  "background_color": "#091a2e",
+  "theme_color": "#091a2e",
   "lang": "id",
-  "background_color": "#0c2a42",
-  "theme_color": "#0c2a42",
   "icons": [
     {
       "src": "/icon-192.png",

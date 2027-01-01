@@ -1,19 +1,22 @@
 "use client";
 
-import React, { Suspense, useEffect, useState } from "react";
+import React, { Suspense, useEffect, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { Compass, Sparkles } from "lucide-react";
 import { pagesData } from "@/config/pages";
 
 /**
- * Distinct Horizontal Architectural Tabs + Full-Width Editorial Showcase
- * (so /ekosistem feels completely different from Beranda's split layout).
+ * Wrapping Responsive Architectural Tabs + Full-Width Editorial Showcase
+ * - Zero horizontal overflow at any viewport (320px–1920px+)
+ * - Full WAI-ARIA tablist: ArrowLeft/ArrowRight, Home/End, roving tabIndex, aria-controls
+ * - >= 44px tap targets and WCAG AA gold-ink contrast
  */
 function InteractiveSpacesInner() {
   const spaces = pagesData.ecosystemSpaces;
   const searchParams = useSearchParams();
   const [selectedId, setSelectedId] = useState<string>(spaces[0].id);
+  const tabRefs = useRef<Array<HTMLButtonElement | null>>([]);
 
   useEffect(() => {
     const param = searchParams.get("space");
@@ -22,32 +25,60 @@ function InteractiveSpacesInner() {
     }
   }, [searchParams, spaces]);
 
-  const active = spaces.find((s) => s.id === selectedId) ?? spaces[0];
+  const activeIndex = Math.max(
+    0,
+    spaces.findIndex((s) => s.id === selectedId),
+  );
+  const active = spaces[activeIndex] ?? spaces[0];
+
+  const handleKeyDown = (
+    e: React.KeyboardEvent<HTMLButtonElement>,
+    idx: number,
+  ) => {
+    let nextIdx = -1;
+    if (e.key === "ArrowRight") nextIdx = (idx + 1) % spaces.length;
+    else if (e.key === "ArrowLeft")
+      nextIdx = (idx - 1 + spaces.length) % spaces.length;
+    else if (e.key === "Home") nextIdx = 0;
+    else if (e.key === "End") nextIdx = spaces.length - 1;
+    if (nextIdx >= 0) {
+      e.preventDefault();
+      setSelectedId(spaces[nextIdx].id);
+      tabRefs.current[nextIdx]?.focus();
+    }
+  };
 
   return (
     <div className="space-y-6">
-      {/* Horizontal Scrollable Architectural Tab Strip */}
+      {/* Wrapping Responsive Tab Strip (no horizontal overflow at 1920px or 320px) */}
       <div
         role="tablist"
         aria-label="Enam ruang pertumbuhan Teras Makna"
-        className="flex gap-2 overflow-x-auto pb-2"
+        className="flex flex-wrap gap-2"
       >
-        {spaces.map((space) => {
+        {spaces.map((space, idx) => {
           const isSelected = space.id === selectedId;
           return (
             <button
               key={space.id}
+              ref={(el) => {
+                tabRefs.current[idx] = el;
+              }}
+              id={`space-tab-${space.id}`}
               type="button"
               role="tab"
               aria-selected={isSelected}
+              aria-controls={`space-panel-${space.id}`}
+              tabIndex={isSelected ? 0 : -1}
+              onKeyDown={(e) => handleKeyDown(e, idx)}
               onClick={() => setSelectedId(space.id)}
-              className={`shrink-0 whitespace-nowrap rounded-full border px-4 py-2.5 text-xs font-medium transition-colors sm:text-sm ${
+              className={`inline-flex min-h-[44px] items-center rounded-full border px-4 py-2 text-left text-xs font-medium transition-colors sm:text-sm ${
                 isSelected
                   ? "border-[var(--brand-gold-btn)] bg-[var(--brand-gold-btn)] font-semibold text-[var(--text-on-gold)]"
                   : "border-[var(--border-subtle)] bg-[var(--bg-card)] text-[var(--text-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]"
               }`}
             >
-              <span className="mr-1.5 font-mono text-xs opacity-80">
+              <span className="mr-1.5 font-sans text-xs font-semibold tabular-nums opacity-80">
                 {space.number}
               </span>
               {space.title}
@@ -58,7 +89,9 @@ function InteractiveSpacesInner() {
 
       {/* Full-Width 12-Col Editorial Showcase */}
       <div
+        id={`space-panel-${active.id}`}
         role="tabpanel"
+        aria-labelledby={`space-tab-${active.id}`}
         aria-live="polite"
         className="surface-card relative overflow-hidden rounded-3xl p-7 sm:p-10 lg:p-12"
       >
@@ -82,11 +115,11 @@ function InteractiveSpacesInner() {
                 Ruang {active.number} dari 06
               </span>
 
-              <h3 className="mt-5 font-serif text-3xl font-semibold text-[var(--text-primary)] sm:text-4xl">
+              <h3 className="mt-5 font-serif text-3xl font-semibold text-balance text-[var(--text-primary)] sm:text-4xl">
                 {active.title}
               </h3>
 
-              <p className="mt-2 font-serif text-xl italic text-[var(--accent-gold)]">
+              <p className="mt-2 font-serif text-xl italic text-[var(--accent-gold-ink)]">
                 &ldquo;{active.tagline}&rdquo;
               </p>
 

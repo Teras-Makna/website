@@ -1,11 +1,10 @@
-"use client";
-
 import React from "react";
 import { Sparkles } from "lucide-react";
 import { pagesData } from "@/config/pages";
+import { formatStepNumber } from "./ui/Primitives";
 
 /**
- * Clean semantic cards (no fake button/hover theater) with readable >= 12px typography.
+ * Clean Server-rendered static cards (zero client JS, no fake hover theater).
  */
 export function InteractiveCharacterGrid() {
   const characters = pagesData.community.characters;
@@ -19,11 +18,11 @@ export function InteractiveCharacterGrid() {
         >
           <div>
             <div className="flex items-center justify-between">
-              <span className="font-mono text-xs font-medium text-[var(--accent-gold-ink)]">
-                0{idx + 1}
+              <span className="font-sans text-xs font-semibold tabular-nums tracking-[0.08em] text-[var(--accent-gold-ink)]">
+                {formatStepNumber(idx)}
               </span>
               <Sparkles
-                className="h-3.5 w-3.5 text-[var(--accent-gold)] opacity-70"
+                className="h-3.5 w-3.5 text-[var(--accent-gold-ink)] opacity-75"
                 aria-hidden="true"
               />
             </div>
