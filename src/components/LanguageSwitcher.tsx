@@ -82,7 +82,7 @@ export function LanguageSwitcher({ className = "" }: { className?: string }) {
                       <span className="truncate">{item.nativeName}</span>
                       {item.status === "draft" && (
                         <span className="rounded bg-[var(--bg-secondary)] px-1.5 py-0.5 text-[10px] font-medium text-[var(--text-muted)]">
-                          Draf
+                          {(dict.ui as typeof dict.ui & { draftBadge?: string }).draftBadge ?? "Draf"}
                         </span>
                       )}
                     </div>

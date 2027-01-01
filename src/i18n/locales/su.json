@@ -52,7 +52,26 @@
     "footerColAbout": "Saha Urang",
     "footerColSpace": "Rohangan & Babarengan",
     "footerMotto": "Rohangan Ngarerenah, Tumuwuh & Ngarya Bareng",
-    "footerJoinLink": "Hayu Gabung →"
+    "footerJoinLink": "Hayu Gabung →",
+    "programCountTemplate": "Mintonkeun {shown} tina {total} rupa kagiatan",
+    "programFeaturedBadge": "Kagiatan Utama anu Lumangsung",
+    "homeValuesLink": "8 Nilai & Prinsip",
+    "homeProgramsLink": "7 Rupa Kagiatan",
+    "logoPause": "Eureunkeun lambang",
+    "logoPlay": "Puter lambang",
+    "logoAriaLabel": "Logo Teras Makna — Rohangan Ngarerenah & Ngarya",
+    "draftBadge": "Draf",
+    "breadcrumbAria": "Tapak kaca",
+    "questionResonancePrefix": "Gema Renungan ·",
+    "questionNote": "Urang percaya manusa teu ngan butuh tempat neangan elmu, tapi oge imah anu aman keur nanya jeung neangan bareng.",
+    "spacesLoading": "Ngamuat rohangan tumuwuh...",
+    "spacesTopicsLabel": "Pokok Bahasan Utama",
+    "spacesOfLabel": "Rohangan {num} tina 06",
+    "stageLabel": "Tahap",
+    "stepLabel": "Lengkah",
+    "stageNote": "Lalampahan ieu lain tangga anu kaku — saban jalma boga wirahma jeung jalanna masing-masing.",
+    "stagePrevAria": "Tahap samemehna",
+    "stageNextAria": "Tahap saterusna"
   },
   "nav": {
     "/": "Tepas",
@@ -67,5 +86,28 @@
     "subtitle": "Rohangan Ngarerenah & Ngarya Bareng",
     "tagline": "Rohangan pikeun Wanoh ka Diri, Tumuwuh, Ngarya, jeung Ngalakonan Makna.",
     "shortQuote": "Teu kudu jadi saha-saha sangkan bisa hadir. Teu kudu nyaho sagalana sangkan bisa babagi. Urang ngan perlu daek silih dengekeun jeung tumuwuh bareng."
+  },
+  "pages": {
+    "community": {
+      "heroEyebrow": "Paguyuban Teras Makna",
+      "heroTitle": "Teu Kudu Hebat Pikeun",
+      "heroHighlight": "Jadi Bagian ti Urang",
+      "heroSubtitle": "Pelajar, mahasiswa, pagawe, pangusaha, seniman, kolot, guru, atawa anjeun anu keur neangan arah anyar — kabeh boga tempat anu sarua di dieu.",
+      "breadcrumb": "Paguyuban",
+      "sec1Eyebrow": "01 · Saha anu Pantes Aya di Dieú?",
+      "sec1Title": "Rupa-Rupa Peran, Hiji Meja Sarua",
+      "sec1Subtitle": "Anjeun teu kudu miboga sakabeh ieu peran. Malah jalma anu ngan hayang diajar ngadengekeun oge tetep boga tempat.",
+      "bringsLabel": "Anu Dibawa",
+      "sec2Eyebrow": "02 · Panto Asup",
+      "sec2Title": "Anjeun Meunang Mimitian ti Mana Wae",
+      "sec3Eyebrow": "03 · Naon anu Bisa Meunang",
+      "sec3Title": "Genep Rohangan Pangalaman keur Anggota",
+      "sec3Subtitle": "Urang teu ngajanjikeun parobahan sakedet mata, tapi urang nyadiakeun lingkungan anu ngarojong proses tumuwuh anjeun.",
+      "cultureEyebrow": "Budaya Bareng",
+      "cultureTitle": "Teu Sakabeh Jalma Kudu Jadi Guru",
+      "cultureSubtitle": "Ngadengekeun teh bagian tina diajar. Nanya teh bagian tina sumbangsih. Babagi pangalaman teh obor diajar bareng.",
+      "culturePrimaryCta": "Gabung Paguyuban",
+      "cultureSecondaryCta": "Tingali Kagiatan"
+    }
   }
 }

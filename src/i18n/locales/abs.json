@@ -52,7 +52,26 @@
     "footerColAbout": "Sapa Katong",
     "footerColSpace": "Ruang & Kebersamaan",
     "footerMotto": "Ruang Bapikir, Tumbuh & Bakarya Bersama",
-    "footerJoinLink": "Mari Gabung →"
+    "footerJoinLink": "Mari Gabung →",
+    "programCountTemplate": "Kase lia {shown} dari {total} rupa kegiatan",
+    "programFeaturedBadge": "Kegiatan Utama yang Bajalan",
+    "homeValuesLink": "8 Nilai & Prinsip",
+    "homeProgramsLink": "7 Rupa Kegiatan",
+    "logoPause": "Kasbaranti lambang",
+    "logoPlay": "Putar lambang",
+    "logoAriaLabel": "Logo Teras Makna — Ruang Bapikir & Bakarya",
+    "draftBadge": "Draf",
+    "breadcrumbAria": "Jajak halaman",
+    "questionResonancePrefix": "Gema Renungan ·",
+    "questionNote": "Katong percaya manusia seng cuma parlu tampat cari ilmu, mar jua baranda yang aman par tanya deng cari bersama.",
+    "spacesLoading": "Kase maso ruang tumbuh...",
+    "spacesTopicsLabel": "Pokok Bahasan Utama",
+    "spacesOfLabel": "Ruang {num} dari 06",
+    "stageLabel": "Tahap",
+    "stepLabel": "Langkah",
+    "stageNote": "Perjalanan ini seng tangga yang kaku — saban orang ada irama deng jalan sandiri.",
+    "stagePrevAria": "Tahap sabalum",
+    "stageNextAria": "Tahap barikut"
   },
   "nav": {
     "/": "Baranda",
@@ -67,5 +86,28 @@
     "subtitle": "Ruang Bapikir & Bakarya Bersama",
     "tagline": "Ruang par Kenal Diri, Tumbuh, Bakarya, deng Hidopi Makna.",
     "shortQuote": "Seng harus jadi sapa-sapa par bisa hadir. Seng harus tau samua par bisa babagi. Katong cuma parlu mau baku dengar deng tumbuh bersama."
+  },
+  "pages": {
+    "community": {
+      "heroEyebrow": "Paguyuban Teras Makna",
+      "heroTitle": "Seng Harus Hebat Par",
+      "heroHighlight": "Jadi Bagian Deng Katong",
+      "heroSubtitle": "Pelajar, mahasiswa, pegawai, pengusaha, seniman, orang tua, guru, atau ose yang lagi cari arah baru — samua ada tampat yang setara di sini.",
+      "breadcrumb": "Paguyuban",
+      "sec1Eyebrow": "01 · Sapa Yang Pas Ada di Sini?",
+      "sec1Title": "Baragam Peran, Satu Meja Setara",
+      "sec1Subtitle": "Ose seng harus punya samua peran ini. Orang yang cuma mau belajar dengar pun tetap ada tampat.",
+      "bringsLabel": "Yang Dong Bawa",
+      "sec2Eyebrow": "02 · Pintu Maso",
+      "sec2Title": "Ose Boleh Mulai dari Mana Saja",
+      "sec3Eyebrow": "03 · Apa Yang Bisa Dapa",
+      "sec3Title": "Anam Ruang Pengalaman par Anggota",
+      "sec3Subtitle": "Katong seng janji perubahan cepat, mar katong sediakan lingkungan yang dukung ose pung proses tumbuh.",
+      "cultureEyebrow": "Budaya Bersama",
+      "cultureTitle": "Seng Samua Orang Harus Jadi Guru",
+      "cultureSubtitle": "Dengar itu bagian dari belajar. Tanya itu bagian dari sumbangsih. Babagi pengalaman itu palita belajar bersama.",
+      "culturePrimaryCta": "Gabung Paguyuban",
+      "cultureSecondaryCta": "Liat Kegiatan"
+    }
   }
 }

@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { Pause, Play } from "lucide-react";
+import { useLocale } from "@/i18n/LocaleProvider";
 
 interface OfficialLogoSvgProps {
   className?: string;
@@ -24,12 +25,18 @@ export function OfficialLogoSvg({
   showPauseControl = true,
 }: OfficialLogoSvgProps) {
   const [paused, setPaused] = useState(false);
+  const { dict } = useLocale();
+  const ui = dict.ui as typeof dict.ui & {
+    logoPause?: string;
+    logoPlay?: string;
+    logoAriaLabel?: string;
+  };
 
   return (
     <div
       className={`flex flex-col items-center select-none ${className}`}
       role="img"
-      aria-label="Logo Teras Makna — Ruang Refleksi & Kolaborasi"
+      aria-label={ui.logoAriaLabel ?? "Logo Teras Makna"}
     >
       {/* Rotating Coin Emblem Layer (pure CSS, zero drop-shadow flattening) */}
       <div className="flex w-[60%] justify-center perspective-[1400px]">
@@ -53,19 +60,21 @@ export function OfficialLogoSvg({
           onClick={() => setPaused((p) => !p)}
           aria-pressed={paused}
           aria-label={
-            paused ? "Lanjutkan putaran lambang" : "Jeda putaran lambang"
+            paused
+              ? (ui.logoPlay ?? "Putar lambang")
+              : (ui.logoPause ?? "Jeda lambang")
           }
           className="mt-4 inline-flex min-h-[36px] items-center gap-1.5 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-card)] px-3 py-1 text-xs font-medium text-[var(--text-muted)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--accent-gold-ink)]"
         >
           {paused ? (
             <>
               <Play className="h-3 w-3" aria-hidden="true" />
-              <span>Putar lambang</span>
+              <span>{ui.logoPlay ?? "Putar lambang"}</span>
             </>
           ) : (
             <>
               <Pause className="h-3 w-3" aria-hidden="true" />
-              <span>Jeda lambang</span>
+              <span>{ui.logoPause ?? "Jeda lambang"}</span>
             </>
           )}
         </button>

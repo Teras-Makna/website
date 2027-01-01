@@ -52,7 +52,26 @@
     "footerColAbout": "Sapa Kita",
     "footerColSpace": "Ruang & Bebarengan",
     "footerMotto": "Ruang Mikir, Tuwuh & Makarya Bareng",
-    "footerJoinLink": "Ayo Gabung →"
+    "footerJoinLink": "Ayo Gabung →",
+    "programCountTemplate": "Nampilake {shown} saka {total} werna kegiatan",
+    "programFeaturedBadge": "Kegiatan Utama sing Mlaku",
+    "homeValuesLink": "8 Nilai & Prinsip",
+    "homeProgramsLink": "7 Werna Kegiatan",
+    "logoPause": "Mandheg lambang",
+    "logoPlay": "Puter lambang",
+    "logoAriaLabel": "Logo Teras Makna — Ruang Mikir & Makarya",
+    "draftBadge": "Draf",
+    "breadcrumbAria": "Tilas kaca",
+    "questionResonancePrefix": "Gema Renungan ·",
+    "questionNote": "Kita percaya manungsa ora mung butuh panggonan golek ilmu, nanging uga omah sing aman kanggo takon lan nggoleki bareng.",
+    "spacesLoading": "Ngamot ruang tuwuh...",
+    "spacesTopicsLabel": "Pokok Rembugan Utama",
+    "spacesOfLabel": "Ruang {num} saka 06",
+    "stageLabel": "Tahap",
+    "stepLabel": "Langkah",
+    "stageNote": "Lelampahan iki dudu undhak-undhakan sing kaku — saben wong duwe irama lan dalane dhewe-dhewe.",
+    "stagePrevAria": "Tahap sadurunge",
+    "stageNextAria": "Tahap sabanjure"
   },
   "nav": {
     "/": "Beranda",
@@ -67,5 +86,28 @@
     "subtitle": "Ruang Mikir & Makarya Bareng",
     "tagline": "Ruang kanggo Ngenali Dhiri, Tuwuh, Makarya, lan Nglakoni Makna.",
     "shortQuote": "Ora kudu dadi sapa-sapa supaya bisa hadir. Ora kudu ngerti sakabehane supaya bisa nuduhake. Kita mung perlu gelem padha-padha ngrungokake lan tuwuh bareng."
+  },
+  "pages": {
+    "community": {
+      "heroEyebrow": "Paguyuban Teras Makna",
+      "heroTitle": "Ora Kudu Hebat Kanggo",
+      "heroHighlight": "Dadi Perangan saka Kita",
+      "heroSubtitle": "Pelajar, mahasiswa, pegawe, pelaku usaha, seniman, wong tuwa, guru, utawa sampeyan sing lagi nggoleki arah anyar — kabeh nduwe panggonan sing padha ing kene.",
+      "breadcrumb": "Paguyuban",
+      "sec1Eyebrow": "01 · Sapa sing Pas Ana ing Kene?",
+      "sec1Title": "Werna-Werna Peran, Siji Meja Padha",
+      "sec1Subtitle": "Sampeyan ora kudu nduwe kabeh peran iki. Malah wong sing mung pengin sinau ngrungokake uga tetep nduwe panggonan.",
+      "bringsLabel": "Sing Digawa",
+      "sec2Eyebrow": "02 · Lawang Mlebu",
+      "sec2Title": "Sampeyan Entuk Miwiti saka Ngendi Wae",
+      "sec3Eyebrow": "03 · Apa sing Bisa Dioleh",
+      "sec3Title": "Enem Ruang Pengalaman kanggo Warga",
+      "sec3Subtitle": "Kita ora janji owah-owahan sanalika, nanging kita nyedhiyakake lingkungan sing ndhukung proses tuwuhmu.",
+      "cultureEyebrow": "Budaya Bareng",
+      "cultureTitle": "Ora Kabeh Wong Kudu Dadi Guru",
+      "cultureSubtitle": "Ngrungokake iku perangan saka sinau. Takon iku perangan saka sumbangsih. Nuduhake pengalaman iku obor sinau bareng.",
+      "culturePrimaryCta": "Gabung Paguyuban",
+      "cultureSecondaryCta": "Deleng Kegiatan"
+    }
   }
 }

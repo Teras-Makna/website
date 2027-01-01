@@ -52,7 +52,26 @@
     "footerColAbout": "Sira Iraga",
     "footerColSpace": "Ruang & Pasemetonan",
     "footerMotto": "Ruang Marenung, Tumuwuh & Makarya Sareng",
-    "footerJoinLink": "Ngiring Gabung →"
+    "footerJoinLink": "Ngiring Gabung →",
+    "programCountTemplate": "Nampilang {shown} saking {total} soroh kegiatan",
+    "programFeaturedBadge": "Kegiatan Utama sane Mamargi",
+    "homeValuesLink": "8 Nilai & Prinsip",
+    "homeProgramsLink": "7 Soroh Kegiatan",
+    "logoPause": "Rerehang lambang",
+    "logoPlay": "Puter lambang",
+    "logoAriaLabel": "Logo Teras Makna — Ruang Marenung & Makarya",
+    "draftBadge": "Draf",
+    "breadcrumbAria": "Tapak kaca",
+    "questionResonancePrefix": "Gema Renungan ·",
+    "questionNote": "Iraga percaya manusa nenten wantah perlu genah ngruruh kaweruhan, nanging taler umah sane aman anggen mataken sareng.",
+    "spacesLoading": "Ngamuat ruang tumuwuh...",
+    "spacesTopicsLabel": "Pokok Baosan Utama",
+    "spacesOfLabel": "Ruang {num} saking 06",
+    "stageLabel": "Tahap",
+    "stepLabel": "Tindakan",
+    "stageNote": "Pamargi puniki nenten undagan sane kaku — sabilang jadma madue irama lan margi soang-soang.",
+    "stagePrevAria": "Tahap sadurunge",
+    "stageNextAria": "Tahap selanturne"
   },
   "nav": {
     "/": "Beranda",
@@ -67,5 +86,28 @@
     "subtitle": "Ruang Marenung & Makarya Sareng",
     "tagline": "Ruang anggen Ngenalin Diri, Tumuwuh, Makarya, lan Ngidupang Makna.",
     "shortQuote": "Nenten patut dados sira-sira mangda prasida rauh. Nenten patut uning makasami mangda prasida mbagi. Iraga wantah perlu lascarya saling pirengang lan tumuwuh sareng."
+  },
+  "pages": {
+    "community": {
+      "heroEyebrow": "Paguyuban Teras Makna",
+      "heroTitle": "Nenten Patut Hebat Mangda",
+      "heroHighlight": "Dados Pahan saking Iraga",
+      "heroSubtitle": "Pelajar, mahasiswa, pagawe, pangusaha, seniman, rerama, guru, utawi ragane sane kantun ngerereh arah anyar — makasami madue genah sane pada iriki.",
+      "breadcrumb": "Paguyuban",
+      "sec1Eyebrow": "01 · Sira Sane Patut Wenten Iriki?",
+      "sec1Title": "Makudang Peran, Siki Meja Pada",
+      "sec1Subtitle": "Ragane nenten patut madue makasami peran puniki. Wantah jadma sane meled mlajah mirengang taler kantun madue genah.",
+      "bringsLabel": "Sane Kabakta",
+      "sec2Eyebrow": "02 · Jelanan Munggah",
+      "sec2Title": "Ragane Dados Ngawitin saking Dija Kemanten",
+      "sec3Eyebrow": "03 · Napi Sane Prasida Kapolihang",
+      "sec3Title": "Enem Ruang Pangalaman majeng Warga",
+      "sec3Subtitle": "Iraga nenten ngajanjikan pangubahan gelis, nanging iraga nyediayang genah sane nyokong pamargi tumuwuh ragane.",
+      "cultureEyebrow": "Budaya Sareng",
+      "cultureTitle": "Nenten Makasami Jadma Patut Dados Guru",
+      "cultureSubtitle": "Mirengang punika pahan saking mlajah. Mataken punika pahan saking sumbangsih. Mabagi pangalaman punika suluh mlajah sareng.",
+      "culturePrimaryCta": "Gabung Paguyuban",
+      "cultureSecondaryCta": "Cingakin Kegiatan"
+    }
   }
 }

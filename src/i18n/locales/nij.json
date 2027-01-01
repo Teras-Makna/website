@@ -52,7 +52,26 @@
     "footerColAbout": "Eweh Itah",
     "footerColSpace": "Ruang & Kabasamaan",
     "footerMotto": "Ruang Maranung, Tumbuh & Bakarya Haya-Hayak",
-    "footerJoinLink": "Ayoh Umba →"
+    "footerJoinLink": "Ayoh Umba →",
+    "programCountTemplate": "Manampil {shown} bara {total} ragam kagiatan",
+    "programFeaturedBadge": "Kagiatan Utama je Bajalan",
+    "homeValuesLink": "8 Nilai & Prinsip",
+    "homeProgramsLink": "7 Ragam Kagiatan",
+    "logoPause": "Tahan lambang",
+    "logoPlay": "Putar lambang",
+    "logoAriaLabel": "Logo Teras Makna — Ruang Maranung & Bakarya",
+    "draftBadge": "Draf",
+    "breadcrumbAria": "Jajak halaman",
+    "questionResonancePrefix": "Gema Ranungan ·",
+    "questionNote": "Itah percaya oloh dia hanya perlu eka manggau ilmu, tapi kia baranda je aman uka misek tuntang manggau haya-hayak.",
+    "spacesLoading": "Mamuat ruang tumbuh...",
+    "spacesTopicsLabel": "Pokok Bahasan Utama",
+    "spacesOfLabel": "Ruang {num} bara 06",
+    "stageLabel": "Tahap",
+    "stepLabel": "Langkah",
+    "stageNote": "Parjalanan tuh dia tangga je kaku — saban oloh baisi irama tuntang jalane kabuat.",
+    "stagePrevAria": "Tahap balalu",
+    "stageNextAria": "Tahap berikut"
   },
   "nav": {
     "/": "Baranda",
@@ -67,5 +86,28 @@
     "subtitle": "Ruang Maranung & Bakarya Haya-Hayak",
     "tagline": "Ruang uka Mangatawan Arep, Tumbuh, Bakarya, tuntang Mahidupi Makna.",
     "shortQuote": "Dia harus jadi eweh-eweh uka tau dumah. Dia harus katawan samandiai uka tau babagi. Itah hanya perlu hakun saling mahining tuntang tumbuh haya-hayak."
+  },
+  "pages": {
+    "community": {
+      "heroEyebrow": "Paguyuban Teras Makna",
+      "heroTitle": "Dia Harus Hai Uka",
+      "heroHighlight": "Jadi Bagian Bara Itah",
+      "heroSubtitle": "Pelajar, mahasiswa, pagawai, pangusaha, seniman, oloh bakas, guru, atawa ikau je lagi manggau arah taheta — samandiai baisi eka je satara hong hetoh.",
+      "breadcrumb": "Paguyuban",
+      "sec1Eyebrow": "01 · Eweh Je Pas Aton Hong Hetoh?",
+      "sec1Title": "Baragam Peran, Ije Meja Satara",
+      "sec1Subtitle": "Ikau dia harus baisi kakare peran tuh. Oloh je hanya handak balajar mahining kia tatap baisi eka.",
+      "bringsLabel": "Je Imbit",
+      "sec2Eyebrow": "02 · Lawang Mambuka",
+      "sec2Title": "Ikau Tau Mamulai Bara Kueh Bewei",
+      "sec3Eyebrow": "03 · Kueh Je Tau Idinun",
+      "sec3Title": "Jahawen Ruang Pangalaman akan Anggota",
+      "sec3Subtitle": "Itah dia bajanji parubahan bajeleng, tapi itah manyadiakan lingkungan je mandukung proses tumbuh ikau.",
+      "cultureEyebrow": "Budaya Haya-Hayak",
+      "cultureTitle": "Dia Samandiai Oloh Harus Jadi Guru",
+      "cultureSubtitle": "Mahining te bagian bara balajar. Misek te bagian bara sumbangsih. Babagi pangalaman te suluh balajar haya-hayak.",
+      "culturePrimaryCta": "Umba Paguyuban",
+      "cultureSecondaryCta": "Ite Kagiatan"
+    }
   }
 }

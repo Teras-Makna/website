@@ -52,7 +52,26 @@
     "footerColAbout": "Niga Idi'",
     "footerColSpace": "Onrong & Assamaturuseng",
     "footerMotto": "Onrong Mannawa-nawa, Tuwo & Makkarya Sibawa",
-    "footerJoinLink": "Laoko Mappasiddi →"
+    "footerJoinLink": "Laoko Mappasiddi →",
+    "programCountTemplate": "Mappaitang {shown} polé {total} rupa jama-jamang",
+    "programFeaturedBadge": "Jama-jamang Utama Iya Joppang",
+    "homeValuesLink": "8 Nilai & Prinsip",
+    "homeProgramsLink": "7 Rupa Jama-jamang",
+    "logoPause": "Pakkessi lambang",
+    "logoPlay": "Putara lambang",
+    "logoAriaLabel": "Logo Teras Makna — Onrong Mannawa-nawa & Makkarya",
+    "draftBadge": "Draf",
+    "breadcrumbAria": "Jajak halaman",
+    "questionResonancePrefix": "Gema Renungan ·",
+    "questionNote": "Tepperiki rupa tau dé bawang perlu onrong sappai paddissengeng, iyakiya baranda amang untu makkutana sibawa.",
+    "spacesLoading": "Mammuat onrong tuwo...",
+    "spacesTopicsLabel": "Pokok Bahasan Utama",
+    "spacesOfLabel": "Onrong {num} polé 06",
+    "stageLabel": "Tahap",
+    "stepLabel": "Joppang",
+    "stageNote": "Joppangngéwé tenniya addengeng maku — saban tau engka irama sibawa lalengna.",
+    "stagePrevAria": "Tahap rioloe",
+    "stageNextAria": "Tahap monrie"
   },
   "nav": {
     "/": "Baranda",
@@ -67,5 +86,28 @@
     "subtitle": "Onrong Mannawa-nawa & Makkarya Sibawa",
     "tagline": "Onrong untu' Missengngi Alé, Tuwo, Makkarya, enrengngé Patuwo Battuang.",
     "shortQuote": "Dé' muperlu mancaji niga-niga untu' hadiri. Dé' muperlu missengngi sininna untu' mabbage. Perlu maki' sitongeng-tongeng mappurengkalinga sibawa tuwo sibawa."
+  },
+  "pages": {
+    "community": {
+      "heroEyebrow": "Paguyuban Teras Makna",
+      "heroTitle": "Dé' Harus Hebat Untu'",
+      "heroHighlight": "Mancaji Bagian Polé Idi'",
+      "heroSubtitle": "Pelajar, mahasiswa, pegawe, pangusaha, seniman, tomatoa, guru, iyaré'ga iko iya massappa arah baru — sininna engka onrong pada ri sini.",
+      "breadcrumb": "Paguyuban",
+      "sec1Eyebrow": "01 · Niga Iya Pas Engka Ri Sini?",
+      "sec1Title": "Rupa-Rupa Peran, Siddi Meja Pada",
+      "sec1Subtitle": "Dé' muperlu mappunnai sininna peran iyé. Tau iya bawang macca mappurengkalinga tetap engka onrongna.",
+      "bringsLabel": "Iya Natiwi'",
+      "sec2Eyebrow": "02 · Tange' Tama",
+      "sec2Title": "Weddikko Mappammula Polé Kéga-kéga",
+      "sec3Eyebrow": "03 · Aga Weddi' Rilolongeng",
+      "sec3Title": "Enneng Onrong Pangalamang untu' Anggota",
+      "sec3Subtitle": "Idi' dé' janci pinra massita-sita, iyakiya sadiyaki' lingkungan iya mattulung proses tuwomu.",
+      "cultureEyebrow": "Ada' Sibawa",
+      "cultureTitle": "Dé' Sininna Tau Harus Mancaji Guru",
+      "cultureSubtitle": "Mappurengkalinga iyana bagian polé mappagguru. Makkutana iyana bagian polé sumbangsih. Mabbage pangalamang iyana lampu mappagguru sibawa.",
+      "culturePrimaryCta": "Gabung Paguyuban",
+      "cultureSecondaryCta": "Itai Jama-jamang"
+    }
   }
 }

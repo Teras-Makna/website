@@ -172,6 +172,25 @@ export interface LocaleDictionary {
     footerColSpace: string;
     footerMotto: string;
     footerJoinLink: string;
+    programCountTemplate?: string;
+    programFeaturedBadge?: string;
+    homeValuesLink?: string;
+    homeProgramsLink?: string;
+    logoPause?: string;
+    logoPlay?: string;
+    logoAriaLabel?: string;
+    draftBadge?: string;
+    breadcrumbAria?: string;
+    questionResonancePrefix?: string;
+    questionNote?: string;
+    spacesLoading?: string;
+    spacesTopicsLabel?: string;
+    spacesOfLabel?: string;
+    stageLabel?: string;
+    stepLabel?: string;
+    stageNote?: string;
+    stagePrevAria?: string;
+    stageNextAria?: string;
   };
   nav: Record<string, string>;
   site: {

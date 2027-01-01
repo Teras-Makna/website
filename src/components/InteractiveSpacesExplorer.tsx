@@ -4,18 +4,24 @@ import React, { Suspense, useEffect, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { Compass, Sparkles } from "lucide-react";
-import { pagesData } from "@/config/pages";
+import { useLocale } from "@/i18n/LocaleProvider";
 
-/**
- * Wrapping Responsive Architectural Tabs + Full-Width Editorial Showcase
- * - Zero horizontal overflow at any viewport (320px–1920px+)
- * - Full WAI-ARIA tablist: ArrowLeft/ArrowRight, Home/End, roving tabIndex, aria-controls
- * - >= 44px tap targets and WCAG AA gold-ink contrast
- */
+interface SpaceItem {
+  id: string;
+  number: string;
+  title: string;
+  tagline: string;
+  description: string;
+  topics: string[];
+  connection: string;
+}
+
 function InteractiveSpacesInner() {
-  const spaces = pagesData.ecosystemSpaces;
+  const { dict } = useLocale();
+  const spaces =
+    (dict.pages as { ecosystemSpaces?: SpaceItem[] }).ecosystemSpaces ?? [];
   const searchParams = useSearchParams();
-  const [selectedId, setSelectedId] = useState<string>(spaces[0].id);
+  const [selectedId, setSelectedId] = useState<string>(spaces[0]?.id ?? "");
   const tabRefs = useRef<Array<HTMLButtonElement | null>>([]);
 
   useEffect(() => {
@@ -112,7 +118,9 @@ function InteractiveSpacesInner() {
             <div className="lg:col-span-7">
               <span className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border-strong)] bg-[var(--bg-secondary)] px-3 py-1 font-sans text-xs font-semibold uppercase tracking-[0.12em] text-[var(--accent-gold-ink)]">
                 <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-                Ruang {active.number} dari 06
+                {(
+                  dict.ui.spacesOfLabel ?? "Ruang {num} dari 06"
+                ).replace("{num}", active.number)}
               </span>
 
               <h3 className="mt-5 font-serif text-3xl font-semibold text-balance text-[var(--text-primary)] sm:text-4xl">
@@ -131,7 +139,7 @@ function InteractiveSpacesInner() {
             <div className="space-y-6 lg:col-span-5 lg:border-l lg:border-[var(--border-subtle)] lg:pl-8">
               <div>
                 <div className="mb-3 font-sans text-xs font-semibold uppercase tracking-[0.14em] text-[var(--text-muted)]">
-                  Pokok Bahasan Utama
+                  {dict.ui.spacesTopicsLabel ?? "Pokok Bahasan Utama"}
                 </div>
                 <div className="flex flex-wrap gap-2">
                   {active.topics.map((topic) => (

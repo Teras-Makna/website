@@ -52,7 +52,26 @@
     "footerColAbout": "Siapa Kami",
     "footerColSpace": "Ruang & Kabarsamaan",
     "footerMotto": "Ruang Maranung, Tumbuh & Bakarya Baimbai",
-    "footerJoinLink": "Ayu Bagabung →"
+    "footerJoinLink": "Ayu Bagabung →",
+    "programCountTemplate": "Manampilakan {shown} dari {total} ragam kagiatan",
+    "programFeaturedBadge": "Kagiatan Utama nang Bajalan",
+    "homeValuesLink": "8 Nilai & Prinsip",
+    "homeProgramsLink": "7 Ragam Kagiatan",
+    "logoPause": "Mandak lambang",
+    "logoPlay": "Putar lambang",
+    "logoAriaLabel": "Logo Teras Makna — Ruang Maranung & Bakarya",
+    "draftBadge": "Draf",
+    "breadcrumbAria": "Jajak halaman",
+    "questionResonancePrefix": "Gema Ranungan ·",
+    "questionNote": "Kami percaya manusia kada hanya parlu wadah manimba ilmu, tapi jua baranda nang aman gasan batakun wan mancari baimbai.",
+    "spacesLoading": "Mamuat ruang tumbuh...",
+    "spacesTopicsLabel": "Pokok Bahasan Utama",
+    "spacesOfLabel": "Ruang {num} dari 06",
+    "stageLabel": "Tahap",
+    "stepLabel": "Langkah",
+    "stageNote": "Parjalanan ini kada tangga nang kaku — saban urang baisi irama wan jalannya saurang.",
+    "stagePrevAria": "Tahap sabalumnya",
+    "stageNextAria": "Tahap salanjutnya"
   },
   "nav": {
     "/": "Baranda",
@@ -67,5 +86,28 @@
     "subtitle": "Ruang Maranung & Bakarya Baimbai",
     "tagline": "Ruang gasan Manganali Diri, Tumbuh, Bakarya, wan Mahidupi Makna.",
     "shortQuote": "Kada harus jadi siapa-siapa gasan bisa hadir. Kada harus tahu sagalanya gasan bisa babagi. Kita parlu hakun saling mandangarakan wan tumbuh baimbai."
+  },
+  "pages": {
+    "community": {
+      "heroEyebrow": "Paguyuban Teras Makna",
+      "heroTitle": "Kada Harus Hebat Gasan",
+      "heroHighlight": "Jadi Bagian dari Kami",
+      "heroSubtitle": "Pelajar, mahasiswa, pagawai, pangusaha, seniman, kuitan, guru, atawa pian nang lagi mancari arah hanyar — samunyaan baisi wadah nang satara di sini.",
+      "breadcrumb": "Paguyuban",
+      "sec1Eyebrow": "01 · Siapa Nang Pas Ada di Sini?",
+      "sec1Title": "Baragam Peran, Sabuting Meja Satara",
+      "sec1Subtitle": "Pian kada harus baisi sabarataan peran ini. Bahkan urang nang hanya handak balajar mandangarakan gin tatap baisi wadah.",
+      "bringsLabel": "Nang Dibawa",
+      "sec2Eyebrow": "02 · Lawang Masuk",
+      "sec2Title": "Pian Bulih Mamulai dari Mana Ja",
+      "sec3Eyebrow": "03 · Apa Nang Kawa Didapat",
+      "sec3Title": "Anam Ruang Pangalaman gasan Warga",
+      "sec3Subtitle": "Kami kada bajanji parubahan langsung, tapi kami manyadiakan lingkungan nang mandukung proses tumbuh pian.",
+      "cultureEyebrow": "Budaya Baimbai",
+      "cultureTitle": "Kada Sabarataan Urang Harus Jadi Guru",
+      "cultureSubtitle": "Mandangarakan itu bagian dari balajar. Batakun itu bagian dari sumbangsih. Babagi pangalaman itu suluh balajar baimbai.",
+      "culturePrimaryCta": "Gabung Paguyuban",
+      "cultureSecondaryCta": "Itihi Kagiatan"
+    }
   }
 }

@@ -3,12 +3,23 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowLeft, ArrowRight, Sparkles } from "lucide-react";
-import { pagesData } from "@/config/pages";
+import { useLocale } from "@/i18n/LocaleProvider";
+
+interface StageItem {
+  step: string;
+  idTitle: string;
+  subtitle: string;
+  summary: string;
+  reflection: string;
+}
 
 export function InteractiveSixStages() {
-  const stages = pagesData.home.sixStages;
+  const { dict } = useLocale();
+  const stages =
+    (dict.pages as { home?: { sixStages?: StageItem[] } }).home?.sixStages ?? [];
   const [activeIndex, setActiveIndex] = useState(0);
-  const current = stages[activeIndex];
+  const current = stages[activeIndex] ?? stages[0];
+  if (!current) return null;
 
   const progressRatio = (activeIndex + 1) / stages.length;
 
@@ -142,7 +153,7 @@ export function InteractiveSixStages() {
                 className="select-none font-sans text-[11px] font-semibold uppercase tracking-[0.14em]"
                 fill="var(--accent-gold-ink)"
               >
-                Tahap {current.step} / 06
+                {dict.ui.stageLabel ?? "Tahap"} {current.step} / 06
               </text>
               <text
                 x="150"
@@ -189,7 +200,7 @@ export function InteractiveSixStages() {
               >
                 <div className="inline-flex items-center gap-1.5 font-sans text-xs font-semibold uppercase tracking-[0.14em] text-[var(--accent-gold-ink)]">
                   <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-                  Langkah {current.step} · {current.subtitle}
+                  {dict.ui.stepLabel ?? "Langkah"} {current.step} · {current.subtitle}
                 </div>
 
                 <h3 className="mt-2 font-serif text-3xl font-semibold text-[var(--text-primary)] sm:text-4xl">
@@ -210,8 +221,8 @@ export function InteractiveSixStages() {
           {/* Prev / Next controls — clean stacking on 320px */}
           <div className="mt-8 flex flex-col gap-4 border-t border-[var(--border-subtle)] pt-5 sm:flex-row sm:items-center sm:justify-between">
             <p className="max-w-sm text-xs leading-relaxed text-[var(--text-muted)]">
-              Perjalanan ini bukan tangga yang kaku — setiap orang memiliki
-              ritme dan jalannya masing-masing.
+              {dict.ui.stageNote ??
+                "Perjalanan ini bukan tangga yang kaku — setiap orang memiliki ritme dan jalannya masing-masing."}
             </p>
             <div className="flex shrink-0 items-center gap-2">
               <button
@@ -221,7 +232,7 @@ export function InteractiveSixStages() {
                     (prev) => (prev - 1 + stages.length) % stages.length
                   )
                 }
-                aria-label="Tahap sebelumnya"
+                aria-label={dict.ui.stagePrevAria ?? "Tahap sebelumnya"}
                 className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[var(--border-subtle)] text-[var(--text-primary)] transition-colors hover:border-[var(--accent-gold)] hover:text-[var(--accent-gold-ink)]"
               >
                 <ArrowLeft className="h-4 w-4" aria-hidden="true" />
@@ -231,7 +242,7 @@ export function InteractiveSixStages() {
                 onClick={() =>
                   setActiveIndex((prev) => (prev + 1) % stages.length)
                 }
-                aria-label="Tahap berikutnya"
+                aria-label={dict.ui.stageNextAria ?? "Tahap berikutnya"}
                 className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[var(--brand-gold-btn)] bg-[var(--brand-gold-btn)] text-[var(--text-on-gold)] transition-opacity hover:opacity-90"
               >
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />

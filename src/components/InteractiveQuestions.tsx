@@ -3,13 +3,23 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronDown, Compass, Sparkles } from "lucide-react";
-import { pagesData } from "@/config/pages";
+import { useLocale } from "@/i18n/LocaleProvider";
+
+interface ReflectiveQuestion {
+  id: string;
+  question: string;
+  resonance: string;
+  tag: string;
+}
 
 export function InteractiveQuestions() {
-  const questions = pagesData.home.reflectiveQuestions;
-  const [selectedId, setSelectedId] = useState<string>(questions[0].id);
+  const { dict } = useLocale();
+  const home = (dict.pages as { home?: { reflectiveQuestions?: ReflectiveQuestion[] } }).home;
+  const questions = home?.reflectiveQuestions ?? [];
+  const [selectedId, setSelectedId] = useState<string>(questions[0]?.id ?? "");
 
   const active = questions.find((q) => q.id === selectedId) ?? questions[0];
+  if (!active) return null;
 
   return (
     <div>
@@ -142,7 +152,7 @@ export function InteractiveQuestions() {
               <div>
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border-strong)] bg-[var(--bg-secondary)] px-3 py-1 font-sans text-xs font-semibold uppercase tracking-[0.12em] text-[var(--accent-gold-ink)]">
                   <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-                  Gema Renungan · {active.tag}
+                  {dict.ui.questionResonancePrefix ?? "Gema Renungan ·"} {active.tag}
                 </span>
 
                 <p className="mt-6 text-lg leading-relaxed text-[var(--text-primary)]">
@@ -157,9 +167,8 @@ export function InteractiveQuestions() {
                     aria-hidden="true"
                   />
                   <p className="text-sm leading-relaxed text-[var(--text-secondary)]">
-                    Kami percaya manusia bukan hanya butuh tempat menimba ilmu,
-                    melainkan juga beranda yang aman untuk mengenal dirinya
-                    sendiri, meraba arah, dan bertumbuh bersama.
+                    {dict.ui.questionNote ??
+                      "Kami percaya manusia bukan hanya butuh tempat menimba ilmu, melainkan juga beranda yang aman untuk mengenal dirinya sendiri, meraba arah, dan bertumbuh bersama."}
                   </p>
                 </div>
               </div>

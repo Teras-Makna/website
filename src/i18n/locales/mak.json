@@ -52,7 +52,26 @@
     "footerColAbout": "Inai Ikambe",
     "footerColSpace": "Ruang & Asse'reang",
     "footerMotto": "Ruang A'pikkiri', Tuwo & A'karya Siagang",
-    "footerJoinLink": "Maemaki' Asse're →"
+    "footerJoinLink": "Maemaki' Asse're →",
+    "programCountTemplate": "Appaiciniki {shown} battu {total} rupa kagiatan",
+    "programFeaturedBadge": "Kagiatan Utama Iya A'jappa",
+    "homeValuesLink": "8 Nilai & Prinsip",
+    "homeProgramsLink": "7 Rupa Kagiatan",
+    "logoPause": "Pamarri lambang",
+    "logoPlay": "Putara lambang",
+    "logoAriaLabel": "Logo Teras Makna — Ruang Apikkiri & Akarya",
+    "draftBadge": "Draf",
+    "breadcrumbAria": "Jajak halaman",
+    "questionResonancePrefix": "Gema Renungan ·",
+    "questionNote": "Tappaiki rupa tau tena bawang perlu tampang sappai pannngassengang, mingka baranda amang untu akutanang siagang.",
+    "spacesLoading": "Mammuat ruang tuwo...",
+    "spacesTopicsLabel": "Pokok Bahasan Utama",
+    "spacesOfLabel": "Ruang {num} battu 06",
+    "stageLabel": "Tahap",
+    "stepLabel": "Langkah",
+    "stageNote": "Jappa inne tena tukakang kaku — saban tau nia irama siagang aganna.",
+    "stagePrevAria": "Tahap riolona",
+    "stageNextAria": "Tahap bokoana"
   },
   "nav": {
     "/": "Baranda",
@@ -67,5 +86,28 @@
     "subtitle": "Ruang A'pikkiri' & A'karya Siagang",
     "tagline": "Ruang untu' Angngassengi Kale, Tuwo, A'karya, siagang Angngallassangi Battuang.",
     "shortQuote": "Tena naperlu a'jari inai-inai untu' hadiri. Tena naperlu angngassengi sikontu untu' a'bage. Perlu maki' saling pilangngeri siagang tuwo siagang."
+  },
+  "pages": {
+    "community": {
+      "heroEyebrow": "Paguyuban Teras Makna",
+      "heroTitle": "Tena Naperlu Hebat Untu'",
+      "heroHighlight": "A'jari Bagian Battu Ikambe",
+      "heroSubtitle": "Pelajar, mahasiswa, pegawe, pangusaha, seniman, tau toa, guru, iareka kau niakka massappa arah beru — sikontu nia' tampang pada anrinni.",
+      "breadcrumb": "Paguyuban",
+      "sec1Eyebrow": "01 · Inai Iya Cocok Nia' Anrinni?",
+      "sec1Title": "Rupa-Rupa Peran, Se're Meja Pada",
+      "sec1Subtitle": "Tena naperlu ammake sikontu peran inne. Tau erok mappilajarang pilangngeri saja tetap nia' tampangna.",
+      "bringsLabel": "Iya Nierang",
+      "sec2Eyebrow": "02 · Pakkebu' Tama",
+      "sec2Title": "Akkulleki' Mappammula Battu Kemae",
+      "sec3Eyebrow": "03 · Apa Akkulle Nigappa",
+      "sec3Title": "Annang Ruang Pangalamang untu' Anggota",
+      "sec3Subtitle": "Ikambe tena abajanji parubahan linta', mingka sadiyaki' lingkungan iya matulung proses tuwonu.",
+      "cultureEyebrow": "Ada' Siagang",
+      "cultureTitle": "Tena Sikontu Tau Harus A'jari Guru",
+      "cultureSubtitle": "A'pilangngeri iami bagian battu mappilajara. Akuta'nang iami bagian battu sumbangsih. A'bage pangalamang iami sulu' mappilajara siagang.",
+      "culturePrimaryCta": "Gabung Paguyuban",
+      "cultureSecondaryCta": "Cini' Kagiatan"
+    }
   }
 }

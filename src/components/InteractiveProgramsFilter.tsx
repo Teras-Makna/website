@@ -2,7 +2,15 @@
 
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { pagesData } from "@/config/pages";
+import { useLocale } from "@/i18n/LocaleProvider";
+
+interface ProgramItem {
+  number: string;
+  title: string;
+  category: string;
+  description: string;
+  formats: string[];
+}
 
 const categories = [
   "Semua",
@@ -14,14 +22,25 @@ const categories = [
 ] as const;
 
 export function InteractiveProgramsFilter() {
+  const { dict } = useLocale();
+  const programs = (dict.pages as { programs?: ProgramItem[] }).programs ?? [];
   const [selectedCategory, setSelectedCategory] = useState<string>("Semua");
 
   const filtered =
     selectedCategory === "Semua"
-      ? pagesData.programs
-      : pagesData.programs.filter((p) => p.category === selectedCategory);
+      ? programs
+      : programs.filter((p) => p.category === selectedCategory);
 
-  const isAllView = selectedCategory === "Semua";
+  const ui = dict.ui as typeof dict.ui & {
+    programCountTemplate?: string;
+    programFeaturedBadge?: string;
+  };
+  const countText = (
+    ui.programCountTemplate ??
+    "Menampilkan {shown} dari {total} ragam kegiatan"
+  )
+    .replace("{shown}", String(filtered.length))
+    .replace("{total}", String(programs.length));
 
   const gridClasses =
     filtered.length === 1
@@ -59,8 +78,7 @@ export function InteractiveProgramsFilter() {
         aria-live="polite"
         className="mb-8 text-center text-xs text-[var(--text-muted)]"
       >
-        Menampilkan {filtered.length} dari {pagesData.programs.length} ragam
-        kegiatan
+        {countText}
       </p>
 
       {/* Symmetrical Program Cards Grid (zero orphan holes at md or lg!) */}
@@ -74,10 +92,10 @@ export function InteractiveProgramsFilter() {
           className={`grid gap-6 ${gridClasses}`}
         >
           {filtered.map((prog, idx) => {
-            const isFeatured = isAllView && prog.number === "04";
+            const isFeatured = selectedCategory === "Semua" && prog.number === "04";
             const isOddTrailingMd =
               !isFeatured &&
-              !isAllView &&
+              selectedCategory !== "Semua" &&
               filtered.length >= 3 &&
               filtered.length % 2 === 1 &&
               idx === filtered.length - 1;
@@ -97,7 +115,7 @@ export function InteractiveProgramsFilter() {
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <span className="font-sans text-xs font-semibold uppercase tracking-[0.1em] tabular-nums text-[var(--accent-gold-ink)]">
                       {prog.number}
-                      {isFeatured && " · Kegiatan Utama yang Berjalan"}
+                      {isFeatured && ` · ${ui.programFeaturedBadge ?? "Kegiatan Utama yang Berjalan"}`}
                     </span>
                     <span className="rounded-full border border-[var(--border-subtle)] bg-[var(--bg-secondary)] px-3 py-1 font-sans text-xs font-medium text-[var(--accent-teal)]">
                       {prog.category}

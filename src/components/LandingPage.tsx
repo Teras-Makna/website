@@ -8,13 +8,17 @@ import {
   Sparkles,
 } from "lucide-react";
 import { siteConfig } from "@/config/site";
-import { pagesData } from "@/config/pages";
 import { TorusKnotCanvas } from "./TorusKnotCanvas";
 import { InteractiveQuestions } from "./InteractiveQuestions";
 import { TerasArchDivider } from "./SacredGeometry";
 import { OfficialLogoSvg } from "./OfficialLogoSvg";
 import { PendopoNusantaraSvg } from "./graphics/NusantaraIllustrations";
-import { formatStepNumber } from "./ui/Primitives";
+import {
+  I18nBeliefsList,
+  I18nMissionsList,
+  I18nSpacesGrid,
+  I18nVisionText,
+} from "./HomeI18nSections";
 import { I18nSiteText, I18nUiText } from "./I18nText";
 import { Reveal } from "./Reveal";
 
@@ -165,26 +169,7 @@ export function LandingPage() {
             </Reveal>
 
             <Reveal delay={0.05} className="lg:col-span-8">
-              <div className="divide-y divide-[var(--border-subtle)] border-y border-[var(--border-subtle)]">
-                {pagesData.home.beliefs.map((b) => (
-                  <article
-                    key={b.number}
-                    className="grid grid-cols-1 gap-3 py-6 sm:grid-cols-12 sm:items-baseline sm:gap-6 sm:py-7"
-                  >
-                    <span className="font-sans text-sm font-semibold tabular-nums tracking-[0.08em] text-[var(--accent-gold-ink)] sm:col-span-2">
-                      {b.number}
-                    </span>
-                    <div className="sm:col-span-10">
-                      <h3 className="font-serif text-2xl font-semibold text-[var(--text-primary)]">
-                        {b.title}
-                      </h3>
-                      <p className="mt-2 max-w-[65ch] text-[15px] leading-relaxed text-[var(--text-secondary)]">
-                        {b.text}
-                      </p>
-                    </div>
-                  </article>
-                ))}
-              </div>
+              <I18nBeliefsList />
             </Reveal>
           </div>
         </div>
@@ -225,44 +210,7 @@ export function LandingPage() {
             </Reveal>
           </div>
 
-          <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {pagesData.ecosystemSpaces.map((space, idx) => (
-              <Reveal key={space.id} delay={0.03 * idx}>
-                <Link
-                  href={`/ekosistem/?space=${space.id}`}
-                  className="surface-card-interactive group flex h-full flex-col justify-between rounded-2xl p-6"
-                >
-                  <div>
-                    <div className="flex items-center justify-between">
-                      <span className="font-sans text-sm font-semibold tabular-nums tracking-[0.08em] text-[var(--accent-gold-ink)]">
-                        {space.number}
-                      </span>
-                      <ArrowUpRight
-                        className="h-4 w-4 text-[var(--text-muted)] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[var(--accent-gold-ink)]"
-                        aria-hidden="true"
-                      />
-                    </div>
-                    <h3 className="mt-4 font-serif text-2xl font-semibold text-[var(--text-primary)]">
-                      {space.title}
-                    </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">
-                      {space.description}
-                    </p>
-                  </div>
-                  <div className="mt-5 flex flex-wrap gap-1.5 border-t border-[var(--border-subtle)] pt-4">
-                    {space.topics.slice(0, 3).map((t) => (
-                      <span
-                        key={t}
-                        className="rounded-md border border-[var(--border-subtle)] bg-[var(--bg-secondary)]/75 px-2.5 py-0.5 text-xs text-[var(--text-secondary)]"
-                      >
-                        {t}
-                      </span>
-                    ))}
-                  </div>
-                </Link>
-              </Reveal>
-            ))}
-          </div>
+          <I18nSpacesGrid />
         </div>
       </section>
 
@@ -346,7 +294,7 @@ export function LandingPage() {
                     <I18nUiText k="homeVisionLabel" />
                   </div>
                   <p className="mt-2 font-serif text-xl leading-relaxed text-[var(--text-primary)]">
-                    {pagesData.home.vision}
+                    <I18nVisionText />
                   </p>
                 </div>
 
@@ -355,14 +303,14 @@ export function LandingPage() {
                     href="/nilai/"
                     className="inline-flex min-h-[40px] items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.1em] text-[var(--accent-gold-ink)] hover:underline"
                   >
-                    8 Nilai &amp; Prinsip
+                    <I18nUiText k="homeValuesLink" />
                     <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                   </Link>
                   <Link
                     href="/program/"
                     className="inline-flex min-h-[40px] items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.1em] text-[var(--accent-teal)] hover:underline"
                   >
-                    7 Ragam Kegiatan
+                    <I18nUiText k="homeProgramsLink" />
                     <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                   </Link>
                 </div>
@@ -370,18 +318,7 @@ export function LandingPage() {
             </Reveal>
 
             <Reveal delay={0.06} className="lg:col-span-7">
-              <ol className="divide-y divide-[var(--border-subtle)] border-y border-[var(--border-subtle)]">
-                {pagesData.home.missions.map((mission, idx) => (
-                  <li key={idx} className="flex items-start gap-5 py-5">
-                    <span className="mt-0.5 shrink-0 font-sans text-sm font-semibold tabular-nums text-[var(--accent-gold-ink)]">
-                      {formatStepNumber(idx)}
-                    </span>
-                    <p className="max-w-[65ch] text-[15px] leading-relaxed text-[var(--text-secondary)]">
-                      {mission}
-                    </p>
-                  </li>
-                ))}
-              </ol>
+              <I18nMissionsList />
             </Reveal>
           </div>
 
