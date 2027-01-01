@@ -185,7 +185,270 @@
         "Ngauripang rasa wanen masuara miwah nyipta, ngasilang karya, ngungkab margi makarya sareng, taler ngajimbarang galah tanpa adat saling nyalahang.",
         "Miara rasa rungu, kadewasan parilaksana, rasa amanah, miwah rasa eling mangda prasida ngaturang bakti nyata majeng ring sasama taler palemahan sakiwa-tengen.",
         "Nyambungang krama saking makudang wewidangan mangda pasamuan mlajah miwah gotong royong puniki satata urip saking galah ka galah."
+      ],
+      "sixStages": [
+        {
+          "step": "01",
+          "idTitle": "Matangi",
+          "subtitle": "Éling & Waspada",
+          "summary": "Éling mungguing urip boya wantah nututin arus, nuutin raos anak akéh, utawi ngejar ukuran suksés anak lian.",
+          "reflection": "Titik balik ritatkala iraga ngawitin marérén ajebos lan purun ngaturang pitakén jujur indik arah urip padidi."
+        },
+        {
+          "step": "02",
+          "idTitle": "Nguningayang Déwék",
+          "subtitle": "Nyilem Déwék",
+          "summary": "Nguningayang jati diri, nilai sané kagisi, watek, seneng, bakat, kekuatan, karapuhan, miwah daya sané kasimpen ring déwék.",
+          "reflection": "Nyingakin déwék antuk bening — boya antuk ngadilin, nanging antuk ngresepang peta batin padidi."
+        },
+        {
+          "step": "03",
+          "idTitle": "Nerima Déwék",
+          "subtitle": "Rukun sareng Déwék",
+          "summary": "Melajah ngrangkul déwék antuk séhat, damai sareng unggah-turun pamarginé, ngresepang kaunikan, lan purun medal sakadi wéntennyané.",
+          "reflection": "Panerimaan punika boya nyerah ring kahanan, nanging tincekan kukuh antuk mentik tanpa gedeg ring déwék padidi."
+        },
+        {
+          "step": "04",
+          "idTitle": "Ngasah Déwék",
+          "subtitle": "Mentikang Déwék",
+          "summary": "Ngolah daya déwék, ngagengang kawagedan, nempa watek, miwah mentikang kadéwasaan lan tanggung jawab.",
+          "reflection": "Katekunan alus sané ngubah kasadaran dados mutu déwék, kabiasaan becik, lan kawagedan nyata."
+        },
+        {
+          "step": "05",
+          "idTitle": "Ngebagi Karya",
+          "subtitle": "Mujudang Rasa",
+          "summary": "Purun nyipta, makarya, nyobak indik anyar, nyinahang kawagedan, lan ngambil peran ring kahuripan.",
+          "reflection": "Ngembasang daya déwék ka jagaté malarapan antuk tulisan, seni, gagasan, lan kawantunan rauh tanpa jejeh kaadilin."
+        },
+        {
+          "step": "06",
+          "idTitle": "Nguripin Makna",
+          "subtitle": "Ngabaktiang Urip",
+          "summary": "Ngamangpaatang ilmu, pengalaman, lan sekancan kawagedan antuk nyebar guna majeng ring sesami pinaka jalan bakti ring Ida Sang Hyang Widhi.",
+          "reflection": "Puncak patumbuhan sané nénten marérén ring déwék padidi, nanging ngalir dados kabecikan sané sayan jimbar."
+        }
       ]
-    }
+    },
+    "notFound": {
+      "eyebrow": "404 · Tapa Nenten Kapanggihin",
+      "title": "Halaman Puniki Durung Wenten",
+      "subtitle": "Minab tautan sane katuju antuk ragane sampun magingsir utawi durung prasida kawangun. Ragane prasida mawali ka beranda utawi langsung nlatarin genah urip Teras Makna.",
+      "homeCta": "Mawali ka Beranda",
+      "ecosystemCta": "Tlatarin Genah Urip"
+    },
+    "programPage": {
+      "heroEyebrow": "Parikrama & Karya",
+      "heroTitle": "Nguripang Pikayunan Malarapan",
+      "heroHighlight": "Pengalaman Nyata",
+      "heroSubtitle": "Teras Makna nenten mandeg dados pepulupan pikayunan. Titiang nyediaang genah pengalaman tempat soang-soang anak malajah, nyobak, gagal, mabebaosan, makarya, miwah urip sareng-sareng.",
+      "breadcrumb": "Parikrama",
+      "sec1Eyebrow": "01 · Pitung Warni Parikrama",
+      "sec1Title": "Tlatarin Parikrama Titiang",
+      "calloutBadge": "Sedek Mamargi · Kopdar & Bebaosan Alus",
+      "calloutTitle": "Urip Malarapan Patemu",
+      "calloutDesc": "Malajah nenten wantah mamargi rikala anak negak miwah mirengang. Punika mamargi rikala anak nyobak, mabebaosan, ngardi napi-napi, miwah matemu sareng patuh. Jadwal kopdar sane anyar setata kaicen ring grup Telegram resmi titiang.",
+      "calloutPrimaryCta": "Cingak Tata Cara Ngranjing & Gatra Kopdar",
+      "calloutSecondaryCta": "Unining Budaya Paguyuban"
+    },
+    "nilaiPage": {
+      "heroEyebrow": "Aji & Prinsip",
+      "heroTitle": "Urip sane Kenak Merluang",
+      "heroHighlight": "Dasar sane Kukuh",
+      "heroSubtitle": "Katerbukaan merluang tanggung jawab. Kabebasan merluang tata krama. Urip merluang aji sane dados gegaman sareng-sareng mangda genah puniki tetep aman miwah mulya.",
+      "breadcrumb": "Aji & Prinsip",
+      "sec1Eyebrow": "01 · Kutusan Prinsip Budaya",
+      "sec1Title": "Gegaman Teras Makna",
+      "sec2Eyebrow": "02 · Pitung Aji Sareng-sareng",
+      "sec2Title": "Etika Patemu Sadina-dina",
+      "sec2Subtitle": "Gegaman prasaja rikala iraga mabebaosan, mabinayan pikayunan, miwah saling malajah tan nganistayang asiki sareng sane lianan.",
+      "safeTitle": "Silih Tunggil Genah sane Aman Mangda Urip",
+      "safeDesc": "Aman nenten mateges lepas saking mabinayan pikayunan utawi panyacad. Aman mateges soang-soang anak prasida malajah, mataken, nguningayang rasa, miwah urip tan kanistayang, kakemulin, kapabinayang, utawi kaanggen sapihak. Titiang ngormatin manusiane taler tetep ening nguji pikayunanne.",
+      "safeQuote": "Mabinayan nenten patut memusuhan. Malajah nenten patut saling nganistayang. Urip nenten patut saling ngalahang.",
+      "safeCta": "Nyarengin Ngraksa Genah Puniki"
+    },
+    "perjalananPage": {
+      "heroEyebrow": "Akah & Pamargi",
+      "heroTitle": "Ngawit saking Bojonegoro,",
+      "heroHighlight": "Urip antuk Kahuripan sane Langkung Magenah",
+      "heroSubtitle": "Soang-soang pamargi ageng setata madue titik ngawit. Bojonegoro wantah akah genah rasa kangen miwah pangapti puniki urip — mangda neked ring langkung akeh manusa nembus wates wewidangan.",
+      "breadcrumb": "Pamargi",
+      "imageCaption": "Ngakah ring Bojonegoro · Urip antuk Kahuripan sane Langkung Magenah",
+      "sec1Eyebrow": "01 · Tapa & Akah Pikayunan",
+      "sec1Title": "Limang Babak Pamargi Titiang",
+      "sec2Eyebrow": "02 · Tahapan Urip Soang-soang Anak",
+      "sec2TitlePrefix": "Saking Unining Raga Nuju",
+      "sec2TitleHighlight": "Nguripang Makna",
+      "closingQuote": "Ngakah ring Bojonegoro. Urip sareng manusa. Mamargi nuju kahuripan sane langkung magenah.",
+      "closingCta": "Dadosa Bagian saking Pamargi Puniki"
+    },
+    "bergabungPage": {
+      "breadcrumb": "Ngranjing",
+      "heroBadge": "Pusat Paguyuban · Telegram",
+      "heroTitle": "Soang-soang Pamargi Madue Ngawit.",
+      "heroHighlight": "Minab Puniki Ngawit Pamargi Ragane.",
+      "heroSubtitle": "Nenten perduli ring dija ragane ngawit utawi napi ragane sampun manggihin bakat ragane — ragane tetep madue genah sane patuh ring Teras Makna. Makasami bebaosan sadina-dina miwah gatra kopdar mapusat ring grup Telegram resmi titiang.",
+      "ctaTelegram": "Ngranjing Grup Telegram",
+      "ctaInstagram": "Instagram @terasmakna.id",
+      "step1": "Bukak tautan utawi pindai QR Telegram resmi.",
+      "step2": "Sapa krama tiosan miwah nyarengin bebaosan sane nyapa ragane.",
+      "step3Prefix": "Tunas aktivasi surél",
+      "step3Suffix": "ring pangurus.",
+      "qrAriaLabel": "Bukak grup Telegram resmi Teras Makna ring t.me/terasmakna",
+      "qrAlt": "Pindai mangda ngranjing ka grup Telegram @terasmakna",
+      "qrCaption": "Pindai malarapan kamera ponsel utawi pencet gambar mangda langsung nuju grup Telegram resmi Teras Makna.",
+      "emailMechanism": "Tata cara: risampun ngranjing ring Telegram miwah maceleng, prasaja ngubungin pangurus mangda ngajuang aran pilihan ragane. Aktivasi kamargiang manual olih pangurus sacara ajeg.",
+      "beforeEyebrow": "Sadurung Malangkah",
+      "beforeTitle": "Sane Prasida Ragane Panggihin & Pangapti Titiang",
+      "findTitle": "Napi sane Prasida Ragane Panggihin?",
+      "hopeTitle": "Napi sane Titiang Aptiang?",
+      "closingQuote": "Prasaja ngawit antuk rasa dot uning miwah suka mukak raga majeng pengalaman anyar."
+    },
+    "tentangPage": {
+      "heroEyebrow": "Indik Titiang",
+      "heroTitle": "Silih Tunggil Pikayunan indik Manusa, Urip &",
+      "heroHighlight": "Kahuripan sane Magenah",
+      "heroSubtitle": "Teras Makna medal saking pikayunan prasaja: manusa merluang langkung saking wantah genah antuk makarya miwah ngejar prestasi — ipun taler merluang genah aman mangda uning ring raga, manggihin arah, miwah urip sareng-sareng.",
+      "breadcrumb": "Indik",
+      "imageCaption": "Teras Makna Indonesia · Genah Masinggah & Pangangen-angen",
+      "sec1Eyebrow": "01 · Arti ring Pungkur Aran",
+      "sec1Title": "Napi Awinan Aran Teras Makna?",
+      "wordLabel": "Arti Kruna",
+      "nameQuote": "Titiang nenten nganggep raga pinaka genah sane madue makasami pasaur. Titiang justru meled dados genah tempat pitaken, kaweruhan, pengalaman, miwah panlusuran prasida matemu.",
+      "sec2Eyebrow": "02 · Tatakramaning Dasar",
+      "sec2Title": "Limang Gegaman Titiang",
+      "sec2Subtitle": "Tatakramaning sane nyikiang cara mapineh, masrawung, miwah makarya ring makasami genah Teras Makna.",
+      "sec3Eyebrow": "03 · Pauwahan sane Meled Kahadirang",
+      "sec3Title": "Patang Tapa Kbecikan antuk Kahuripan",
+      "sec4Eyebrow": "04 · Arah & Janji",
+      "sec4Title": "Tatujon & Janji Sareng-sareng",
+      "purposesBadge": "Pitung Tatujon Teras Makna Indonesia",
+      "commitmentsBadge": "Janji & Arah Urip",
+      "commitmentsIntro": "Panghayatan batin antuk Teras Makna nenten piranti mangda mabinayang manusa, nanging genah pangangen-angen indik aji, kesadaran, paiketan sareng Sang Hyang Widhi, miwah tanggung jawab majeng kahuripan.",
+      "linkJourney": "Akah & Pamargi",
+      "linkValues": "Aji & Prinsip",
+      "ctaJoin": "Ngiring Ngranjing"
+    },
+    "ekosistemPage": {
+      "heroEyebrow": "Genah Urip Sareng-sareng",
+      "heroTitle": "Nem Genah sane",
+      "heroHighlight": "Saling Kaiket",
+      "heroSubtitle": "Manusa wantah kasatuan sane jangkep. Pikayunan, rasa, raga, kesadaran, aji urip, daya cipta, miwah sumbangsih saling mapangaruh — duaning punika urip nenten kawangun wantah saking asiki widang.",
+      "breadcrumb": "Genah Urip",
+      "imageCaption": "Papat Kiblat Lima Pancer · Nem Genah, Asiki Kesadaran",
+      "sec1Eyebrow": "01 · Nlatarin 6 Genah",
+      "sec1Title": "Pilih Genah sane Nyapa Ragane Rahina Puniki",
+      "sec1Subtitle": "Soang-soang widang prasida dados pintu masuk nuju widang tiosan.",
+      "sec2Eyebrow": "02 · Rangka 7 Paningalan",
+      "sec2Title": "Peta Jejaring Makna",
+      "sec2Subtitle": "Pitung paningalan puniki wantah cendela mangda uning ring manusa miwah kahuripan — rumasuk Ilmu Jiwa & Pamulihan (olah raga nglonggarang kaku TRE, ngrangkul rasa letting-in, miwah sisi peteng tur tatu duk alit).",
+      "sec3Eyebrow": "03 · Peta Jalan Digital",
+      "sec3Title": "Wadah Digital sane Sedek Titiang Uripang",
+      "sec3Subtitle": "Salian lingkar patemu miwah parikrama komunitas, titiang nyediaang tigang genah digital mangda nyarengin pamargi ngwacen, pulih, miwah makarya.",
+      "ruangPulihDisclaimer": "Catetan: Ruang Pulih wantah timpal pangangen-angen miwah latihan mandiri, nenten panggentos layanan medis utawi terapi profesional.",
+      "followTelegram": "Nyarengin ring Telegram",
+      "linkPrograms": "Cingak Parikrama & Karya",
+      "linkCommunity": "Unining Paguyuban",
+      "ctaJoin": "Ngiring Ngranjing"
+    },
+    "ecosystemSpaces": [
+      {
+        "number": "01",
+        "id": "kesadaran-diri",
+        "title": "Kasadaran & Nguningayang Déwék",
+        "tagline": "Nguningayang déwék inggih punika langkah kapertama antuk ngresepang kahuripan.",
+        "description": "Genah puniki ngajak soang-soang jadma nyilem jati diri, watek, nilai urip, alur pikayun, rasa hati, seneng, bakat, kekuatan, karapuhan, miwah tatujon uripnyané.",
+        "topics": [
+          "Kasadaran Déwék",
+          "Nguningayang Jati Diri",
+          "Panglempasan Déwék",
+          "Kapekaan Rasa",
+          "Watek & Nilai",
+          "Tatujon Urip"
+        ],
+        "connection": "Dados panuduh arah batin majeng ring sekancan genah lianan."
+      },
+      {
+        "number": "02",
+        "id": "pengetahuan-kebijaksanaan",
+        "title": "Kaweruhan & Kawicaksanan",
+        "tagline": "Ilmu ngresepang jagat; kawicaksanan nganggé antuk amanah.",
+        "description": "Genah puniki nepangang ilmu alam, filsafat, pendidikan, budaya ngwacén, babad, nalar bening, lan makudang-kudang panampén antuk ngajimbarang pangresep manusa.",
+        "topics": [
+          "Ilmu Alam & Otak",
+          "Filsafat",
+          "Pendidikan",
+          "Budaya Ngwacén & Nyurat",
+          "Akal Séhat & Nalar Bening",
+          "Kawicaksanan Saraina"
+        ],
+        "connection": "Nglatih kabeningan nalar tanpa marasa paling ririh."
+      },
+      {
+        "number": "03",
+        "id": "psikologi-kesejahteraan",
+        "title": "Ilmu Jiwa & Karahayuan Déwék",
+        "tagline": "Ngresepang manusa maartos miara pamargin batin lan pamulihannyané.",
+        "description": "Genah puniki maosang gerak batin, kaséhatan jiwa, pasawitran antarsesami, tata cara miara goncangan rasa, pamulihan déwék (rumasuk olah raga nglepas tegang TRE & seni ngrangkul rasa letting-in), lan kasaimbangan urip.",
+        "topics": [
+          "Ilmu Jiwa",
+          "Kaséhatan Jiwa",
+          "Olah Raga (TRE)",
+          "Ngrangkul Rasa",
+          "Daya Lentur Batin",
+          "Pasawitran Séhat"
+        ],
+        "connection": "Nyaga kaséhatan batin mangda patumbuhan mamargi jangkep."
+      },
+      {
+        "number": "04",
+        "id": "spiritualitas-nilai",
+        "title": "Laku Batin & Nilai Kahuripan",
+        "tagline": "Urip boya wantah indik sané kapolihang, nanging nilai sané nguripin.",
+        "description": "Genah puniki ngajak iraga ngrenungang kasadaran rohani, pasawitran sareng Sang Pencipta, nilai kamanusan sareng-sareng, kawicaksanan, budi pekerti, lan tanggung jawab majeng ring sesami miwah alam.",
+        "topics": [
+          "Laku Batin & Tasawuf",
+          "Nilai Luhur Sareng-sareng",
+          "Pasawitran sareng Tuhan",
+          "Pangrenungan & Hening",
+          "Adab Kahuripan",
+          "Tanggung Jawab Semesta"
+        ],
+        "connection": "Ngicén dalemnyané rasa, andap asor, lan arah pangabdian."
+      },
+      {
+        "number": "05",
+        "id": "seni-kreativitas",
+        "title": "Seni, Daya Cipta & Karya",
+        "tagline": "Nénten sekancan indik prasida kasobyahang malarapan antuk kruna.",
+        "description": "Seni lan daya cipta dados genah antuk nuangang pikayunan, parasaan, pengalaman, angen-angen, miwah ngungkabin galah nyobak indik anyar lan ngembasang karya.",
+        "topics": [
+          "Seni Rupa",
+          "Musik",
+          "Foto & Rupa",
+          "Gambar & Rancang",
+          "Sastra & Tulisan",
+          "Busana & Kriya"
+        ],
+        "connection": "Nerjemahang dalemnyané batin dados wujud karya nyata."
+      },
+      {
+        "number": "06",
+        "id": "kolaborasi-ekonomi",
+        "title": "Gotong Royong, Usaha & Sumbangsih",
+        "tagline": "Bakat sayan bermakna ritatkala kamujudang lan ngicén guna.",
+        "description": "Genah puniki nepangang jadma-jadma, kawagedan, karya, gagasan, galah, lan kaperluan krama malarapan antuk makarya sareng-sareng, usaha karya cipta, panglimbak pakaryan, miwah panguatan krama.",
+        "topics": [
+          "Jalan Pakaryan & Kawagedan",
+          "Kemandirian Usaha",
+          "Ngrajut Jejaring",
+          "Usaha Karya Cipta",
+          "Garapan Gotong Royong",
+          "Bakti Krama"
+        ],
+        "connection": "Ngubah bakat lan karya dados kabecikan nyata ring masyarakat."
+      }
+    ]
   }
 }

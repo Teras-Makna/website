@@ -185,7 +185,270 @@
         "Manyalaakan kawani basuara wan mancipta, malahiraakan karya, mambuka jalan gawi baimbai, sarata maluasakan paluang kada lawan budaya saling mahakimi.",
         "Marawat kapadulian, kamatangan sikap, rasa amanah, wan kasadaran gasan mahadirakan bakti nyata gasan sasama sarata lingkungan sakitaran.",
         "Mahubungakan warga dari barbagai daerah supaya lingkar balajar wan gotong royong ini tarus hidup dari waktu ka waktu."
+      ],
+      "sixStages": [
+        {
+          "step": "01",
+          "idTitle": "Tabangun",
+          "subtitle": "Sadar & Tajaga",
+          "summary": "Sadar bahwa hidup lain sakadar maumpati arus, manuruti pandiran urang banyak, atau mangajar ukuran sukses urang lain.",
+          "reflection": "Titik balik pas kita mulai bamandak satumat wan wani manakunakan patakunan jujur pasal arah hidup saurang."
+        },
+        {
+          "step": "02",
+          "idTitle": "Manjalai Diri",
+          "subtitle": "Manyalami Diri",
+          "summary": "Manjalai jati diri, nilai nang dicekel, watak, minat, bakat, kakuatan, karapuhan, wan daya nang tasimpan dalam diri.",
+          "reflection": "Manjanaki diri sacara jarnih — lain gasan mahakimi, tapi gasan mamahami peta batin saurang."
+        },
+        {
+          "step": "03",
+          "idTitle": "Manarima Diri",
+          "subtitle": "Rukun lawan Diri",
+          "summary": "Balajar marangkul diri sacara sihat, badamai lawan naik-turun parjalanan, mamahami kaunikan, wan wani tampil apa adanya.",
+          "reflection": "Panarimaan lain manyarah lawan kaadaan, tapi pijakan nang kuat gasan tumbuh tanpa mambanci diri saurang."
+        },
+        {
+          "step": "04",
+          "idTitle": "Maasah Diri",
+          "subtitle": "Manumbuhakan Diri",
+          "summary": "Maulah daya diri, mampakaya kapintaran, manampa watak, wan manumbuhakan kamatangan sarta tanggung jawab.",
+          "reflection": "Katakunan lambut nang maubah kasadaran jadi mutu diri, kabiasaan baik, wan kapintaran nyata."
+        },
+        {
+          "step": "05",
+          "idTitle": "Babagi Karya",
+          "subtitle": "Mawujudakan Rasa",
+          "summary": "Wani mancipta, bakarya, mancuba hal hanyar, manampaiakan kamampuan, wan maambil peran dalam kahidupan.",
+          "reflection": "Malahirakan daya diri ka dunia lewat tulisan, seni, gagasan, wan kawani hadir tanpa takutan dihakimi."
+        },
+        {
+          "step": "06",
+          "idTitle": "Mahidupi Makna",
+          "subtitle": "Mambaktiakan Hidup",
+          "summary": "Mamakai ilmu, pangalaman, wan sagala kamampuan gasan manyabar manfaat gasan sasama sabagai jalan bakti ka Tuhan.",
+          "reflection": "Puncak partumbuhan nang kada bamandak di diri saurang, tapi mangalir jadi kabaikan nang labih luas."
+        }
       ]
-    }
+    },
+    "notFound": {
+      "eyebrow": "404 · Jajak Kada Tadapat",
+      "title": "Laman Ini Balum Tasadia",
+      "subtitle": "Kawa jadi tautan nang pian tuju sudah bapindah atawa balum sempat diulah. Pian kawa bulik ka surambi atawa langsung manalusuri ruang tumbuh Teras Makna.",
+      "homeCta": "Bulik ka Surambi",
+      "ecosystemCta": "Talusuri Ruang Tumbuh"
+    },
+    "programPage": {
+      "heroEyebrow": "Agenda & Kagiatan",
+      "heroTitle": "Mahidupi Gagasan Malalui",
+      "heroHighlight": "Pangalaman Nyata",
+      "heroSubtitle": "Teras Makna kada bamandak sabagai kumpulan gagasan. Kami mahadirakan ruang pangalaman wadah satiap urang balajar, mancubai, gagal, badiskusi, bakarya, wan tumbuh baimbai.",
+      "breadcrumb": "Kagiatan",
+      "sec1Eyebrow": "01 · Pitu Ragam Kagiatan",
+      "sec1Title": "Jalajahi Kagiatan Kami",
+      "calloutBadge": "Aktip Bajalan · Kopdar & Bapanderan Hangat",
+      "calloutTitle": "Tumbuh Malalui Patamuan",
+      "calloutDesc": "Pambalajaran kada hanya tajadi wayah saurang duduk wan mandangarakan. Itu tajadi wayah urang mancubai, badiskusi, maulah sasuatu, wan batamu sacara satara. Jadwal kopdar hanyar salalu dibagiakan di grup Telegram rasmi kami.",
+      "calloutPrimaryCta": "Lihati Cara Umpat & Kabar Kopdar",
+      "calloutSecondaryCta": "Kanali Budaya Paguyuban"
+    },
+    "nilaiPage": {
+      "heroEyebrow": "Nilai & Prinsip",
+      "heroTitle": "Patumbuhan nang Sihat Parlu",
+      "heroHighlight": "Pundasi nang Kuat",
+      "heroSubtitle": "Katarbukaan parlu tanggung jawab. Kabibasan parlu adab. Patumbuhan parlu nilai nang jadi pagangan baimbai supaya ruang ini tatap aman wan bamarwah.",
+      "breadcrumb": "Nilai & Prinsip",
+      "sec1Eyebrow": "01 · Walu Prinsip Budaya",
+      "sec1Title": "Pagangan Teras Makna",
+      "sec2Eyebrow": "02 · Pitu Nilai Kabaimbaian",
+      "sec2Title": "Etika Patamuan Sahari-hari",
+      "sec2Subtitle": "Pagangan praktis wayah kita badiskusi, bida pandapat, wan saling balajar tanpa marandahakan saurang lawan lainnya.",
+      "safeTitle": "Sabuting Ruang nang Aman gasan Tumbuh",
+      "safeDesc": "Aman lain baarti bibas matan bida pandapat atawa kritik. Aman baarti satiap urang kawa balajar, batakun, manyampaiakan diri, wan tumbuh tanpa dirandahakan, disupani, dibida-bidaakan, atawa dimanpaatakan sapihak. Kami mahurmati manusianya sakaligus tatap jarni manguji gagasannya.",
+      "safeQuote": "Bida kada harus bamusuahan. Balajar kada harus saling marandahakan. Tumbuh kada harus saling mangalahakan.",
+      "safeCta": "Umpat Marawat Ruang Ini"
+    },
+    "perjalananPage": {
+      "heroEyebrow": "Akar & Parjalanan",
+      "heroTitle": "Bamula matan Bojonegoro,",
+      "heroHighlight": "Tumbuh gasan Kahidupan nang Labih Bamakna",
+      "heroSubtitle": "Satiap parjalanan ganal salalu bisi titik mula. Bojonegoro adalah akar wadah karisauan wan harapan ini tumbuh — gasan manjangkau labih banyak manusia manambus batas wilayah.",
+      "breadcrumb": "Parjalanan",
+      "imageCaption": "Baakar di Bojonegoro · Tumbuh gasan Kahidupan nang Labih Bamakna",
+      "sec1Eyebrow": "01 · Jajak & Akar Gagasan",
+      "sec1Title": "Lima Babak Parjalanan Kami",
+      "sec2Eyebrow": "02 · Tahapan Tumbuh Satiap Urang",
+      "sec2TitlePrefix": "Matan Manganal Diri Manuju",
+      "sec2TitleHighlight": "Mahidupi Makna",
+      "closingQuote": "Baakar di Bojonegoro. Tumbuh baimbai manusia. Bagarak manuju kahidupan nang labih bamakna.",
+      "closingCta": "Jadilah Bagian matan Parjalanan Ini"
+    },
+    "bergabungPage": {
+      "breadcrumb": "Umpat",
+      "heroBadge": "Pusat Paguyuban · Telegram",
+      "heroTitle": "Satiap Parjalanan Bisi Awal.",
+      "heroHighlight": "Kawa Jadi Ini Awal Parjalanan Pian.",
+      "heroSubtitle": "Kada paduli di mana pian bamula atawa apakah pian sudah tadapat bakat pian — pian tatap bisi wadah nang satara di Teras Makna. Sabarataan panderan harian wan kabar kopdar bapusat di grup Telegram rasmi kami.",
+      "ctaTelegram": "Umpat Grup Telegram",
+      "ctaInstagram": "Instagram @terasmakna.id",
+      "step1": "Buka tautan atawa pindai QR Telegram rasmi.",
+      "step2": "Sapa warga lain wan umpati panderan nang manyapa pian.",
+      "step3Prefix": "Minta aktivasi surel",
+      "step3Suffix": "lawan pangurus.",
+      "qrAriaLabel": "Buka grup Telegram rasmi Teras Makna di t.me/terasmakna",
+      "qrAlt": "Pindai gasan umpat ka grup Telegram @terasmakna",
+      "qrCaption": "Pindai liwat kamera ponsel atawa picik gambar gasan langsung manuju grup Telegram rasmi Teras Makna.",
+      "emailMechanism": "Mekanisme: imbah umpat di Telegram wan bakanalan, cukup hubungi pangurus gasan maajuakan ngaran pilihan pian. Aktivasi digawi manual ulih pangurus sacara bakala.",
+      "beforeEyebrow": "Sabalum Malangkah",
+      "beforeTitle": "Nang Kawa Pian Dapat & Harapan Kami",
+      "findTitle": "Apa nang Kawa Pian Dapat?",
+      "hopeTitle": "Apa nang Kami Harapkan?",
+      "closingQuote": "Cukup mula lawan rasa handak tahu wan kasadiaan gasan mambuka diri tahadap pangalaman hanyar."
+    },
+    "tentangPage": {
+      "heroEyebrow": "Tantang Kami",
+      "heroTitle": "Sabuting Gagasan tantang Manusia, Patumbuhan &",
+      "heroHighlight": "Kahidupan nang Bamakna",
+      "heroSubtitle": "Teras Makna lahir matan pamikiran sadarhana: manusia parlu labih matan sakadar ruang gasan bagawi wan mangajar pancapaian — inya jua parlu ruang aman gasan mamahami dirinya, tadapat arah, wan tumbuh baimbai.",
+      "breadcrumb": "Tantang",
+      "imageCaption": "Teras Makna Indonesia · Surambi Singgah & Paranungan",
+      "sec1Eyebrow": "01 · Arti di Balik Ngaran",
+      "sec1Title": "Kanapa Ngaran Teras Makna?",
+      "wordLabel": "Makna Kata",
+      "nameQuote": "Kami kada maanggap diri sabagai wadah nang bisi sabarataan jawaban. Kami justru handak jadi ruang wadah patakunan, pangatahuan, pangalaman, wan pancarian kawa batamu.",
+      "sec2Eyebrow": "02 · Pijakan Dasar",
+      "sec2Title": "Lima Pagangan Kami",
+      "sec2Subtitle": "Pijakan nang manyatuakan cara bapikir, bagaul, wan bakarya di sabarataan ruang Teras Makna.",
+      "sec3Eyebrow": "03 · Parubahan nang Handak Dihadirakan",
+      "sec3Title": "Ampat Jajak Kabaikan gasan Kahidupan",
+      "sec4Eyebrow": "04 · Arah & Komitmen",
+      "sec4Title": "Tujuan & Janji Baimbai",
+      "purposesBadge": "Pitu Tujuan Teras Makna Indonesia",
+      "commitmentsBadge": "Janji & Arah Hidup",
+      "commitmentsIntro": "Panghayatan batin gasan Teras Makna lain alat gasan mambandingakan manusia, tagal ruang paranungan tantang nilai, kasadaran, hubungan lawan Sang Pancipta, wan tanggung jawab tahadap kahidupan.",
+      "linkJourney": "Akar & Parjalanan",
+      "linkValues": "Nilai & Prinsip",
+      "ctaJoin": "Ayu Umpat"
+    },
+    "ekosistemPage": {
+      "heroEyebrow": "Rumah Tumbuh Baimbai",
+      "heroTitle": "Anam Ruang nang",
+      "heroHighlight": "Saling Tahubung",
+      "heroSubtitle": "Manusia adalah kasatuan nang utuh. Pikiran, parasaan, awak, kasadaran, nilai hidup, daya cipta, wan sumbangsih saling mamangaruhi — tagal itu patumbuhan kada diulah hanya matan sabuting bidang.",
+      "breadcrumb": "Ruang Tumbuh",
+      "imageCaption": "Papat Kiblat Lima Pancer · Anam Ruang, Sabuting Kasadaran",
+      "sec1Eyebrow": "01 · Manjalajahi 6 Ruang",
+      "sec1Title": "Pilih Ruang nang Manyapa Pian Hari Ini",
+      "sec1Subtitle": "Satiap bidang kawa jadi lawang masuk manuju bidang lainnya.",
+      "sec2Eyebrow": "02 · Karangka 7 Sudut Pandang",
+      "sec2Title": "Peta Jejaring Makna",
+      "sec2Subtitle": "Kapitu sudut pandang ini adalah jandila gasan mamahami manusia wan kahidupan — tamasuk Ilmu Jiwa & Pamulihan (olah awak palapas tagang TRE, marangkul rasa letting-in, wan sisi kadap & luka masa halui).",
+      "sec3Eyebrow": "03 · Peta Jalan Digital",
+      "sec3Title": "Wadah Digital nang Sadang Kami Tumbuhakan",
+      "sec3Subtitle": "Salain lingkar patamuan wan kagiatan komunitas, kami manyadiaakan tiga ruang digital gasan mangawani parjalanan mambaca, pulih, wan bakarya.",
+      "ruangPulihDisclaimer": "Catatan: Ruang Pulih adalah kawan refleksi wan latihan mandiri, lain pangganti layanan medis atawa terapi profesional.",
+      "followTelegram": "Umpati di Telegram",
+      "linkPrograms": "Lihati Agenda & Kagiatan",
+      "linkCommunity": "Kanali Paguyuban",
+      "ctaJoin": "Ayu Umpat"
+    },
+    "ecosystemSpaces": [
+      {
+        "number": "01",
+        "id": "kesadaran-diri",
+        "title": "Kasadaran & Panganalan Diri",
+        "tagline": "Manjalai diri tu langkah awal gasan mamahami kahidupan.",
+        "description": "Ruang ini maajak tiap urang manyalami jati diri, watak, nilai hidup, alur pikir, rasa hati, minat, bakat, kakuatan, karapuhan, wan tujuan hidupnya.",
+        "topics": [
+          "Kasadaran Diri",
+          "Manjalai Jati Diri",
+          "Paranungan Diri",
+          "Kapakaan Rasa",
+          "Watak & Nilai",
+          "Tujuan Hidup"
+        ],
+        "connection": "Jadi panunjuk arah batin gasan sabarataan ruang lainnya."
+      },
+      {
+        "number": "02",
+        "id": "pengetahuan-kebijaksanaan",
+        "title": "Pangatahuan & Kabijaksanaan",
+        "tagline": "Ilmu mamahami dunia; kabijaksanaan mamakainya lawan amanah.",
+        "description": "Ruang ini mampatamuakan ilmu alam, filsafat, pandidikan, budaya baca, sajarah, nalar jarnih, wan bamacam sudut pandang gasan maluasakan pamahaman manusia.",
+        "topics": [
+          "Ilmu Alam & Utak",
+          "Filsafat",
+          "Pandidikan",
+          "Budaya Baca & Tulis",
+          "Akal Sihat & Nalar Jarnih",
+          "Kaarifan Sahari-hari"
+        ],
+        "connection": "Malatih kajarnihan nalar tanpa marasa paling pintar."
+      },
+      {
+        "number": "03",
+        "id": "psikologi-kesejahteraan",
+        "title": "Ilmu Jiwa & Kasajahtaraan Diri",
+        "tagline": "Mamahami manusia artinya marawat parjalanan batin wan pamulihannya.",
+        "description": "Ruang ini mambahas garak batin, kasihatan jiwa, hubungan antarsasama, cara marawat gejolak rasa, pamulihan diri (tamasuk olah awak palapas tagang TRE & seni marangkul rasa letting-in), wan kasaimbangan hidup.",
+        "topics": [
+          "Ilmu Jiwa",
+          "Kasihatan Jiwa",
+          "Olah Awak (TRE)",
+          "Marangkul Rasa",
+          "Daya Lantiang Batin",
+          "Hubungan Sihat"
+        ],
+        "connection": "Manjaga kasihatan batin supaya partumbuhan balangsung utuh."
+      },
+      {
+        "number": "04",
+        "id": "spiritualitas-nilai",
+        "title": "Laku Batin & Nilai Kahidupan",
+        "tagline": "Hidup lain hanya pasal apa nang dicapai, tapi nilai nang mahidupinya.",
+        "description": "Ruang ini maajak kita maranungakan kasadaran rohani, hubungan lawan Sang Pancipta, nilai kamanusiaan basama, kabijaksanaan, budi pakarti, wan tanggung jawab ka sasama wan alam.",
+        "topics": [
+          "Laku Batin & Tasawuf",
+          "Nilai Luhur Basama",
+          "Hubungan lawan Tuhan",
+          "Paranungan & Haning",
+          "Adab Kahidupan",
+          "Tanggung Jawab Samasta"
+        ],
+        "connection": "Mambari kadalaman rasa, randah hati, wan arah pangabdian."
+      },
+      {
+        "number": "05",
+        "id": "seni-kreativitas",
+        "title": "Seni, Daya Cipta & Karya",
+        "tagline": "Kada sabarataan hal kawa diungkapakan lewat kata-kata.",
+        "description": "Seni wan daya cipta jadi ruang gasan manuangakan pikiran, parasaan, pangalaman, angan-angan, wan mambuka kasampatan mancuba hal hanyar wan malahirakan karya.",
+        "topics": [
+          "Seni Rupa",
+          "Musik",
+          "Foto & Rupa",
+          "Gambar & Rancang",
+          "Sastra & Tulisan",
+          "Busana & Kriya"
+        ],
+        "connection": "Manarjamahakan kadalaman batin jadi wujud karya nyata."
+      },
+      {
+        "number": "06",
+        "id": "kolaborasi-ekonomi",
+        "title": "Gotong Royong, Usaha & Sumbangsih",
+        "tagline": "Bakat makin bamakna pas diwujudakan wan mambari manfaat.",
+        "description": "Ruang ini mampatamuakan urang-urang, kapintaran, karya, gagasan, paluang, wan kabutuhan warga lewat gawian basama, usaha karya cipta, pangambangan gawian, wan panguatan warga.",
+        "topics": [
+          "Jalan Gawian & Kaahlian",
+          "Kamandirian Usaha",
+          "Marajut Jajaring",
+          "Usaha Karya Cipta",
+          "Garapan Gotong Royong",
+          "Bakti Warga"
+        ],
+        "connection": "Maubah bakat wan karya jadi kabaikan nyata di masyarakat."
+      }
+    ]
   }
 }

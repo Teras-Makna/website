@@ -185,7 +185,270 @@
         "Manyalakan kabarani basuara tuntang mancipta, malahirkan karya, mangungkab jalan gawi haya-hayak, tuntang mamparluas paluang tanpa budaya saling mahakimi.",
         "Marawat kapadulian, kamatangan sikap, rasa amanah, tuntang kasadaran uka mahadirkan bakti nyata akan oloh beken tuntang lingkungan sakitar.",
         "Manyambung warga bara baragam daerah uka lingkar balajar tuntang hadohop haya-hayak tuh tarus belom bara wayah akan wayah."
+      ],
+      "sixStages": [
+        {
+          "step": "01",
+          "idTitle": "Mampun / Hala",
+          "subtitle": "Sadar & Bajaga",
+          "summary": "Sadar amun pambelom dia hanya umba arus, manurut pander oloh are, atawa manjarat ukuran sukses oloh beken.",
+          "reflection": "Titik balik katia itah mulai tahati satagal tuntang barani misek panisek jujur tantang arah pambelom arep."
+        },
+        {
+          "step": "02",
+          "idTitle": "Mangatawan Arep",
+          "subtitle": "Manyalami Arep",
+          "summary": "Mangatawan jati diri, nilai je inggeng, watak, kahandak, bakat, kakau, kalemahan, tuntang daya je tatutu huang arep.",
+          "reflection": "Mite arep dengan barasih — beken uka mahakimi, tapi uka mangarti peta batin arep kabuat."
+        },
+        {
+          "step": "03",
+          "idTitle": "Manarima Arep",
+          "subtitle": "Rukun dengan Arep",
+          "summary": "Balajar manggap arep dengan sehat, badamai dengan jatuh bangun parjalanan, mangarti kaunikan, tuntang barani tampil narai atone.",
+          "reflection": "Panarimaan beken manyarah hong kaadaan, tapi panjejak je kuat uka tumbuh dia basila arep kabuat."
+        },
+        {
+          "step": "04",
+          "idTitle": "Mangasah Arep",
+          "subtitle": "Manumbuh Arep",
+          "summary": "Maolah daya arep, mampalengkap kapintaran, manampa watak, tuntang manumbuh kamatangan tuntang tanggung jawab.",
+          "reflection": "Katekunan lalembut je maubah kasadaran jadi mutu arep, kabiasaan bapahai, tuntang kakau nyata."
+        },
+        {
+          "step": "05",
+          "idTitle": "Babagi Karya",
+          "subtitle": "Mawujudkan Rasa",
+          "summary": "Barani mancipta, bakarya, mancubai hal taheta, manunjuk kakau, tuntang mimbit peran huang pambelom.",
+          "reflection": "Malahirkan daya arep akan dunia hapan tulisan, seni, gagasan, tuntang kabarani dumah dia mikeh ihakimi."
+        },
+        {
+          "step": "06",
+          "idTitle": "Mahidupi Makna",
+          "subtitle": "Mabaktikan Pambelom",
+          "summary": "Mandayagunakan ilmu, pangalaman, tuntang samandiai kakau uka manebar guna akan sesama sebagai jalan bakti akan Hatalla.",
+          "reflection": "Puncak patumbuhan je dia tahati hong arep kabuat, tapi manglepar jadi kabaikan je labih hai."
+        }
       ]
+    },
+    "ecosystemSpaces": [
+      {
+        "number": "01",
+        "id": "kesadaran-diri",
+        "title": "Kasadaran & Mangatawan Arep",
+        "tagline": "Mangatawan arep te langkah mula uka mangarti pambelom.",
+        "description": "Ruang tuh mangajak gagenep oloh manyalami jati diri, watak, nilai pambelom, alur pikkir, rasa atei, kahandak, bakat, kakau, kalemahan, tuntang tujuan pambelome.",
+        "topics": [
+          "Kasadaran Arep",
+          "Mangatawan Jati Diri",
+          "Maranung Arep",
+          "Kapeakaan Rasa",
+          "Watak & Nilai",
+          "Tujuan Pambelom"
+        ],
+        "connection": "Jadi panunjuk arah batin akan samandiai ruang beken."
+      },
+      {
+        "number": "02",
+        "id": "pengetahuan-kebijaksanaan",
+        "title": "Pangatawan & Kabijaksanaan",
+        "tagline": "Ilmu mangarti dunia; kabijaksanaan mahapae dengan amanah.",
+        "description": "Ruang tuh mampertemukan ilmu alam, filsafat, pandidikan, budaya mambasa, sejarah, nalar barasih, tuntang baragam sudut pandang uka mampaluas pamahaman oloh.",
+        "topics": [
+          "Ilmu Alam & Utak",
+          "Filsafat",
+          "Pandidikan",
+          "Budaya Basa & Tulis",
+          "Akal Sehat & Nalar Barasih",
+          "Kearifan Andau-Andau"
+        ],
+        "connection": "Malatih kajernihan nalar dia marasa paling pintar."
+      },
+      {
+        "number": "03",
+        "id": "psikologi-kesejahteraan",
+        "title": "Ilmu Jiwa & Kasejahteraan Arep",
+        "tagline": "Mangarti oloh berarti marawat parjalanan batin tuntang pamulihane.",
+        "description": "Ruang tuh mambahas gerak batin, kasehatan jiwa, hubungan antar sesama, cara marawat gejolak rasa, pamulihan arep (tamasuk olah bitik palapas tegang TRE & seni manggap rasa letting-in), tuntang kaseimbangan pambelom.",
+        "topics": [
+          "Ilmu Jiwa",
+          "Kasehatan Jiwa",
+          "Olah Bitik (TRE)",
+          "Manggap Rasa",
+          "Daya Tahan Batin",
+          "Hubungan Sehat"
+        ],
+        "connection": "Manjaga kasehatan batin mangat patumbuhan bajalan utuh."
+      },
+      {
+        "number": "04",
+        "id": "spiritualitas-nilai",
+        "title": "Laku Batin & Nilai Pambelom",
+        "tagline": "Pambelom beken hanya tantang narai je idinun, tapi nilai je mahidupie.",
+        "description": "Ruang tuh mangajak itah maranungkan kasadaran rohani, hubungan dengan Hatalla Je Mancipta, nilai kamanusiaan haya-hayak, kabijaksanaan, budi pekerti, tuntang tanggung jawab akan sesama tuntang alam.",
+        "topics": [
+          "Laku Batin & Tasawuf",
+          "Nilai Luhur Haya-Hayak",
+          "Hubungan dengan Hatalla",
+          "Maranung & Hening",
+          "Adab Pambelom",
+          "Tanggung Jawab Semesta"
+        ],
+        "connection": "Manenga kadalaman rasa, atei randah, tuntang arah bakti."
+      },
+      {
+        "number": "05",
+        "id": "seni-kreativitas",
+        "title": "Seni, Daya Cipta & Karya",
+        "tagline": "Dia samandiai hal tau isewut hapan pander.",
+        "description": "Seni tuntang daya cipta jadi ruang uka manuangkan pikiran, parasaan, pangalaman, angan-angan, tuntang mungkab kasempatan mancubai hal taheta tuntang malahirkankan karya.",
+        "topics": [
+          "Seni Rupa",
+          "Musik",
+          "Foto & Rupa",
+          "Gambar & Rancang",
+          "Sastra & Tulisan",
+          "Busana & Kriya"
+        ],
+        "connection": "Manerjemahkan kadalaman batin jadi wujud karya nyata."
+      },
+      {
+        "number": "06",
+        "id": "kolaborasi-ekonomi",
+        "title": "Gotong Royong, Usaha & Sumbangsih",
+        "tagline": "Bakat saking bamakna katia iwujudkan tuntang manenga guna.",
+        "description": "Ruang tuh mampertemukan oloh-oloh, kakau, karya, gagasan, paluang, tuntang kaparluan warga hapan gawi haya-hayak, usaha karya cipta, pangembangan gawi, tuntang panguatan warga.",
+        "topics": [
+          "Jalan Gawi & Kaahlian",
+          "Kamandirian Usaha",
+          "Marajut Jejaring",
+          "Usaha Karya Cipta",
+          "Garapan Gotong Royong",
+          "Bakti Warga"
+        ],
+        "connection": "Maubah bakat tuntang karya jadi kabaikan nyata hong masyarakat."
+      }
+    ],
+    "notFound": {
+      "eyebrow": "404 · Jajak Dia Mandinun",
+      "title": "Halaman Tuh Hindai Taungkap",
+      "subtitle": "Mungkin tautan je ikau manggau jari pindah atawa hindai sempat itah gawi. Ikau tau buli akan baranda atawa langsung mite ruang tumbuh Teras Makna.",
+      "homeCta": "Buli akan Baranda",
+      "ecosystemCta": "Ite Ruang Tumbuh"
+    },
+    "programPage": {
+      "heroEyebrow": "Agenda & Kagiatan",
+      "heroTitle": "Mampabelom Gagasan Haya-Hayak",
+      "heroHighlight": "Pangalaman Nyata",
+      "heroSubtitle": "Teras Makna dia batatuh sebagai kumpulan gagasan. Itah manghadirkan ruang pangalaman eka gagenep oloh balajar, mancoba, gagal, bapander, bakarya, tuntang tumbuh haya-hayak.",
+      "breadcrumb": "Kagiatan",
+      "sec1Eyebrow": "01 · Uju Ragam Kagiatan",
+      "sec1Title": "Ite Kagiatan Itah",
+      "calloutBadge": "Aktif Bajalan · Kopdar & Bapander Angat",
+      "calloutTitle": "Tumbuh Haya-Hayak Hasupa",
+      "calloutDesc": "Pambalajaran dia hanya jadi katika oloh mondok tuntang mahining. Ie jadi katika oloh mancoba, bapander, mampaadu barang taheta, tuntang hasupa sacara satara. Jadwal kopdar taheta selalu itah bagi hong grup Telegram rasmi itah.",
+      "calloutPrimaryCta": "Ite Cara Umba & Kabar Kopdar",
+      "calloutSecondaryCta": "Katawan Budaya Paguyuban"
+    },
+    "nilaiPage": {
+      "heroEyebrow": "Nilai & Prinsip",
+      "heroTitle": "Patumbuhan je Sehat Mamerlu",
+      "heroHighlight": "Fondasi je Kuat",
+      "heroSubtitle": "Kataungkap mamerlu tanggung jawab. Kabebasan mamerlu adab. Patumbuhan mamerlu nilai je jadi pegangan haya-hayak uka ruang tuh tatap aman tuntang baraga.",
+      "breadcrumb": "Nilai & Prinsip",
+      "sec1Eyebrow": "01 · Hanya Prinsip Budaya",
+      "sec1Title": "Pegangan Teras Makna",
+      "sec2Eyebrow": "02 · Uju Nilai Kahaya-Hayak",
+      "sec2Title": "Etika Hasupa Andau-Andau",
+      "sec2Subtitle": "Pegangan praktis katika itah bapander, babeken pandapat, tuntang saling balajar dia marandah akan ije dengan beken.",
+      "safeTitle": "Ije Ruang je Aman uka Tumbuh",
+      "safeDesc": "Aman dia baarti bebas bara babeken pandapat atawa kritik. Aman baarti gagenep oloh tau balajar, misek, manyampai arep, tuntang tumbuh dia irandah, ipamalu, ibeda-beda, atawa imanfaatkan sapihak. Itah manghormati oloh tuntang tatap barasih manguji gagasane.",
+      "safeQuote": "Babeken dia harus bamusu. Balajar dia harus saling marandah. Tumbuh dia harus saling mangalah.",
+      "safeCta": "Umba Manjaga Ruang Tuh"
+    },
+    "perjalananPage": {
+      "heroEyebrow": "Uhat & Parjalanan",
+      "heroTitle": "Bamula bara Bojonegoro,",
+      "heroHighlight": "Tumbuh uka Pambelom je Labih Bamakna",
+      "heroSubtitle": "Gagenep parjalanan hai selalu aton titik mula. Bojonegoro jadi uhat eka karisau tuntang kahandak tuh tumbuh — uka mandinun labih are oloh manambus batas wilayah.",
+      "breadcrumb": "Parjalanan",
+      "imageCaption": "Bauhat hong Bojonegoro · Tumbuh uka Pambelom je Labih Bamakna",
+      "sec1Eyebrow": "01 · Jajak & Uhat Gagasan",
+      "sec1Title": "Lima Babak Parjalanan Itah",
+      "sec2Eyebrow": "02 · Tahap Tumbuh Gagenep Oloh",
+      "sec2TitlePrefix": "Bara Mangatawan Arep Manuju",
+      "sec2TitleHighlight": "Mampabelom Makna",
+      "closingQuote": "Bauhat hong Bojonegoro. Tumbuh haya-hayak oloh. Bajalan manuju pambelom je labih bamakna.",
+      "closingCta": "Jadi Bagian bara Parjalanan Tuh"
+    },
+    "bergabungPage": {
+      "breadcrumb": "Umba",
+      "heroBadge": "Pusat Paguyuban · Telegram",
+      "heroTitle": "Gagenep Parjalanan Aton Mulae.",
+      "heroHighlight": "Mungkin Tuh Mula Parjalanan Ikau.",
+      "heroSubtitle": "Dia paduli hong kueh ikau mamula atawa apakah ikau jari mandinun bakat ikau — ikau tatap aton eka je satara hong Teras Makna. Samandiai pandir andau-andau tuntang kabar kopdar bapusat hong grup Telegram rasmi itah.",
+      "ctaTelegram": "Umba Grup Telegram",
+      "ctaInstagram": "Instagram @terasmakna.id",
+      "step1": "Ungkab tautan atawa pindai QR Telegram rasmi.",
+      "step2": "Sapa warga beken tuntang umba pandir je manyapa ikau.",
+      "step3Prefix": "Laku aktivasi surel",
+      "step3Suffix": "akan pangurus.",
+      "qrAriaLabel": "Ungkab grup Telegram rasmi Teras Makna hong t.me/terasmakna",
+      "qrAlt": "Pindai uka umba grup Telegram @terasmakna",
+      "qrCaption": "Pindai liwat kamera ponsel atawa teka gambar uka langsung manuju grup Telegram rasmi Teras Makna.",
+      "emailMechanism": "Mekanisme: limbah umba hong Telegram tuntang bakatawan, cukup hubungi pangurus uka mangajukan aran pilihan ikau. Aktivasi igawi manual awi pangurus sacara barkala.",
+      "beforeEyebrow": "Sahindai Malangkah",
+      "beforeTitle": "Je Tau Ikau Mandinun & Kahandak Itah",
+      "findTitle": "Narai Je Tau Ikau Mandinun?",
+      "hopeTitle": "Narai Je Itah Handak?",
+      "closingQuote": "Cukup mulai dengan rasa handak katawan tuntang kasadiaan uka mangungkap arep akan pangalaman taheta."
+    },
+    "tentangPage": {
+      "heroEyebrow": "Tantang Itah",
+      "heroTitle": "Ije Gagasan tantang Oloh, Patumbuhan &",
+      "heroHighlight": "Pambelom je Bamakna",
+      "heroSubtitle": "Teras Makna lahir bara pikkiran saderhana: oloh mamerlu labih bara sekadar ruang uka bagawi tuntang manggau prestasi — ie kia mamerlu ruang aman uka mamahami arepe, mandinun arah, tuntang tumbuh haya-hayak.",
+      "breadcrumb": "Tantang",
+      "imageCaption": "Teras Makna Indonesia · Baranda Singgah & Maranung",
+      "sec1Eyebrow": "01 · Arti hong Likud Aran",
+      "sec1Title": "Mbuhen Aran Teras Makna?",
+      "wordLabel": "Makna Kata",
+      "nameQuote": "Itah dia manganggap arep sebagai eka je aton samandiai jawaban. Itah justru handak jadi ruang eka panisek, pangetahuan, pangalaman, tuntang panganggau tau hasupa.",
+      "sec2Eyebrow": "02 · Pijakan Dasar",
+      "sec2Title": "Lima Pegangan Itah",
+      "sec2Subtitle": "Pijakan je manyatukan cara bapikkir, bagaul, tuntang bakarya huang samandiai ruang Teras Makna.",
+      "sec3Eyebrow": "03 · Parubahan je Handak Ihadirkan",
+      "sec3Title": "Epat Jajak Kahalap akan Pambelom",
+      "sec4Eyebrow": "04 · Arah & Komitmen",
+      "sec4Title": "Tujuan & Janji Haya-Hayak",
+      "purposesBadge": "Uju Tujuan Teras Makna Indonesia",
+      "commitmentsBadge": "Janji & Arah Pambelom",
+      "commitmentsIntro": "Panghayatan batin akan Teras Makna beken alat uka mambanding oloh, malainkan ruang maranung tantang nilai, kasadaran, kahubungan dengan Sang Pancipta, tuntang tanggung jawab akan pambelom.",
+      "linkJourney": "Uhat & Parjalanan",
+      "linkValues": "Nilai & Prinsip",
+      "ctaJoin": "Ayoh Umba"
+    },
+    "ekosistemPage": {
+      "heroEyebrow": "Huma Tumbuh Haya-Hayak",
+      "heroTitle": "Jahawen Ruang je",
+      "heroHighlight": "Saling Tahubung",
+      "heroSubtitle": "Oloh jadi kasatuan je utuh. Pikkiran, parasaan, biti, kasadaran, nilai pambelom, daya cipta, tuntang bakti saling mampangaruhi — tagal te patumbuhan dia ibangun hanya bara ije bidang.",
+      "breadcrumb": "Ruang Tumbuh",
+      "imageCaption": "Papat Kiblat Lima Pancer · Jahawen Ruang, Ije Kasadaran",
+      "sec1Eyebrow": "01 · Manjelajah 6 Ruang",
+      "sec1Title": "Pilih Ruang je Manyapa Ikau Andau Tuh",
+      "sec1Subtitle": "Gagenep bidang tau jadi bawangan manuju bidang beken.",
+      "sec2Eyebrow": "02 · Karangka 7 Sudut Pandang",
+      "sec2Title": "Peta Jejaring Makna",
+      "sec2Subtitle": "Uju sudut pandang tuh jadi jendela uka mamahami oloh tuntang pambelom — tarmasuk Ilmu Jiwa & Pamulihan (olah biti palebas tagang TRE, marangkul rasa letting-in, tuntang sisi kaput & luka masa kanak).",
+      "sec3Eyebrow": "03 · Peta Jalan Digital",
+      "sec3Title": "Wadah Digital je Sedang Itah Tumbuhkan",
+      "sec3Subtitle": "Salain lingkar hasupa tuntang kagiatan komunitas, itah manyiap talu ruang digital uka manemani parjalanan mambaca, pulih, tuntang bakarya.",
+      "ruangPulihDisclaimer": "Catatan: Ruang Pulih jadi kawan maranung tuntang latihan kabuat, beken pangganti layanan medis atawa terapi profesional.",
+      "followTelegram": "Umba hong Telegram",
+      "linkPrograms": "Ite Agenda & Kagiatan",
+      "linkCommunity": "Katawan Paguyuban",
+      "ctaJoin": "Ayoh Umba"
     }
   }
 }

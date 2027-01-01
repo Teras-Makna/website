@@ -185,7 +185,270 @@
         "Murubaken kawanen matur kaliyan nyipta, nglairaken karya, mbikak margi makarya sesarengan, sarta njembaraken kalodhangan tanpa adat sami ngadili.",
         "Ngrawat raos preduli, kadewasan solah bawa, raos amanah, kaliyan kasadharan kangge andum bakti nyata tumrap sesami sarta wewengkon sakiwa-tengenipun.",
         "Nyambungaken warga saking maneka warni tlatah supados pakempalan sinau kaliyan gotong royong menika tansah gesang saking wekdal dhateng wekdal."
+      ],
+      "sixStages": [
+        {
+          "step": "01",
+          "idTitle": "Gumregah",
+          "subtitle": "Éling & Waspada",
+          "summary": "Rumangsa sadhar yèn gesang boten namung ndhèrèk ilining kahanan, nuruti pangandikanipun tiyang kathah, utawi ngoyak ukuran suksesipun tiyang sanès.",
+          "reflection": "Titik wangsul nalika kita miwiti lèrèn sawetawis lan wantun mbabar pitakènan jujur babagan arah gesang pribadi."
+        },
+        {
+          "step": "02",
+          "idTitle": "Nepangi Dhiri",
+          "subtitle": "Nylami Jati Dhiri",
+          "summary": "Nepangi jati dhiri, nilai ingkang dipuncepeng, watak, karemenan, bakat, kakiyatan, ringkihipun dhiri, saha daya ingkang taksih kasimpen ing salebeting batin.",
+          "reflection": "Mirsani dhiri kanthi bening — boten kangge ngadili, nanging kangge mangertosi peta batin piyambak."
+        },
+        {
+          "step": "03",
+          "idTitle": "Nampi Dhiri",
+          "subtitle": "Rukun kaliyan Dhiri",
+          "summary": "Sinau ngrangkul dhiri kanthi sehat, rukun kaliyan munggah-mudhuning lelampahan, mangertosi kaunikan, lan wantun tampil sakwontenipun.",
+          "reflection": "Panampi punika sanès pasrah marang kahanan, nanging dhasar ingkang kiyat kangge tuwuh tanpa sengit dhateng dhiri piyambak."
+        },
+        {
+          "step": "04",
+          "idTitle": "Ngasah Dhiri",
+          "subtitle": "Nuwuhaken Dhiri",
+          "summary": "Ngolah daya dhiri, ngagengaken kaprigelan, nggulawenthah watak, saha nuwuhaken kadewasan lan tanggel jawab.",
+          "reflection": "Katekunan ingkang alus ingkang ngéwahi kesadharan dados mutu dhiri, pakulinan saé, lan kaprigelan nyata."
+        },
+        {
+          "step": "05",
+          "idTitle": "Andum Karya",
+          "subtitle": "Mujudaken Raos",
+          "summary": "Wantun nyipta, makarya, njajal prakawis énggal, nedahaken kasagedan, lan mundhut peran ing gesang.",
+          "reflection": "Mwedalaken daya dhiri dhateng donya lumantar seratan, kagunan, gagasan, lan kawantunan hadir tanpa ajrih dipunadili."
+        },
+        {
+          "step": "06",
+          "idTitle": "Nggesangi Makna",
+          "subtitle": "Ngabdekaken Gesang",
+          "summary": "Mbudidayakaken ngèlmu, pengalaman, lan sedaya kasagedan kangge nyebar paédah tumrap sesami minangka margi bekti dhateng Gusti.",
+          "reflection": "Puncaking tuwuhing dhiri ingkang boten mandheg ing dhiri pribadi, nanging mili dados kasaénan ingkang langkung jembar."
+        }
       ]
-    }
+    },
+    "notFound": {
+      "eyebrow": "404 · Tilas Mboten Kepanggih",
+      "title": "Kaca Menika Dereng Wonten",
+      "subtitle": "Menawi tautan ingkang panjenengan tuju sampun pindhah utawi dereng kober kabangun. Panjenengan saget wangsul dhateng beranda utawi langsung nliti ruang tuwuh Teras Makna.",
+      "homeCta": "Wangsul dhateng Beranda",
+      "ecosystemCta": "Tliti Ruang Tuwuh"
+    },
+    "programPage": {
+      "heroEyebrow": "Rerangken & Kagiyatan",
+      "heroTitle": "Nguripaken Gagasan Lumantar",
+      "heroHighlight": "Pengalaman Nyata",
+      "heroSubtitle": "Teras Makna mboten mandheg dados kempalan gagasan. Kula sedaya nyawisaken ruang pengalaman papan saben tiyang sinau, nyobi, gagal, wawan rembag, makarya, saha tuwuh sesarengan.",
+      "breadcrumb": "Kagiyatan",
+      "sec1Eyebrow": "01 · Pitung Warni Kagiyatan",
+      "sec1Title": "Tliti Kagiyatan Kula Sedaya",
+      "calloutBadge": "Saweg Lumampah · Kopdar & Rembagan Grapyak",
+      "calloutTitle": "Tuwuh Lumantar Pepanggihan",
+      "calloutDesc": "Sinau mboten namung kelampahan nalika tiyang lenggah saha mirengaken. Bab menika kelampahan nalika tiyang nyobi, wawan rembag, nyipta bab enggal, saha kepanggih kanthi setara. Jadwal kopdar paling enggal tansah dipunandum wonten grup Telegram resmi kula sedaya.",
+      "calloutPrimaryCta": "Pirsani Tata Cara Gabung & Warta Kopdar",
+      "calloutSecondaryCta": "Mangertosi Budaya Paguyuban"
+    },
+    "nilaiPage": {
+      "heroEyebrow": "Piwulang & Prinsip",
+      "heroTitle": "Tuwuh ingkang Sehat Mbetahaken",
+      "heroHighlight": "Dhasar ingkang Kiyat",
+      "heroSubtitle": "Mbukak manah mbetahaken tanggel jawab. Mardika mbetahaken subasita. Pangrembakan mbetahaken piwulang ingkang dados cekelan sesarengan supados ruang menika tetep aman saha mulya.",
+      "breadcrumb": "Piwulang & Prinsip",
+      "sec1Eyebrow": "01 · Wolung Prinsip Budaya",
+      "sec1Title": "Cekelan Teras Makna",
+      "sec2Eyebrow": "02 · Pitung Piwulang Sesarengan",
+      "sec2Title": "Subasita Pepanggihan Saben Dinten",
+      "sec2Subtitle": "Cekelan praktis nalika kula sedaya wawan rembag, beda pamanggih, saha sami sinau tanpa ngasoraken satunggal kaliyan sanesipun.",
+      "safeTitle": "Setunggal Ruang ingkang Aman kanggé Tuwuh",
+      "safeDesc": "Aman mboten ateges bebas saking beda pamanggih utawi panyaruwe. Aman ateges saben tiyang saget sinau, takon, ngandharaken raos, saha tuwuh tanpa dipunasoraken, dipunwiren, dipunbeda-bedakaken, utawi dipunmanfaataken sepihak. Kula sedaya ngurmati tiyangipun saha tetep bening nguji gagasanipun.",
+      "safeQuote": "Beda mboten kedah memungsuhan. Sinau mboten kedah sami ngasoraken. Tuwuh mboten kedah sami ngawonaken.",
+      "safeCta": "Ndherek Ngrimat Ruang Menika"
+    },
+    "perjalananPage": {
+      "heroEyebrow": "Oyot & Lampah",
+      "heroTitle": "Wiwit saking Bojonegoro,",
+      "heroHighlight": "Tuwuh kanggé Gesang ingkang Langkung Wonten Maknanipun",
+      "heroSubtitle": "Saben lampah ageng tansah gadhah titik wiwitan. Bojonegoro menika oyot papan raos was-was saha pangajeng-ajeng menika tuwuh — supados nggayuh langkung kathah manungsa nglangkungi wates wewengkon.",
+      "breadcrumb": "Lampah",
+      "imageCaption": "Ngoyot wonten Bojonegoro · Tuwuh kanggé Gesang ingkang Langkung Wonten Maknanipun",
+      "sec1Eyebrow": "01 · Tilas & Oyot Gagasan",
+      "sec1Title": "Gangsal Babak Lampah Kula Sedaya",
+      "sec2Eyebrow": "02 · Tataran Tuwuh Saben Tiyang",
+      "sec2TitlePrefix": "Saking Ngenali Dhiri Tumuju",
+      "sec2TitleHighlight": "Nggesangi Makna",
+      "closingQuote": "Ngoyot wonten Bojonegoro. Tuwuh sesarengan manungsa. Lumampah tumuju gesang ingkang langkung wonten maknanipun.",
+      "closingCta": "Dadosa Perangan saking Lampah Menika"
+    },
+    "bergabungPage": {
+      "breadcrumb": "Gabung",
+      "heroBadge": "Pusat Paguyuban · Telegram",
+      "heroTitle": "Saben Lampah Gadhah Wiwitan.",
+      "heroHighlight": "Menawi Menika Wiwitan Lampah Panjenengan.",
+      "heroSubtitle": "Mboten perduli wonten pundi panjenengan miwiti utawi punapa panjenengan sampun manggihaken bakat panjenengan — panjenengan tetep gadhah papan ingkang setara wonten Teras Makna. Sedaya rembagan saben dinten saha warta kopdar mapan wonten grup Telegram resmi kula sedaya.",
+      "ctaTelegram": "Gabung Grup Telegram",
+      "ctaInstagram": "Instagram @terasmakna.id",
+      "step1": "Bikak tautan utawi pindai QR Telegram resmi.",
+      "step2": "Aruh-aruh warga sanes saha ndherek rembagan ingkang nyapa panjenengan.",
+      "step3Prefix": "Nyuwun aktivasi surel",
+      "step3Suffix": "dhateng pengurus.",
+      "qrAriaLabel": "Bikak grup Telegram resmi Teras Makna wonten t.me/terasmakna",
+      "qrAlt": "Pindai supados gabung dhateng grup Telegram @terasmakna",
+      "qrCaption": "Pindai lumantar kamera ponsel utawi pencet gambar supados langsung tumuju grup Telegram resmi Teras Makna.",
+      "emailMechanism": "Tata cara: sasampunipun gabung wonten Telegram saha tepangan, cekap ngubungi pengurus kanggé ngajokaken asma pilihan panjenengan. Aktivasi dipuntindakaken manual dening pengurus kanthi ajeg.",
+      "beforeEyebrow": "Saderengipun Lumampah",
+      "beforeTitle": "Ingkang Saget Panjenengan Panggihaken & Pangajeng-ajeng Kula Sedaya",
+      "findTitle": "Punapa ingkang Saget Panjenengan Panggihaken?",
+      "hopeTitle": "Punapa ingkang Kula Sedaya Ajeng-ajeng?",
+      "closingQuote": "Cekap miwiti kanthi raos kepengin sumerep saha lila mbukak dhiri dhateng pengalaman enggal."
+    },
+    "tentangPage": {
+      "heroEyebrow": "Babagan Kula Sedaya",
+      "heroTitle": "Setunggal Gagasan bab Manungsa, Pangrembakan &",
+      "heroHighlight": "Gesang ingkang Wonten Maknanipun",
+      "heroSubtitle": "Teras Makna lair saking pamikiran prasaja: manungsa mbetahaken langkung saking namung ruang kanggé nyambut damel saha ngoyak prestasi — piyambakipun ugi mbetahaken ruang aman kanggé mangertosi dhirinipun, manggihaken arah, saha tuwuh sesarengan.",
+      "breadcrumb": "Babagan",
+      "imageCaption": "Teras Makna Indonesia · Pendhapa Singgah & Pangangen-angen",
+      "sec1Eyebrow": "01 · Teges Wonten Wingking Asma",
+      "sec1Title": "Kenging Punapa Asma Teras Makna?",
+      "wordLabel": "Tegesing Tembung",
+      "nameQuote": "Kula sedaya mboten nganggep dhiri dados papan ingkang gadhah sedaya wangsulan. Kula sedaya malah kepengin dados ruang papan pitakonan, kawruh, pengalaman, saha padosan saget kepanggih.",
+      "sec2Eyebrow": "02 · Pijakan Dhasar",
+      "sec2Title": "Gangsal Cekelan Kula Sedaya",
+      "sec2Subtitle": "Pijakan ingkang nyawijekaken cara mikir, srawung, saha makarya wonten sedaya ruang Teras Makna.",
+      "sec3Eyebrow": "03 · Ewah-ewahan ingkang Kepengin Dipunwujudaken",
+      "sec3Title": "Sekawan Tilas Kasaenan kanggé Gesang",
+      "sec4Eyebrow": "04 · Arah & Kasagahan",
+      "sec4Title": "Ancas & Janji Sesarengan",
+      "purposesBadge": "Pitung Ancas Teras Makna Indonesia",
+      "commitmentsBadge": "Janji & Arah Gesang",
+      "commitmentsIntro": "Olah batin kanggé Teras Makna sanes piranti kanggé mbandhingaken manungsa, nanging ruang pangangen-angen bab piwulang, kesadharan, sesambetan kaliyan Sang Pangripta, saha tanggel jawab dhateng gesang.",
+      "linkJourney": "Oyot & Lampah",
+      "linkValues": "Piwulang & Prinsip",
+      "ctaJoin": "Sumangga Gabung"
+    },
+    "ekosistemPage": {
+      "heroEyebrow": "Griya Tuwuh Sesarengan",
+      "heroTitle": "Enem Ruang ingkang",
+      "heroHighlight": "Sami Gandheng",
+      "heroSubtitle": "Manungsa menika kasawijian ingkang jangkep. Pamikiran, pangraos, raga, kesadharan, piwulang gesang, daya cipta, saha pisungsung sami pangaribawa — pramila pangrembakan mboten kabangun namung saking setunggal babagan.",
+      "breadcrumb": "Ruang Tuwuh",
+      "imageCaption": "Papat Kiblat Lima Pancer · Enem Ruang, Setunggal Kesadharan",
+      "sec1Eyebrow": "01 · Nliti 6 Ruang",
+      "sec1Title": "Pilih Ruang ingkang Nyapa Panjenengan Dinten Menika",
+      "sec1Subtitle": "Saben babagan saget dados kori mlebet tumuju babagan sanesipun.",
+      "sec2Eyebrow": "02 · Rangka 7 Pamawas",
+      "sec2Title": "Peta Jejaring Makna",
+      "sec2Subtitle": "Pitung pamawas menika cendhela kanggé mangertosi manungsa saha gesang — kalebet Ilmu Jiwa & Pamulihan (olah raga nglonggaraken kaku TRE, ngrangkul raos letting-in, saha sisih peteng lan tatu nalika alit).",
+      "sec3Eyebrow": "03 · Peta Lampah Digital",
+      "sec3Title": "Wadhah Digital ingkang Saweg Kula Sedaya Tuwuhaken",
+      "sec3Subtitle": "Kajawi lingkar pepanggihan saha kagiyatan paguyuban, kula sedaya nyawisaken tigang ruang digital kanggé ngancani lampah maos, pulih, saha makarya.",
+      "ruangPulihDisclaimer": "Cathetan: Ruang Pulih menika kanca pangangen-angen saha gladhen mandiri, sanes gantosipun layanan medis utawi terapi profesional.",
+      "followTelegram": "Ndherek wonten Telegram",
+      "linkPrograms": "Pirsani Rerangken & Kagiyatan",
+      "linkCommunity": "Mangertosi Paguyuban",
+      "ctaJoin": "Sumangga Gabung"
+    },
+    "ecosystemSpaces": [
+      {
+        "number": "01",
+        "id": "kesadaran-diri",
+        "title": "Kesadharan & Nepangi Dhiri",
+        "tagline": "Nepangi dhiri punika langkah wiwitan kangge mangertosi gesang.",
+        "description": "Papan punika ngajak saben tiyang nylami jati dhiri, watak, nilai gesang, aluring pikir, raos ati, karemenan, bakat, kakiyatan, ringkihipun dhiri, saha tujuan gesangipun.",
+        "topics": [
+          "Kesadharan Dhiri",
+          "Nepangi Jati Dhiri",
+          "Pangrenungan Dhiri",
+          "Kapekaan Raos",
+          "Watak & Nilai",
+          "Tujuan Gesang"
+        ],
+        "connection": "Dados panuduh arah batin tumrap sedaya papan sanèsipun."
+      },
+      {
+        "number": "02",
+        "id": "pengetahuan-kebijaksanaan",
+        "title": "Kawruh & Kawicaksanan",
+        "tagline": "Ngèlmu mangertosi donya; kawicaksanan ngginakaken kanthi amanah.",
+        "description": "Papan punika kepanggihaken ngèlmu alam, filsafat, pawiyatan, budaya maos, sejarah, nalar bening, lan manéka warni pamawas kangge njembaraken pangertosan manungsa.",
+        "topics": [
+          "Ngèlmu Alam & Utak",
+          "Filsafat",
+          "Pawiyatan",
+          "Budaya Maos & Nyerat",
+          "Akal Sehat & Nalar Bening",
+          "Kawicaksanan Saben Dinten"
+        ],
+        "connection": "Nglatih kabeningan nalar tanpa rumaos paling pinter."
+      },
+      {
+        "number": "03",
+        "id": "psikologi-kesejahteraan",
+        "title": "Ngèlmu Jiwa & Karahayoning Dhiri",
+        "tagline": "Mangertosi manungsa tegesipun ngrawat lelampahan batin lan pamulihanipun.",
+        "description": "Papan punika ngrembag obahing batin, kaséhatan jiwa, sesrawungan antarsesami, cara ngrawat goncanging raos, pamulihan dhiri (kalebet olah raga nguculaken tegang TRE & seni ngrangkul raos letting-in), lan kasaimbangan gesang.",
+        "topics": [
+          "Ngèlmu Jiwa",
+          "Kaséhatan Jiwa",
+          "Olah Raga (TRE)",
+          "Ngrangkul Raos",
+          "Daya Lentur Batin",
+          "Sesrawungan Sehat"
+        ],
+        "connection": "Njagi kaséhatan batin supados tuwuhing dhiri lumampah wutuh."
+      },
+      {
+        "number": "04",
+        "id": "spiritualitas-nilai",
+        "title": "Laku Batin & Nilai Gesang",
+        "tagline": "Gesang boten namung babagan punapa ingkang kacepeng, nanging nilai ingkang nggesangi.",
+        "description": "Papan punika ngajak kita ngrenungaken kesadharan rohani, sesambetan kaliyan Ingkang Akarya Jagad, nilai kamanungsan sesarengan, kawicaksanan, budi pekerti, lan tanggel jawab dhateng sesami saha alam.",
+        "topics": [
+          "Laku Batin & Tasawuf",
+          "Nilai Luhur Sesarengan",
+          "Sesambetan kaliyan Gusti",
+          "Pangrenungan & Hening",
+          "Adab Gesang",
+          "Tanggel Jawab Jagad"
+        ],
+        "connection": "Maringi jeronipun raos, andhap asor, lan arah pangabdèn."
+      },
+      {
+        "number": "05",
+        "id": "seni-kreativitas",
+        "title": "Kagunan, Daya Cipta & Karya",
+        "tagline": "Boten sedaya prakawis saged dipunwedharaken lumantar tembung.",
+        "description": "Kagunan lan daya cipta dados papan kangge ngesokaken gagasan, raos, pengalaman, angen-angen, saha mbikak kalodhangan njajal prakawis énggal lan nglairaken karya.",
+        "topics": [
+          "Kagunan Rupa",
+          "Musik",
+          "Foto & Rupa",
+          "Gambar & Rancang",
+          "Sastra & Seratan",
+          "Busana & Kriya"
+        ],
+        "connection": "Njarwakaken jeronipun batin dados wujud karya nyata."
+      },
+      {
+        "number": "06",
+        "id": "kolaborasi-ekonomi",
+        "title": "Gotong Royong, Usaha & Sumbangsih",
+        "tagline": "Bakat langkung bermakna nalika dipunwujudaken lan maringi paédah.",
+        "description": "Papan punika kepanggihaken tiyang-tiyang, kaprigelan, karya, gagasan, kalodhangan, lan kabetahan warga lumantar nyambut damel sesarengan, usaha karya cipta, pangrembakaning pakaryan, saha panguwatan warga.",
+        "topics": [
+          "Margi Pakaryan & Kaprigelan",
+          "Kemandirian Usaha",
+          "Ngrajut Jejaring",
+          "Usaha Karya Cipta",
+          "Garapan Gotong Royong",
+          "Bekti Warga"
+        ],
+        "connection": "Ngéwahi bakat lan karya dados kasaénan nyata ing masyarakat."
+      }
+    ]
   }
 }

@@ -185,7 +185,270 @@
         "Patudang kabanriang massaddang enrengngé maccipta, pajaji karya, timpa' laleng majjama sibawa, enrengngé paluwa' paluang dé' gaga ada' saling pahakimi.",
         "Marawa' kapaduliang, kamatangngang sipa', rasa amanah, enrengngé kasadaran untu' mabbere bakti nyata untu' padanna tau enrengngé lingkungan ri lalenna.",
         "Pasambung pabbanua polé rupa-rupa daerah kuwammengngi lingkar magguru enrengngé assamaturusengngéwé tette' tuwo polé wettu lao ri wettu."
+      ],
+      "sixStages": [
+        {
+          "step": "01",
+          "idTitle": "Tattimpa' / Sédde'",
+          "subtitle": "Sadar & Majaga",
+          "summary": "Sadar makkeda atuwongngé dé' bawang maccowé arus, mappura-pura mabbicara tau maéga, iyaré'ga madduppa sukka' suksés tau laingngé.",
+          "reflection": "Onrong pammalingang wettu mappammulaki' mappésau ciceng sibawa barani makkutana malempu' passaleng arah atuwongngé."
+        },
+        {
+          "step": "02",
+          "idTitle": "Missengngi Alé",
+          "subtitle": "Malalengngi Alé",
+          "summary": "Missengngi jati diri, nilai iya ritangke'é, ampe, minna, bakat, awatareng, kalemaang, enrengngé daya iya tassubbu ri laleng alé.",
+          "reflection": "Mitai alé sibawa mapaccing — tenniya untu' mahakimi, iyakiya untu' pahangngi peta batin alé."
+        },
+        {
+          "step": "03",
+          "idTitle": "Mappurimai Alé",
+          "subtitle": "Asséddi sibawa Alé",
+          "summary": "Magguru mangngappoi alé sibawa madécéng, madécéng sibawa tuwo-mabuang joppangngé, pahangngi kaunikang, sibawa barani ompo sitongeng-tongengna.",
+          "reflection": "Mappurimai alé tenniya manyarah ri keadaang, iyakiya pappannessa mattaneng untu' tuwo tanpa mabbencci alé."
+        },
+        {
+          "step": "04",
+          "idTitle": "Massaha Alé",
+          "subtitle": "Patuwo Alé",
+          "summary": "Maola daya alé, patambai paddissengeng, panampa ampe, enrengngé patuwo kamatangeng sibawa tanggung jawab.",
+          "reflection": "Katekunan malemma' iya ppinrai kasadaran mancaji mutu alé, abiasang madécéng, sibawa awatareng nyata."
+        },
+        {
+          "step": "05",
+          "idTitle": "Mabbage Karya",
+          "subtitle": "Mewujudkan Rasa",
+          "summary": "Barani mancipta, makkarya, mancoba hal malolo, mappaitang awatareng, sibawa malai peran ri atuwongngé.",
+          "reflection": "Mappolo daya alé lao ri linoé lalo ri tulisan, seni, pikkirang, sibawa kabarani engka dé' namétau rihokumi."
+        },
+        {
+          "step": "06",
+          "idTitle": "Patuwo Battuang",
+          "subtitle": "Mabbakti ri Atuwong",
+          "summary": "Mappagguna paddissengeng, pangalamang, enrengngé sininna awatareng untu' mabbage guna lao ri rupa tau mancaji laleng bakti lao ri Puangngé.",
+          "reflection": "Poncok patuwong iya dé' nappésu ri alé bawang, iyakiya massolo' mancaji kabaikang iya lebbi maluwa'."
+        }
       ]
+    },
+    "ecosystemSpaces": [
+      {
+        "number": "01",
+        "id": "kesadaran-diri",
+        "title": "Kasadaran & Missengngi Alé",
+        "tagline": "Missengngi alé iyana joppang pammula untu' pahangngi atuwongngé.",
+        "description": "Onrongngéwé mangngajak tungke'-tungke' tau malalengngi jati diri, ampe, nilai atuwong, alur pikkirang, rasa ati, minna, bakat, awatareng, kalemaang, enrengngé tujuan atuwongna.",
+        "topics": [
+          "Kasadaran Alé",
+          "Missengngi Jati Diri",
+          "Mannawa-nawa Alé",
+          "Kapeakang Rasa",
+          "Ampe & Nilai",
+          "Tujuan Atuwong"
+        ],
+        "connection": "Mancaji pappaitang arah batin untu' sininna onrong laingngé."
+      },
+      {
+        "number": "02",
+        "id": "pengetahuan-kebijaksanaan",
+        "title": "Paddissengeng & Kabijaksanaan",
+        "tagline": "Paddissengeng pahangngi linoé; kabijaksanaan mappagguna sibawa amanah.",
+        "description": "Onrongngéwé mappasituju paddissengeng alam, filsafat, pandidikang, ada' mabbaca, sejarah, pikkirang mapaccing, enrengngé rupa-rupa paitang untu' maluwa'i pamahamang rupa tau.",
+        "topics": [
+          "Paddissengeng Alam & Utak",
+          "Filsafat",
+          "Pandidikang",
+          "Ada' Mabbaca & Maruki'",
+          "Akal Madécéng & Pikkirang Mapaccing",
+          "Kearifan Esso-Esso"
+        ],
+        "connection": "Mallatih kamapaccingeng pikkirang dé' namarasa paling macca."
+      },
+      {
+        "number": "03",
+        "id": "psikologi-kesejahteraan",
+        "title": "Ilmu Nyawa & Kasejahteraan Alé",
+        "tagline": "Pahangngi rupa tau berarti marawa joppang batin enrengngé pamulihana.",
+        "description": "Onrongngéwé mabbahas kégéro' batin, kasehatang nyawa, assambungeng rupa tau, cara marawa gejolak rasa, pamulihang alé (tamasu' olah tubu paleppa' tegang TRE & seni mangngappoi rasa letting-in), enrengngé kaseimbangang atuwong.",
+        "topics": [
+          "Ilmu Nyawa",
+          "Kasehatang Nyawa",
+          "Olah Tubu (TRE)",
+          "Mangngappoi Rasa",
+          "Daya Tahan Batin",
+          "Assambungeng Madécéng"
+        ],
+        "connection": "Jagai kasehatang batin kuwammengngi patuwong joppang sukku'."
+      },
+      {
+        "number": "04",
+        "id": "spiritualitas-nilai",
+        "title": "Laku Batin & Nilai Atuwong",
+        "tagline": "Atuwongngé tenniya bawang aga rilolongeng, iyakiya nilai iya patuwoi.",
+        "description": "Onrongngéwé mangngajak idi' mannawa-nawai kasadaran rohani, assambungeng sibawa Puang Mappancaji, nilai kamanusiaang sibawa, kabijaksanaan, ampe madécéng, enrengngé tanggung jawab lao ri rupa tau sibawa alam.",
+        "topics": [
+          "Laku Batin & Tasawuf",
+          "Nilai Matanré Sibawa",
+          "Assambungeng sibawa Puang",
+          "Mannawa-nawa & Mammeko",
+          "Ada' Atuwong",
+          "Tanggung Jawab Lino"
+        ],
+        "connection": "Mabbéré kadalamang rasa, ati malemma', enrengngé arah bakti."
+      },
+      {
+        "number": "05",
+        "id": "seni-kreativitas",
+        "title": "Seni, Daya Cipta & Karya",
+        "tagline": "Dé' sininna hal weddi' riucapkang lalo ri ada-ada.",
+        "description": "Seni enrengngé daya cipta mancaji onrong untu' mappolo pikkirang, parasaang, pangalamang, angan-angan, sibawa timpa' kasempatang mancoba hal malolo enrengngé mappolo karya.",
+        "topics": [
+          "Seni Rupa",
+          "Musik",
+          "Foto & Rupa",
+          "Gambar & Rancang",
+          "Sastra & Tulisan",
+          "Pakéyang & Kriya"
+        ],
+        "connection": "Pinrai kadalamang batin mancaji wujud karya nyata."
+      },
+      {
+        "number": "06",
+        "id": "kolaborasi-ekonomi",
+        "title": "Assamaturuseng, Usaha & Sumbangsih",
+        "tagline": "Bakat lebbi mabbattuang wettu riwujudkan sibawa mabbéré guna.",
+        "description": "Onrongngéwé mappasituju rupa tau, awatareng, karya, pikkirang, paluang, enrengngé paralluna warga lalo ri jama-jamang sibawa, usaha karya cipta, patuwong jama-jamang, enrengngé panguatang warga.",
+        "topics": [
+          "Laleng Jama-jamang & Kaahliang",
+          "Kamandiriang Usaha",
+          "Marajut Jejaring",
+          "Usaha Karya Cipta",
+          "Garapang Assamaturuseng",
+          "Bakti Warga"
+        ],
+        "connection": "Pinrai bakat sibawa karya mancaji kabaikang nyata ri masyarakat."
+      }
+    ],
+    "notFound": {
+      "eyebrow": "404 · Baté Dé' Narunta'",
+      "title": "Halaman Iyéé Dé'pa Naseddia",
+      "subtitle": "Gara-gara tautan iya mupalauwi purani mallé' iyaré'ga dé'pa naripattama'. Weddikki' lisu ri baranda iyaré'ga langsung mitai onrong tuwo Teras Makna.",
+      "homeCta": "Lisu ri Baranda",
+      "ecosystemCta": "Itai Onrong Tuwo"
+    },
+    "programPage": {
+      "heroEyebrow": "Agenda & Jama-jamang",
+      "heroTitle": "Mappatuwo Gagasan Lalo ri",
+      "heroHighlight": "Pangalamang Nyata",
+      "heroSubtitle": "Teras Makna dé' namakko bawang mancaji timpu' gagasan. Idi' tiwi' onrong pangalamang kuwé tungke'-tungke' tau magguru, maccoba, gagal, mabbicara, mappakarya, enrengngé tuwo massiddi.",
+      "breadcrumb": "Jama-jamang",
+      "sec1Eyebrow": "01 · Pitu Rupa Jama-jamang",
+      "sec1Title": "Itai Jama-jamangta'",
+      "calloutBadge": "Mallaleng · Kopdar & Bicara Mapella'",
+      "calloutTitle": "Tuwo Lalo ri Siruntu'é",
+      "calloutDesc": "Pagguruwangngé dé' bawang najadi wettunna tau tudang enrengngé maringkalinga. Iyaro jadi wettunna tau maccoba, mabbicara, mappadécéng séuwa-séuwa, enrengngé siruntu' pada-pada. Jadwal kopdar barué tuli ribagi ri grup Telegram resmita'.",
+      "calloutPrimaryCta": "Itai Cara Massiddi & Kabara' Kopdar",
+      "calloutSecondaryCta": "Issengi Adé' Paguyuban"
+    },
+    "nilaiPage": {
+      "heroEyebrow": "Nilai & Prinsip",
+      "heroTitle": "Patuwong Iya Madécéng Parallu",
+      "heroHighlight": "Paccinrong Iya Mawatang",
+      "heroSubtitle": "Accapangngé parallu tanggung jawab. Abébasangngé parallu adé'. Patuwongngé parallu nilai iya mancaji akkatenningeng massiddi kuwé onrongngéwé tetap amang enrengngé masuli'.",
+      "breadcrumb": "Nilai & Prinsip",
+      "sec1Eyebrow": "01 · Arua Prinsip Adé'",
+      "sec1Title": "Akkatenningeng Teras Makna",
+      "sec2Eyebrow": "02 · Pitu Nilai Massiddi",
+      "sec2Title": "Etika Siruntu' Esso-Esso",
+      "sec2Subtitle": "Akkatenningeng iya malomo wettunna mabbicara, mallain-laing pikkiri', enrengngé sipagguruwang dé' nasipakacapa'.",
+      "safeTitle": "Séddi Onrong Amang Untu' Tuwo",
+      "safeDesc": "Amang dé' nabattuanna bébas polé ri laing pikkiri' iyaré'ga kritik. Amang battuanna tungke'-tungke' tau wedding magguru, makkutanang, mappainring aléna, enrengngé tuwo dé' naripakacapa', ripasiri', ripalaing-laing, iyaré'ga ripaké séddi balé. Idi' pakarajai tauwé sibawa tetap macinnong muji gagasan na.",
+      "safeQuote": "Mallain-laing dé' naparallu mappamusu. Magguru dé' naparallu sipakacapa'. Tuwo dé' naparallu sipakabéta.",
+      "safeCta": "Maccowé Piarai Onrongngéwé"
+    },
+    "perjalananPage": {
+      "heroEyebrow": "Ure' & Joppang",
+      "heroTitle": "Mappammula polé ri Bojonegoro,",
+      "heroHighlight": "Tuwo Untu' Atuwong Iya Lebbi Bamakna",
+      "heroSubtitle": "Tungke'-tungke' joppang maraja tuli mappunnai pammulanna. Bojonegoro mancaji ure' onrong annessa enrengngé paddennuwangngéwé tuwo — untu' narapi' lebbi maéga tau mallé'i batas tana.",
+      "breadcrumb": "Joppang",
+      "imageCaption": "Maure' ri Bojonegoro · Tuwo Untu' Atuwong Iya Lebbi Bamakna",
+      "sec1Eyebrow": "01 · Baté & Ure' Gagasan",
+      "sec1Title": "Lima Babak Joppangta'",
+      "sec2Eyebrow": "02 · Tahap Tuwo Tungke'-Tungke' Tau",
+      "sec2TitlePrefix": "Polé ri Maisseng Alé Lao ri",
+      "sec2TitleHighlight": "Mappatuwo Makna",
+      "closingQuote": "Maure' ri Bojonegoro. Tuwo sibawa rupa tau. Mallé' lao ri atuwong iya lebbi bamakna.",
+      "closingCta": "Mancaji Bagian polé ri Joppangngéwé"
+    },
+    "bergabungPage": {
+      "breadcrumb": "Massiddi",
+      "heroBadge": "Pussa' Paguyuban · Telegram",
+      "heroTitle": "Tungke'-Tungke' Joppang Mappunnai Pammula.",
+      "heroHighlight": "Gara-gara Iyéé Pammulanna Joppammu.",
+      "heroSubtitle": "Dé' naparallu ri kégi mupammula iyaré'ga puranaga mulolongeng bakatmu — tetap mappunnai onrong pada-pada ri Teras Makna. Sininna bicara esso-esso enrengngé kabara' kopdar mappussa' ri grup Telegram resmita'.",
+      "ctaTelegram": "Massiddi Grup Telegram",
+      "ctaInstagram": "Instagram @terasmakna.id",
+      "step1": "Timpai tautan iyaré'ga pindai QR Telegram resmi.",
+      "step2": "Sapa tau laingngé enrengngé maccowé ri bicara iya massapaeki'.",
+      "step3Prefix": "Élau aktivasi surel",
+      "step3Suffix": "lao ri pangurus.",
+      "qrAriaLabel": "Timpai grup Telegram resmi Teras Makna ri t.me/terasmakna",
+      "qrAlt": "Pindai untu' massiddi ri grup Telegram @terasmakna",
+      "qrCaption": "Pindai lalo ri kamera ponsel iyaré'ga tekkang gambara'é untu' langsung lao ri grup Telegram resmi Teras Makna.",
+      "emailMechanism": "Mekanisme: purani massiddi ri Telegram enrengngé sipakennalang, cuku' hubungiki' pangurus untu' mappalettu' aseng piléammu. Aktivasi ripigau' manual ri pangurus.",
+      "beforeEyebrow": "Riolo Malangkah",
+      "beforeTitle": "Iya Wedding Mulolongeng & Paddennuwangta'",
+      "findTitle": "Aga Wedding Mulolongeng?",
+      "hopeTitle": "Aga Ridennuwang?",
+      "closingQuote": "Cuku' mappammula sibawa sélung macinnang isseng enrengngé seddia mappatimpai alé lao ri pangalamang barué."
+    },
+    "tentangPage": {
+      "heroEyebrow": "Passaleng Idi'",
+      "heroTitle": "Séddi Gagasan passaleng Rupa Tau, Patuwong &",
+      "heroHighlight": "Atuwong Iya Bamakna",
+      "heroSubtitle": "Teras Makna lahireng polé ri pikkiri' iya malomo: rupa tau parallu lebbi polé ri onrong mappajama enrengngé sappa prestasi bawang — parallu toi onrong amang untu' pahangngi aléna, lolongeng arah, enrengngé tuwo massiddi.",
+      "breadcrumb": "Pasal",
+      "imageCaption": "Teras Makna Indonesia · Baranda Siruntu' & Maranung",
+      "sec1Eyebrow": "01 · Bettuang ri Bokona Asengngé",
+      "sec1Title": "Magai Asengna Teras Makna?",
+      "wordLabel": "Bettuang Ada",
+      "nameQuote": "Idi' dé' naanggap aléna mancaji onrong iya mappunnai sininna balina. Idi' justru méloki' mancaji onrong kuwé pakkutanang, panngisseng, pangalamang, enrengngé sappaé wedding siruntu'.",
+      "sec2Eyebrow": "02 · Paccinrong Dasar",
+      "sec2Title": "Lima Akkatenningengta'",
+      "sec2Subtitle": "Paccinrong iya mappasiddi cara mappikkiri', sigaul, enrengngé mappakarya ri sininna onrong Teras Makna.",
+      "sec3Eyebrow": "03 · Pinra Iya Mélok Ritiwi'",
+      "sec3Title": "Eppa' Baté Décéng untu' Atuwong",
+      "sec4Eyebrow": "04 · Arah & Janji",
+      "sec4Title": "Tujuan & Janji Massiddi",
+      "purposesBadge": "Pitu Tujuan Teras Makna Indonesia",
+      "commitmentsBadge": "Janji & Arah Atuwong",
+      "commitmentsIntro": "Atteppereng batin untu' Teras Makna dé' nakabua' alat untu' mappabanding rupa tau, sangadinna onrong maranung passaleng nilai, kasadaran, assambungeng sibawa Puang Mappancajié, enrengngé tanggung jawab lao ri atuwongngé.",
+      "linkJourney": "Ure' & Joppang",
+      "linkValues": "Nilai & Prinsip",
+      "ctaJoin": "Laoki' Massiddi"
+    },
+    "ekosistemPage": {
+      "heroEyebrow": "Bola Tuwo Massiddi",
+      "heroTitle": "Enneng Onrong Iya",
+      "heroHighlight": "Sitasambung",
+      "heroSubtitle": "Rupa tau mancaji séddi kasatuang iya macinnong. Pikkiri', parasaang, watakkalé, kasadaran, nilai atuwong, daya cipta, enrengngé sumbangsi sitapangaruh — iyanaro saba'na patuwongngé dé' naribangun polé ri séddi bidang bawang.",
+      "breadcrumb": "Onrong Tuwo",
+      "imageCaption": "Papat Kiblat Lima Pancer · Enneng Onrong, Séddi Kasadaran",
+      "sec1Eyebrow": "01 · Majjelajahi 6 Onrong",
+      "sec1Title": "Pilei Onrong Iya Massapaeki' Essoéwé",
+      "sec1Subtitle": "Tungke'-tungke' bidang wedding mancaji tange' tama lao ri bidang laingngé.",
+      "sec2Eyebrow": "02 · Karangka 7 Sudut Pandang",
+      "sec2Title": "Peta Jejaring Makna",
+      "sec2Subtitle": "Pitu sudut pandangngéwé mancaji tellongeng untu' pahangngi rupa tau enrengngé atuwong — termasuk Ilmu Jiwa & Pamulihan (olah watakkalé palebbang tegang TRE, maddakapi' rasa letting-in, enrengngé sisi mapettang & loka wettu lolo).",
+      "sec3Eyebrow": "03 · Peta Laleng Digital",
+      "sec3Title": "Onrong Digital Iya Rituwoki' Makkuwéwé",
+      "sec3Subtitle": "Laingngé polé ri lingkar siruntu' enrengngé jama-jamang komunitas, idi' seddiakang tellu onrong digital untu' maccowé joppang mabbaca, pulih, enrengngé mappakarya.",
+      "ruangPulihDisclaimer": "Catatan: Ruang Pulih mancaji sabang maranung enrengngé latihan aléna, dé' napangganti layanan medis iyaré'ga terapi profesional.",
+      "followTelegram": "Maccowé ri Telegram",
+      "linkPrograms": "Itai Agenda & Jama-jamang",
+      "linkCommunity": "Issengi Paguyuban",
+      "ctaJoin": "Laoki' Massiddi"
     }
   }
 }

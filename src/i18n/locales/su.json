@@ -185,7 +185,270 @@
         "Ngahurungkeun kawani nyarita sareng nyipta, ngalahirkeun karya, mukakeun jalan gawe babarengan, katut ngalegaan kasempetan tanpa adat silih nyalahkeun.",
         "Miara kapadulian, kadewasaan sikep, rasa amanah, sareng kasadaran kanggo ngahadirkeun bakti nyata kanggo sasama katut sabudeureun.",
         "Nyambungkeun warga tina rupa-rupa wewengkon sangkan riungan diajar sareng gotong royong ieu terus hirup ti waktos ka waktos."
+      ],
+      "sixStages": [
+        {
+          "step": "01",
+          "idTitle": "Gugah",
+          "subtitle": "Éling & Jagjag",
+          "summary": "Sadar yén hirup lain saukur milu arus, nurutkeun omongan balaréa, atawa ngudag ukuran suksés batur.",
+          "reflection": "Titik balik waktu urang mimiti eureun sakedeung sarta wani ngajukeun patarosan jujur ngeunaan arah hirup sorangan."
+        },
+        {
+          "step": "02",
+          "idTitle": "Wanoh ka Diri",
+          "subtitle": "Neuleuman Diri",
+          "summary": "Mikawanoh jati diri, ajén anu dicekel, watek, karesep, bakat, kakuatan, karapuhan, sarta daya anu nyumput dina diri.",
+          "reflection": "Ningali diri kalawan jernih — lain pikeun ngahakiman, tapi pikeun maham peta batin sorangan."
+        },
+        {
+          "step": "03",
+          "idTitle": "Narima Diri",
+          "subtitle": "Akur jeung Diri",
+          "summary": "Diajar nangkeup diri kalawan séhat, rukun jeung unggah-turunna lalampahan, maham kaunikan, sarta wani némbongan sakumaha ayana.",
+          "reflection": "Panarimaan lain pasrah kana kaayaan, tapi tinceukan anu pageuh pikeun tumuwuh tanpa mikangewa diri sorangan."
+        },
+        {
+          "step": "04",
+          "idTitle": "Ngasah Diri",
+          "subtitle": "Ngaronjatkeun Diri",
+          "summary": "Ngolah daya diri, ngajembaran kaparigelan, ngagulaan watek, sarta nuwuhkeun kadéwasaan jeung tanggung jawab.",
+          "reflection": "Katekunan anu lemes anu ngarobah kasadaran jadi mutu diri, kabiasaan alus, jeung kaparigelan nyata."
+        },
+        {
+          "step": "05",
+          "idTitle": "Babagi Karya",
+          "subtitle": "Ngawujudkeun Rasa",
+          "summary": "Wani nyipta, ngakarya, nyobaan hal anyar, némbongkeun kamampuh, jeung nyokot peran dina kahirupan.",
+          "reflection": "Ngalahirkeun daya diri ka dunya ngaliwatan tulisan, seni, gagasan, jeung kawani hadir tanpa sieun dihakiman."
+        },
+        {
+          "step": "06",
+          "idTitle": "Ngahirupan Makna",
+          "subtitle": "Ngabaktikeun Hirup",
+          "summary": "Ngamangpaatkeun élmu, pangalaman, jeung sakabéh kamampuh pikeun nyebarkeun mangpaat ka sasama minangka jalan bakti ka Gusti.",
+          "reflection": "Puncak tumuwuhna diri anu teu eureun di diri sorangan, tapi ngalir jadi kahadéan anu leuwih jembar."
+        }
       ]
-    }
+    },
+    "notFound": {
+      "eyebrow": "404 · Lacak Teu Kapanggih",
+      "title": "Kaca Ieu Teu Acan Sadia",
+      "subtitle": "Manawi tumbu anu dituju ku anjeun parantos ngalih atanapi teu acan kabangun. Anjeun tiasa mulang ka tepas atanapi langsung mapay ruang tumuwuh Teras Makna.",
+      "homeCta": "Mulang ka Tepas",
+      "ecosystemCta": "Papay Ruang Tumuwuh"
+    },
+    "programPage": {
+      "heroEyebrow": "Agénda & Kagiatan",
+      "heroTitle": "Ngahirupkeun Gagasan Ngaliwatan",
+      "heroHighlight": "Pangalaman Nyata",
+      "heroSubtitle": "Teras Makna teu eureun janten kumpulan gagasan. Urang nyayagikeun ruang pangalaman tempat unggal jalmi diajar, nyobaan, gagal, sawala, nyipta, sareng tumuwuh sasarengan.",
+      "breadcrumb": "Kagiatan",
+      "sec1Eyebrow": "01 · Tujuh Rupa Kagiatan",
+      "sec1Title": "Jelajahan Kagiatan Urang",
+      "calloutBadge": "Aktip Lumangsung · Kopdar & Obrolan Haneut",
+      "calloutTitle": "Tumuwuh Ngaliwatan Patepung",
+      "calloutDesc": "Diajar téh sanés namung lumangsung nalika hiji jalmi calik sareng ngupingkeun. Éta lumangsung nalika hiji jalmi nyobaan, sawala, nyipta hiji hal, sareng patepung kalayan satara. Jadwal kopdar panganyarna salawasna dibagikeun di grup Telegram resmi urang.",
+      "calloutPrimaryCta": "Tingali Cara Gabung & Béja Kopdar",
+      "calloutSecondaryCta": "Wanoh kana Budaya Paguyuban"
+    },
+    "nilaiPage": {
+      "heroEyebrow": "Ajén & Prinsip",
+      "heroTitle": "Tumuwuh anu Séhat Merlukeun",
+      "heroHighlight": "Tatangga Dasar anu Kiyeung",
+      "heroSubtitle": "Katerbukaan merlukeun tanggung jawab. Kabébasan merlukeun adab. Tumuwuh merlukeun ajén anu janten cekelan sasarengan supados ruang ieu tetep aman sareng bermartabat.",
+      "breadcrumb": "Ajén & Prinsip",
+      "sec1Eyebrow": "01 · Dalapan Prinsip Budaya",
+      "sec1Title": "Cekelan Teras Makna",
+      "sec2Eyebrow": "02 · Tujuh Ajén Babarengan",
+      "sec2Title": "Étika Patepung Sapopoé",
+      "sec2Subtitle": "Cekelan praktis nalika urang sawala, béda pamadegan, sareng silih ajar tanpa ngarendahkeun hiji sareng nu sanésna.",
+      "safeTitle": "Hiji Ruang anu Aman pikeun Tumuwuh",
+      "safeDesc": "Aman sanés hartosna bébas tina béda pamadegan atanapi kritik. Aman hartosna unggal jalmi tiasa diajar, naros, ngungkabkeun diri, sareng tumuwuh tanpa direndahkeun, diéra-éra, dibéda-bédakeun, atanapi dimangpaatkeun sapihak. Urang ngahargaan jalmina sakaligus tetep jernih nguji gagasanna.",
+      "safeQuote": "Béda teu kedah mumusuhan. Diajar teu kedah silih ngarendahkeun. Tumuwuh teu kedah silih ngéléhkeun.",
+      "safeCta": "Milu Ngamumulé Ruang Ieu"
+    },
+    "perjalananPage": {
+      "heroEyebrow": "Akar & Lalampahan",
+      "heroTitle": "Dimimitian ti Bojonegoro,",
+      "heroHighlight": "Tumuwuh pikeun Kahirupan anu Langkung Miboga Makna",
+      "heroSubtitle": "Unggal lalampahan ageung salawasna gaduh titik mimiti. Bojonegoro mangrupa akar tempat karémpan sareng harepan ieu tumuwuh — pikeun ngahontal langkung seueur jalmi nembus wates wewengkon.",
+      "breadcrumb": "Lalampahan",
+      "imageCaption": "Ngakar di Bojonegoro · Tumuwuh pikeun Kahirupan anu Langkung Miboga Makna",
+      "sec1Eyebrow": "01 · Lacak & Akar Gagasan",
+      "sec1Title": "Lima Babak Lalampahan Urang",
+      "sec2Eyebrow": "02 · Tahapan Tumuwuh Unggal Jalmi",
+      "sec2TitlePrefix": "Ti Wanoh ka Diri Nuju",
+      "sec2TitleHighlight": "Ngahirupkeun Makna",
+      "closingQuote": "Ngakar di Bojonegoro. Tumuwuh sareng jalmi. Leumpang nuju kahirupan anu langkung miboga makna.",
+      "closingCta": "Janten Bagéan tina Lalampahan Ieu"
+    },
+    "bergabungPage": {
+      "breadcrumb": "Gabung",
+      "heroBadge": "Pusat Paguyuban · Telegram",
+      "heroTitle": "Unggal Lalampahan Gaduh Mimiti.",
+      "heroHighlight": "Manawi Ieu Mimiti Lalampahan Anjeun.",
+      "heroSubtitle": "Teu paduli di mana anjeun ngamimitian atanapi naha anjeun parantos mendakan bakat anjeun — anjeun tetep gaduh tempat anu satara di Teras Makna. Sadaya obrolan sapopoé sareng béja kopdar museur di grup Telegram resmi urang.",
+      "ctaTelegram": "Gabung Grup Telegram",
+      "ctaInstagram": "Instagram @terasmakna.id",
+      "step1": "Buka tumbu atanapi pindai QR Telegram resmi.",
+      "step2": "Sapa warga sanés sareng ngiringan obrolan anu nyapa anjeun.",
+      "step3Prefix": "Suhunkeun aktivasi surél",
+      "step3Suffix": "ka pangurus.",
+      "qrAriaLabel": "Buka grup Telegram resmi Teras Makna di t.me/terasmakna",
+      "qrAlt": "Pindai pikeun gabung ka grup Telegram @terasmakna",
+      "qrCaption": "Pindai ngaliwatan kaméra ponsél atanapi pencét gambar pikeun langsung nuju grup Telegram resmi Teras Makna.",
+      "emailMechanism": "Mekanisme: sabada gabung di Telegram sareng wawanohan, cekap ngahubungi pangurus pikeun ngajukeun nami pilihan anjeun. Aktivasi dilakukeun sacara manual ku pangurus dina waktu nu tangtu.",
+      "beforeEyebrow": "Saméméh Ngaléngkah",
+      "beforeTitle": "Anu Tiasa Kapanggih & Harepan Urang",
+      "findTitle": "Naon anu Tiasa Ku Anjeun Kapanggih?",
+      "hopeTitle": "Naon anu Ku Urang Diharepkeun?",
+      "closingQuote": "Cekap ngamimitian ku rasa panasaran sareng kasadiaan pikeun muka diri kana pangalaman anyar."
+    },
+    "tentangPage": {
+      "heroEyebrow": "Ngeunaan Urang",
+      "heroTitle": "Hiji Gagasan ngeunaan Jalmi, Tumuwuh &",
+      "heroHighlight": "Kahirupan anu Miboga Makna",
+      "heroSubtitle": "Teras Makna lahir tina pamikiran basajan: jalmi merlukeun langkung ti namung ruang pikeun digawé sareng ngudag prestasi — anjeunna ogé merlukeun ruang aman pikeun ngalenyepan dirina, mendakan arah, sareng tumuwuh sasarengan.",
+      "breadcrumb": "Ngeunaan",
+      "imageCaption": "Teras Makna Indonesia · Tepas Reureuh & Ngalenyepan",
+      "sec1Eyebrow": "01 · Harti di Tukangeun Nami",
+      "sec1Title": "Naha Namina Teras Makna?",
+      "wordLabel": "Harti Kecap",
+      "nameQuote": "Urang teu nganggap diri salaku tempat anu gaduh sadaya waleran. Urang malah hoyong janten ruang tempat patarosan, pangaweruh, pangalaman, sareng panalungtikan tiasa patepung.",
+      "sec2Eyebrow": "02 · Tatapakan Dasar",
+      "sec2Title": "Lima Cekelan Urang",
+      "sec2Subtitle": "Tatapakan anu ngahijikeun cara mikir, gaul, sareng nyipta di sadaya ruang Teras Makna.",
+      "sec3Eyebrow": "03 · Parobahan anu Hoyong Dihadirkeun",
+      "sec3Title": "Opat Lacak Kahadéan pikeun Kahirupan",
+      "sec4Eyebrow": "04 · Arah & Komitmén",
+      "sec4Title": "Tujuan & Jangji Sasarengan",
+      "purposesBadge": "Tujuh Tujuan Teras Makna Indonesia",
+      "commitmentsBadge": "Jangji & Arah Hirup",
+      "commitmentsIntro": "Ngalenyepan batin pikeun Teras Makna sanés pakakas pikeun ngabandingkeun jalmi, namung ruang munajat ngeunaan ajén, kasadaran, hubungan sareng Nu Nyipta, sareng tanggung jawab kana kahirupan.",
+      "linkJourney": "Akar & Lalampahan",
+      "linkValues": "Ajén & Prinsip",
+      "ctaJoin": "Hayu Gabung"
+    },
+    "ekosistemPage": {
+      "heroEyebrow": "Imah Tumuwuh Sasarengan",
+      "heroTitle": "Genep Ruang anu",
+      "heroHighlight": "Silih Sambung",
+      "heroSubtitle": "Jalmi mangrupa hiji kasatuan anu sampurna. Pikiran, rarasaan, awak, kasadaran, ajén hirup, daya cipta, sareng sumbangsih silih mangaruhan — kumargi kitu tumuwuh teu diwangun namung tina hiji widang.",
+      "breadcrumb": "Ruang Tumuwuh",
+      "imageCaption": "Papat Kiblat Lima Pancer · Genep Ruang, Hiji Kasadaran",
+      "sec1Eyebrow": "01 · Ngajelajah 6 Ruang",
+      "sec1Title": "Pilih Ruang anu Nyapa Anjeun Dinten Ieu",
+      "sec1Subtitle": "Unggal widang tiasa janten panto lebet nuju widang sanésna.",
+      "sec2Eyebrow": "02 · Rangka 7 Sawangan",
+      "sec2Title": "Péta Jejaring Makna",
+      "sec2Subtitle": "Tujuh sawangan ieu mangrupa jandéla pikeun ngalenyepan jalmi sareng kahirupan — kalebet Élmu Jiwa & Pamulihan (olah awak ngalésotkeun tegang TRE, ngarangkul rasa letting-in, sareng sisi poék & tatu mangsa leutik).",
+      "sec3Eyebrow": "03 · Péta Jalan Digital",
+      "sec3Title": "Wadah Digital anu Nuju Ku Urang Dituwuhkeun",
+      "sec3Subtitle": "Salian ti bunderan patepung sareng kagiatan komunitas, urang nyayagikeun tilu ruang digital pikeun maturan lalampahan maca, pulih, sareng nyipta.",
+      "ruangPulihDisclaimer": "Catetan: Ruang Pulih mangrupa réncang ngalenyepan sareng latihan mandiri, sanés gaganti layanan médis atanapi térapi profésional.",
+      "followTelegram": "Milu di Telegram",
+      "linkPrograms": "Tingali Agénda & Kagiatan",
+      "linkCommunity": "Wanoh ka Paguyuban",
+      "ctaJoin": "Hayu Gabung"
+    },
+    "ecosystemSpaces": [
+      {
+        "number": "01",
+        "id": "kesadaran-diri",
+        "title": "Kasadaran & Mikawanoh Diri",
+        "tagline": "Mikawanoh diri téh léngkah munggaran pikeun maham kahirupan.",
+        "description": "Rohangan ieu ngajak unggal jalma neuleuman jati diri, watek, ajén hirup, alur pikir, rasa haté, karesep, bakat, kakuatan, karapuhan, sarta tujuan hirupna.",
+        "topics": [
+          "Kasadaran Diri",
+          "Mikawanoh Jati Diri",
+          "Lenyepan Diri",
+          "Kapekaan Rasa",
+          "Watek & Ajén",
+          "Tujuan Hirup"
+        ],
+        "connection": "Jadi panuduh arah batin pikeun sakabéh rohangan séjénna."
+      },
+      {
+        "number": "02",
+        "id": "pengetahuan-kebijaksanaan",
+        "title": "Pangaweruh & Kawijaksanaan",
+        "tagline": "Élmu maham dunya; kawijaksanaan ngagunakeunana kalawan amanah.",
+        "description": "Rohangan ieu nepungkeun élmu alam, filsafat, atikan, budaya maca, sajarah, nalar jernih, sarta rupa-rupa sawangan pikeun ngajembaran pamahaman manusa.",
+        "topics": [
+          "Élmu Alam & Uteuk",
+          "Filsafat",
+          "Atikan",
+          "Budaya Maca & Nulis",
+          "Akal Séhat & Nalar Jernih",
+          "Kearifan Sapopoé"
+        ],
+        "connection": "Ngalatih kajernihan nalar tanpa ngarasa pangpinterna."
+      },
+      {
+        "number": "03",
+        "id": "psikologi-kesejahteraan",
+        "title": "Élmu Jiwa & Karaharjaan Diri",
+        "tagline": "Maham manusa hartina miara lalampahan batin jeung pamulihanana.",
+        "description": "Rohangan ieu medar gerak batin, kaséhatan jiwa, hubungan antarsasama, cara miara gejolak rasa, pamulihan diri (kaasup olah awak ngaleupaskeun tegang TRE & seni nangkeup rasa letting-in), jeung kasaimbangan hirup.",
+        "topics": [
+          "Élmu Jiwa",
+          "Kaséhatan Jiwa",
+          "Olah Awak (TRE)",
+          "Nangkeup Rasa",
+          "Daya Lentur Batin",
+          "Hubungan Séhat"
+        ],
+        "connection": "Ngajaga kaséhatan batin sangkan tumuwuhna diri lumangsung gembleng."
+      },
+      {
+        "number": "04",
+        "id": "spiritualitas-nilai",
+        "title": "Laku Batin & Ajén Kahirupan",
+        "tagline": "Hirup lain saukur ngeunaan naon anu kahontal, tapi ajén anu ngahirupanana.",
+        "description": "Rohangan ieu ngajak urang ngalenyepan kasadaran rohani, hubungan jeung Nu Nyipta, ajén kamanusaan babarengan, kawijaksanaan, budi pekerti, sarta tanggung jawab ka sasama jeung alam.",
+        "topics": [
+          "Laku Batin & Tasawuf",
+          "Ajén Luhur Babarengan",
+          "Hubungan jeung Gusti",
+          "Lenyepan & Hening",
+          "Adab Kahirupan",
+          "Tanggung Jawab Semesta"
+        ],
+        "connection": "Méré jerona rasa, handap asor, jeung arah pangabdian."
+      },
+      {
+        "number": "05",
+        "id": "seni-kreativitas",
+        "title": "Seni, Daya Cipta & Karya",
+        "tagline": "Teu sakabéh hal bisa diungkapkeun ku kecap.",
+        "description": "Seni jeung daya cipta jadi rohangan pikeun nepikeun pikiran, parasaan, pangalaman, angen-angen, sarta muka kasempetan nyobaan hal anyar jeung ngalahirkeun karya.",
+        "topics": [
+          "Seni Rupa",
+          "Musik",
+          "Foto & Rupa",
+          "Gambar & Rancang",
+          "Sastra & Tulisan",
+          "Busana & Kriya"
+        ],
+        "connection": "Narjamahkeun jerona batin jadi wujud karya nyata."
+      },
+      {
+        "number": "06",
+        "id": "kolaborasi-ekonomi",
+        "title": "Gotong Royong, Usaha & Sumbangsih",
+        "tagline": "Bakat beuki bermakna nalika diwujudkeun jeung méré mangpaat.",
+        "description": "Rohangan ieu nepungkeun jalma-jalma, kaparigelan, karya, gagasan, kasempetan, jeung pangabutuh warga ngaliwatan gawé bareng, usaha karya cipta, pangwangunan pagawéan, sarta panguatan warga.",
+        "topics": [
+          "Jalan Gawé & Kaahlian",
+          "Kemandirian Usaha",
+          "Ngajalin Jejaring",
+          "Usaha Karya Cipta",
+          "Garapan Gotong Royong",
+          "Bakti Warga"
+        ],
+        "connection": "Ngarobah bakat jeung karya jadi kahadéan nyata di masarakat."
+      }
+    ]
   }
 }

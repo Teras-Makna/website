@@ -185,7 +185,270 @@
         "Panyala kabaraniang a'bicara siagang ancipta, a'pajaji karya, assungke agang a'jama siagang, siagang paluwa' paluang tena ada' saling ahakimi.",
         "Anjagai kapaduliang, kamatangngang sikap, rasa amanah, siagang kasadaran untu' assare bakti nyata untu' sikamma taua siagang lingkungan ri tampangna.",
         "Pasambung warga battu rupa-rupa daerah sollanna lingkar appilajara' siagang gotong royong inne tette' tuwo battu wattu mange ri wattu."
+      ],
+      "sixStages": [
+        {
+          "step": "01",
+          "idTitle": "Ta'banga / Sadara'",
+          "subtitle": "Sadara' & Ajjaga",
+          "summary": "Sadara' angkanaya katallassang teai amminawang arus bawang, anturuki pabicara tau jangai, iareka angngalle sukkara' suksés tau maraéng.",
+          "reflection": "Titik balik wattu appammulaki' ammari sike'de' siagang barani akkuta'nang malempu' pasala' arah katallassang."
+        },
+        {
+          "step": "02",
+          "idTitle": "Angngassengi Kale",
+          "subtitle": "Allantangi Kale",
+          "summary": "Angngassengi jati diri, nilai iya nikamaseang, sipak, minna, bakat, kagagahang, kalemaang, siagang daya iya tassubbu ri lalang kale.",
+          "reflection": "Ancini' kale siagang tangkasa' — teai untu' mahakimi, mingka untu' pahangi peta batin kale."
+        },
+        {
+          "step": "03",
+          "idTitle": "Antarimai Kale",
+          "subtitle": "Baji' siagang Kale",
+          "summary": "Appilajara' antarakkai kale siagang baji', a'damai siagang tu'guru'-bangung jappa, pahangi kaunikang, siagang barani a'battu apa nia'na.",
+          "reflection": "Pantarimang teai manyarah ri kaadaang, mingka tappajakang kasa' untu' tuwo tena nabirisi kale."
+        },
+        {
+          "step": "04",
+          "idTitle": "Angngasa' Kale",
+          "subtitle": "Appatuwo Kale",
+          "summary": "Angngola daya kale, appalantang panngassengang, appatappa' sipak, siagang appatuwo kamatangang siagang tanggung jawab.",
+          "reflection": "Katekunan lammoro' iya appinra kasadaran a'jari mutu kale, kabiasaang baji', siagang kakuliyang nyata."
+        },
+        {
+          "step": "05",
+          "idTitle": "A'bage Karya",
+          "subtitle": "A'wujudkang Rasa",
+          "summary": "Barani mancipta, a'karya, ancoba hal beru, appaiciniki kakuliyang, siagang angngalle peran ri katallassang.",
+          "reflection": "Appasulu' daya kale mange ri linoa battu ri tulisan, seni, pikkirang, siagang kabarani battu tena namalla' rihokumi."
+        },
+        {
+          "step": "06",
+          "idTitle": "Angngallassangi Battuang",
+          "subtitle": "A'bakti ri Katallassang",
+          "summary": "Ampagguna panngassengang, pangalamang, siagang sikontu kakuliyang untu' a'bage guna mange ri tau maraéng a'jari agang bakti mange ri Karaeng.",
+          "reflection": "Poncok patuwong iya tena nammari ri kale bawang, mingka a'lulu' a'jari kabajikang la'bi luwara'."
+        }
       ]
+    },
+    "ecosystemSpaces": [
+      {
+        "number": "01",
+        "id": "kesadaran-diri",
+        "title": "Kasadaran & Angngassengi Kale",
+        "tagline": "Angngassengi kale iami langkah pammula untu' pahangi katallassang.",
+        "description": "Ruang inne angngajak tunggala' tau allantangi jati diri, sipak, nilai katallassang, agang pikkiri', rasa ati, minna, bakat, kagagahang, kalemaang, siagang tujuan katallassanna.",
+        "topics": [
+          "Kasadaran Kale",
+          "Angngassengi Jati Diri",
+          "A'pikkiri' Kale",
+          "Kapeakang Rasa",
+          "Sipak & Nilai",
+          "Tujuan Katallassang"
+        ],
+        "connection": "A'jari panunjuk arah batin untu' sikontu ruang maraénga."
+      },
+      {
+        "number": "02",
+        "id": "pengetahuan-kebijaksanaan",
+        "title": "Panngassengang & Kabijaksanaan",
+        "tagline": "Panngassengang pahangi linoa; kabijaksanaan ampagguna siagang amanah.",
+        "description": "Ruang inne appasituju panngassengang alam, filsafat, pandidikang, ada' a'baca, sejarah, pikkirang tangkasa', siagang rupa-rupa paccini' untu' appaluwara' pamahamang rupa tau.",
+        "topics": [
+          "Panngassengang Alam & Utak",
+          "Filsafat",
+          "Pandidikang",
+          "Ada' A'baca & A'tulis",
+          "Akal Baji' & Pikkirang Tangkasa'",
+          "Kearifan Allo-Allo"
+        ],
+        "connection": "Allatih katangkasaang pikkiri' tena namarasa paling pintar."
+      },
+      {
+        "number": "03",
+        "id": "psikologi-kesejahteraan",
+        "title": "Ilmu Nyawa & Kasejahteraan Kale",
+        "tagline": "Pahangi rupa tau battuanna anjagai jappa batin siagang pamulihana.",
+        "description": "Ruang inne a'bicara pasala' gero' batin, kasehatang nyawa, assambungang rupa tau, cara anjagai gejolak rasa, pamulihang kale (tamasu' olah kale palappasa' tegang TRE & seni antarimai rasa letting-in), siagang kaseimbangang katallassang.",
+        "topics": [
+          "Ilmu Nyawa",
+          "Kasehatang Nyawa",
+          "Olah Kale (TRE)",
+          "Antarimai Rasa",
+          "Daya Tahan Batin",
+          "Assambungang Baji'"
+        ],
+        "connection": "Anjagai kasehatang batin supaya patuwong a'jappa sukku'."
+      },
+      {
+        "number": "04",
+        "id": "spiritualitas-nilai",
+        "title": "Laku Batin & Nilai Katallassang",
+        "tagline": "Katallassang teai apa nigappa bawang, mingka nilai iya angngallassangngi.",
+        "description": "Ruang inne angngajak katte a'pikkiri' pasala' kasadaran rohani, assambungang siagang Karaeng Appancaji, nilai kamanusiaang siagang, kabijaksanaan, sipak baji', siagang tanggung jawab mange ri rupa tau siagang alam.",
+        "topics": [
+          "Laku Batin & Tasawuf",
+          "Nilai Tinggi Siagang",
+          "Assambungang siagang Karaeng",
+          "A'pikkiri' & Sannang",
+          "Ada' Katallassang",
+          "Tanggung Jawab Lino"
+        ],
+        "connection": "Assare kadalamang rasa, ati lammoro', siagang arah bakti."
+      },
+      {
+        "number": "05",
+        "id": "seni-kreativitas",
+        "title": "Seni, Daya Cipta & Karya",
+        "tagline": "Tena sikontu hal akkulle nipauang battu ri kana-kana.",
+        "description": "Seni siagang daya cipta a'jari ruang untu' appasulu' pikkirang, parasaang, pangalamang, angan-angan, siagang ansungkei kasempatang ancoba hal beru siagang appasulu' karya.",
+        "topics": [
+          "Seni Rupa",
+          "Musik",
+          "Foto & Rupa",
+          "Gambar & Rancang",
+          "Sastra & Tulisan",
+          "Pakéyang & Kriya"
+        ],
+        "connection": "Appinra kadalamang batin a'jari wujud karya nyata."
+      },
+      {
+        "number": "06",
+        "id": "kolaborasi-ekonomi",
+        "title": "Asse'reang, Usaha & Sumbangsih",
+        "tagline": "Bakat la'bi nia' battuanna wattu niwujudkang siagang assare guna.",
+        "description": "Ruang inne appasituju rupa tau, kakuliyang, karya, pikkirang, paluang, siagang kaparluan warga battu ri jama-jamang siagang, usaha karya cipta, patuwong jama-jamang, siagang panguatang warga.",
+        "topics": [
+          "Agang Jama-jamang & Kaahliang",
+          "Kamandiriang Usaha",
+          "A'rajut Jejaring",
+          "Usaha Karya Cipta",
+          "Garapang Asse'reang",
+          "Bakti Warga"
+        ],
+        "connection": "Appinra bakat siagang karya a'jari kabajikang nyata ri masyarakat."
+      }
+    ],
+    "notFound": {
+      "eyebrow": "404 · Baté Tena Nibuntu",
+      "title": "Halaman Anne Tena Nia'pa",
+      "subtitle": "Kulle tautan nibattui le'ba' a'pinda iareka tenapa na nipare'. Kulleko ammotere' ri baranda iareka langsung cini' ruang tuwo Teras Makna.",
+      "homeCta": "Ammotere' ri Baranda",
+      "ecosystemCta": "Cini' Ruang Tuwo"
+    },
+    "programPage": {
+      "heroEyebrow": "Agenda & Kagiatan",
+      "heroTitle": "Appatuwo Gagasan Lanri",
+      "heroHighlight": "Pangalamang Nyata",
+      "heroSubtitle": "Teras Makna tena na'mange ri kumpulan gagasan bawang. Nia' ruang pangalamang untu' tunggala' tau appilajara', a'coba, gagal, a'pa'bicarang, a'karya, siagang tuwo massere'.",
+      "breadcrumb": "Kagiatan",
+      "sec1Eyebrow": "01 · Tuju Rupa Kagiatan",
+      "sec1Title": "Cini' Kagiatan Anne",
+      "calloutBadge": "A'jappa · Kopdar & Bicara Baji'",
+      "calloutTitle": "Tuwo Lanri Assiruntu'",
+      "calloutDesc": "Pappangngajaran teai bawang kajariang punna tau ammempo siagang appilangngeri. Iami kajariang punna tau a'coba, a'pa'bicarang, a'pare' apa-apa, siagang assiruntu' pada-pada. Jadwal kopdar beru tuli nibagi ri grup Telegram resmi.",
+      "calloutPrimaryCta": "Cini' Cara Massere' & Kabara' Kopdar",
+      "calloutSecondaryCta": "Assengi Budaya Paguyuban"
+    },
+    "nilaiPage": {
+      "heroEyebrow": "Nilai & Prinsip",
+      "heroTitle": "Patuwong Iya Baji' Apparalluang",
+      "heroHighlight": "Fondasi Iya Tangkasa'",
+      "heroSubtitle": "Kattangkasa'ang apparalluang tanggung jawab. Kabebasang apparalluang adab. Patuwong apparalluang nilai iya a'jari patappa' massere' untu' ruang anne tetap amang siagang tinggi angga'na.",
+      "breadcrumb": "Nilai & Prinsip",
+      "sec1Eyebrow": "01 · Sagangtuju Prinsip Budaya",
+      "sec1Title": "Patappa' Teras Makna",
+      "sec2Eyebrow": "02 · Tuju Nilai Massere'",
+      "sec2Title": "Etika Assiruntu' Allo-Allo",
+      "sec2Subtitle": "Pegangan praktis ri wattunna a'pa'bicarang, berbeda pikkirang, siagang antulung appilajara' tena nasipakacapa'.",
+      "safeTitle": "Se're Ruang Amang untu' Tuwo",
+      "safeDesc": "Amang teai battuanna bebas battu ri berbeda pikkirang iareka kritik. Amang battuanna tunggala' tau kulle appilajara', akkuta'nang, appaiciniki kalenna, siagang tuwo tena naripakacapa', ripasiri', ripalaing-laing, iareka ripake sepihak. Nihormati rupa tauna siagang tetap tangkasa' nguji gagasanna.",
+      "safeQuote": "Berbeda tena naperlu a'musu. Appilajara' tena naperlu sipakacapa'. Tuwo tena naperlu sipakabeta.",
+      "safeCta": "Massere' Njagai Ruang Anne"
+    },
+    "perjalananPage": {
+      "heroEyebrow": "Aka' & Jappa",
+      "heroTitle": "Appammula battu ri Bojonegoro,",
+      "heroHighlight": "Tuwo untu' Katallassang Iya Labbi Bamakna",
+      "heroSubtitle": "Tunggala' jappa lompo tuli nia' pammulanna. Bojonegoro iami aka' ruang kawatirang siagang paddennuang anne tuwo — untu' amminawang labbi jaimi rupa tau allampai batas wilayah.",
+      "breadcrumb": "Jappa",
+      "imageCaption": "Baaka' ri Bojonegoro · Tuwo untu' Katallassang Iya Labbi Bamakna",
+      "sec1Eyebrow": "01 · Baté & Aka' Gagasan",
+      "sec1Title": "Lima Babak Jappa Anne",
+      "sec2Eyebrow": "02 · Tahap Tuwo Tunggala' Tau",
+      "sec2TitlePrefix": "Battu ri Assengi Kalenna A'lampa ri",
+      "sec2TitleHighlight": "Appatuwo Makna",
+      "closingQuote": "Baaka' ri Bojonegoro. Tuwo siagang rupa tau. A'jappa a'lampa ri katallassang iya labbi bamakna.",
+      "closingCta": "A'jari Bagian battu ri Jappa Anne"
+    },
+    "bergabungPage": {
+      "breadcrumb": "Massere'",
+      "heroBadge": "Pusat Paguyuban · Telegram",
+      "heroTitle": "Tunggala' Jappa Nia' Pammulanna.",
+      "heroHighlight": "Kulle Anne Pammula Jappanu.",
+      "heroSubtitle": "Tena naparduli ri kemae appammula iareka le'bamo nibuntu bakatnu — tetap nia' tampang pada-pada ri Teras Makna. Sininna bicara allo-allo siagang kabara' kopdar mappusat ri grup Telegram resmi.",
+      "ctaTelegram": "Massere' Grup Telegram",
+      "ctaInstagram": "Instagram @terasmakna.id",
+      "step1": "Sungke tautan iareka pindai QR Telegram resmi.",
+      "step2": "Sapa warga maraeng siagang pinawang bicara iya massapako.",
+      "step3Prefix": "Pala' aktivasi surel",
+      "step3Suffix": "ri pangurus.",
+      "qrAriaLabel": "Sungke grup Telegram resmi Teras Makna ri t.me/terasmakna",
+      "qrAlt": "Pindai untu' massere' ri grup Telegram @terasmakna",
+      "qrCaption": "Pindai lanri kamera ponsel iareka tekkang gambara'na untu' langsung a'lampa ri grup Telegram resmi Teras Makna.",
+      "emailMechanism": "Mekanisme: le'ba' massere' ri Telegram siagang assiasseng, cukup hubungii pangurus untu' appa'pajulu' areng piliannu. Aktivasi nigaukang manual ri pangurus.",
+      "beforeEyebrow": "Riolo A'lampa",
+      "beforeTitle": "Iya Kulle Nibuntu & Paddennuang",
+      "findTitle": "Apa Kulle Nibuntu?",
+      "hopeTitle": "Apa Paddennuang?",
+      "closingQuote": "Cukup appammula siagang ero' asseng siagang kasadiaang untu' assungke kalenna ri pangalamang beru."
+    },
+    "tentangPage": {
+      "heroEyebrow": "Pasala' Anne",
+      "heroTitle": "Se're Gagasan pasala' Rupa Tau, Patuwong &",
+      "heroHighlight": "Katallassang Iya Bamakna",
+      "heroSubtitle": "Teras Makna lahireng battu ri pikkirang sederhana: rupa tau apparalluang labbi battu ri ruang a'jama siagang a'cappi prestasi bawang — apparalluang todong ruang amang untu' pahammi kalenna, a'buntu arah, siagang tuwo massere'.",
+      "breadcrumb": "Pasala'",
+      "imageCaption": "Teras Makna Indonesia · Baranda Assiruntu' & A'pikkiri'",
+      "sec1Eyebrow": "01 · Bettuang ri Boka Arengna",
+      "sec1Title": "Angngapa Arengna Teras Makna?",
+      "wordLabel": "Bettuang Kana",
+      "nameQuote": "Tena na nikira kalenna a'jari tampang iya mappunnai sininna jawaban. Ero'ki' a'jari ruang tampang pakuta'nang, panngassengang, pangalamang, siagang assappa kulle assiruntu'.",
+      "sec2Eyebrow": "02 · Pijakang Dasar",
+      "sec2Title": "Lima Patappa' Anne",
+      "sec2Subtitle": "Pijakang iya appassambung cara a'pikkiri', assigaul, siagang a'karya ri sininna ruang Teras Makna.",
+      "sec3Eyebrow": "03 · Pinra Iya Ero' Nitiwi'",
+      "sec3Title": "Appa' Baté Baji' untu' Katallassang",
+      "sec4Eyebrow": "04 · Arah & Janji",
+      "sec4Title": "Tujuan & Janji Massere'",
+      "purposesBadge": "Tuju Tujuan Teras Makna Indonesia",
+      "commitmentsBadge": "Janji & Arah Katallassang",
+      "commitmentsIntro": "Patappa' batin untu' Teras Makna teai alat untu' appabanding rupa tau, mingka ruang a'pikkiri' pasala' nilai, kasadaran, passambung siagang Karaeng Appancaji, siagang tanggung jawab ri katallassang.",
+      "linkJourney": "Aka' & Jappa",
+      "linkValues": "Nilai & Prinsip",
+      "ctaJoin": "Kamaemi Massere'"
+    },
+    "ekosistemPage": {
+      "heroEyebrow": "Balla' Tuwo Massere'",
+      "heroTitle": "Annang Ruang Iya",
+      "heroHighlight": "Assambung",
+      "heroSubtitle": "Rupa tau iami se're kasatuang iya utuh. Pikkirang, parasaang, tubu, kasadaran, nilai katallassang, daya cipta, siagang sumbangsi sitapangaruh — iami saba'na patuwong tena nibangun battu ri se're bidang bawang.",
+      "breadcrumb": "Ruang Tuwo",
+      "imageCaption": "Papat Kiblat Lima Pancer · Annang Ruang, Se're Kasadaran",
+      "sec1Eyebrow": "01 · Assappa 6 Ruang",
+      "sec1Title": "Pilei Ruang Iya Massapako Allo Anne",
+      "sec1Subtitle": "Tunggala' bidang kulle a'jari pakke'bu' antama' ri bidang maraeng.",
+      "sec2Eyebrow": "02 · Karangka 7 Sudut Pandang",
+      "sec2Title": "Peta Jejaring Makna",
+      "sec2Subtitle": "Tuju sudut pandang anne a'jari tontongang untu' pahammi rupa tau siagang katallassang — termasuk Ilmu Jiwa & Pamulihan (olah tubu pelepas tegang TRE, ammalulu rasa letting-in, siagang sisi sassang & loko wattu ca'di).",
+      "sec3Eyebrow": "03 · Peta Agang Digital",
+      "sec3Title": "Tampang Digital Iya Nia' Nipatuwo",
+      "sec3Subtitle": "Maraeng battu ri lingkar assiruntu' siagang kagiatan komunitas, nipasadia tallu ruang digital untu' antulung jappa a'baca, pulih, siagang a'karya.",
+      "ruangPulihDisclaimer": "Catatan: Ruang Pulih iami agang a'pikkiri' siagang latihan kalenna, teai pangganti layanan medis iareka terapi profesional.",
+      "followTelegram": "Pinawang ri Telegram",
+      "linkPrograms": "Cini' Agenda & Kagiatan",
+      "linkCommunity": "Assengi Paguyuban",
+      "ctaJoin": "Kamaemi Massere'"
     }
   }
 }

@@ -185,7 +185,270 @@
         "Kasnyala keberanian basuara deng bacipta, lahirkan karya, buka jalan kerja sama, deng parluas peluang tanpa budaya baku hakimi.",
         "Jaga kepedulian, kematangan sikap, rasa amanah, deng kesadaran par kase hadir bakti nyata par sasama deng lingkungan sakitar.",
         "Kasambung warga dari baragam daerah supaya lingkar belajar deng baku bantu ini tarus hidop dari waktu ka waktu."
+      ],
+      "sixStages": [
+        {
+          "step": "01",
+          "idTitle": "Sadar / Tabangon",
+          "subtitle": "Sadar & Bajaga",
+          "summary": "Sadar kalo hidop ini bukang cuma ikut arus, dengar omong orang banyak, atau kajar ukuran sukses orang laeng.",
+          "reflection": "Titik bale waktu katong mulai baranti sabantar deng barani tanya jujur soal arah hidop sandiri."
+        },
+        {
+          "step": "02",
+          "idTitle": "Kenal Diri",
+          "subtitle": "Selami Diri",
+          "summary": "Kenal jati diri, nilai yang katong pegang, sifat, minat, bakat, kekuatan, kelemahan, deng daya yang masih tasimpan di dalam diri.",
+          "reflection": "Liat diri deng jernih — bukang par hakimi, mar par pahami peta batin sandiri."
+        },
+        {
+          "step": "03",
+          "idTitle": "Tarima Diri",
+          "subtitle": "Rukun deng Diri",
+          "summary": "Belajar peluk diri deng sehat, badamai deng jatuh bangon perjalanan, pahami keunikan, deng barani tampil apa adanya.",
+          "reflection": "Tarima diri bukang manyarah deng keadaan, mar pijakan kuat par tumbuh tanpa benci diri sandiri."
+        },
+        {
+          "step": "04",
+          "idTitle": "Asah Diri",
+          "subtitle": "Kase Tumbuh Diri",
+          "summary": "Olah daya diri, tambah kepandaian, bentuk sifat bae, deng tumbuhkan kematangan serta tanggung jawab.",
+          "reflection": "Ketekunan pelan yang rubah kesadaran jadi mutu diri, kebiasaan bae, deng kemampuan nyata."
+        },
+        {
+          "step": "05",
+          "idTitle": "Babagi Karya",
+          "subtitle": "Kase Wujud Rasa",
+          "summary": "Barani cipta, bakarya, coba hal baru, kase lia kemampuan, deng ambil peran di dalam hidop.",
+          "reflection": "Kase lahir daya diri ka dunia lewat tulisan, seni, gagasan, deng kabarani hadir tanpa takot dihakimi."
+        },
+        {
+          "step": "06",
+          "idTitle": "Bikin Hidop Makna",
+          "subtitle": "Baktikan Hidop",
+          "summary": "Pake ilmu, pengalaman, deng samua kemampuan par kase manfaat buat sesama sebagai jalan bakti ka Tuhan.",
+          "reflection": "Puncak tumbuh yang seng baranti di diri sandiri, mar mengalir jadi kabaikan yang lebe luas."
+        }
       ]
+    },
+    "ecosystemSpaces": [
+      {
+        "number": "01",
+        "id": "kesadaran-diri",
+        "title": "Kesadaran & Kenal Diri",
+        "tagline": "Kenal diri itu langkah awal par pahami hidop.",
+        "description": "Ruang ini ajak tiap orang selami jati diri, sifat, nilai hidop, cara bapikir, rasa hati, minat, bakat, kekuatan, kelemahan, deng tujuan hidopnya.",
+        "topics": [
+          "Kesadaran Diri",
+          "Kenal Jati Diri",
+          "Bapikir ka Dalam Diri",
+          "Peka Rasa",
+          "Sifat & Nilai",
+          "Tujuan Hidop"
+        ],
+        "connection": "Jadi panunjuk arah batin par samua ruang yang laeng."
+      },
+      {
+        "number": "02",
+        "id": "pengetahuan-kebijaksanaan",
+        "title": "Pengetahuan & Kebijaksanaan",
+        "tagline": "Ilmu pahami dunia; kebijaksanaan pake itu deng amanah.",
+        "description": "Ruang ini kase baku dapa ilmu alam, filsafat, pendidikan, budaya baca, sejarah, akal sehat, deng baragam sudut pandang par kase luas pemahaman manusia.",
+        "topics": [
+          "Ilmu Alam & Otak",
+          "Filsafat",
+          "Pendidikan",
+          "Budaya Baca & Tulis",
+          "Akal Sehat & Nalar Jernih",
+          "Kearifan Hari-Hari"
+        ],
+        "connection": "Latih akal jernih tanpa rasa paling pintar."
+      },
+      {
+        "number": "03",
+        "id": "psikologi-kesejahteraan",
+        "title": "Ilmu Jiwa & Kesejahteraan Diri",
+        "tagline": "Pahami manusia berarti jaga perjalanan batin deng pemulihannya.",
+        "description": "Ruang ini bahas gerak batin, kesehatan jiwa, hubungan deng orang laeng, cara jaga rasa, pemulihan diri (termasuk olah badan lapas tegang TRE & seni tarima rasa letting-in), deng keseimbangan hidop.",
+        "topics": [
+          "Ilmu Jiwa",
+          "Kesehatan Jiwa",
+          "Olah Badan (TRE)",
+          "Tarima Rasa",
+          "Daya Tahan Batin",
+          "Hubungan Sehat"
+        ],
+        "connection": "Jaga kesehatan batin biar tumbuh bajalan utuh."
+      },
+      {
+        "number": "04",
+        "id": "spiritualitas-nilai",
+        "title": "Laku Batin & Nilai Hidop",
+        "tagline": "Hidop bukang cuma soal apa yang dapa, mar nilai yang bikin hidop.",
+        "description": "Ruang ini ajak katong bapikir dalam soal kesadaran rohani, hubungan deng Tuhan Pencipta, nilai kemanusiaan bersama, kebijaksanaan, akhlak bae, deng tanggung jawab par sesama deng alam.",
+        "topics": [
+          "Laku Batin & Tasawuf",
+          "Nilai Luhur Bersama",
+          "Hubungan deng Tuhan",
+          "Renungan & Hening",
+          "Adab Hidop",
+          "Tanggung Jawab Semesta"
+        ],
+        "connection": "Kase kedalaman rasa, randah hati, deng arah bakti."
+      },
+      {
+        "number": "05",
+        "id": "seni-kreativitas",
+        "title": "Seni, Daya Cipta & Karya",
+        "tagline": "Seng samua hal bisa dibilang lewat kata-kata.",
+        "description": "Seni deng daya cipta jadi ruang par tuang pikiran, perasaan, pengalaman, angan-angan, deng buka kesempatan coba hal baru serta bikin karya.",
+        "topics": [
+          "Seni Rupa",
+          "Musik",
+          "Foto & Rupa",
+          "Gambar & Rancang",
+          "Sastra & Tulisan",
+          "Pakaian & Kriya"
+        ],
+        "connection": "Rubah kedalaman batin jadi wujud karya nyata."
+      },
+      {
+        "number": "06",
+        "id": "kolaborasi-ekonomi",
+        "title": "Baku Bantu, Usaha & Sumbangsih",
+        "tagline": "Bakat lebe bermakna waktu diwujudkan deng kase manfaat.",
+        "description": "Ruang ini kase baku dapa orang-orang, kemampuan, karya, gagasan, peluang, deng kebutuhan warga lewat kerja bersama, usaha karya cipta, pengembangan kerja, deng penguatan warga.",
+        "topics": [
+          "Jalan Kerja & Keahlian",
+          "Kemandirian Usaha",
+          "Bikin Jejaring",
+          "Usaha Karya Cipta",
+          "Kerja Baku Bantu",
+          "Bakti Warga"
+        ],
+        "connection": "Rubah bakat deng karya jadi kabaikan nyata di masyarakat."
+      }
+    ],
+    "notFound": {
+      "eyebrow": "404 · Jejak Seng Dapa",
+      "title": "Halaman Ini Balum Ada",
+      "subtitle": "Mungkin tautan yang ose cari su bapindah atau balum sempat katong bikin. Ose bisa bale ka baranda atau langsung liat ruang tumbuh Teras Makna.",
+      "homeCta": "Bale ka Baranda",
+      "ecosystemCta": "Liat Ruang Tumbuh"
+    },
+    "programPage": {
+      "heroEyebrow": "Agenda & Kegiatan",
+      "heroTitle": "Bikin Hidop Gagasan Lewat",
+      "heroHighlight": "Pengalaman Nyata",
+      "heroSubtitle": "Teras Makna seng baranti sabagai kumpulan gagasan. Katong kase ruang pengalaman tampat tiap orang belajar, coba, gagal, bacarita, bakarya, deng tumbuh bersama.",
+      "breadcrumb": "Kegiatan",
+      "sec1Eyebrow": "01 · Tuju Rupa Kegiatan",
+      "sec1Title": "Liat Kegiatan Katong",
+      "calloutBadge": "Ada Bajalan · Kopdar & Bacarita Angat",
+      "calloutTitle": "Tumbuh Lewat Baku Dapa",
+      "calloutDesc": "Belajar seng cuma terjadi pas orang dudu deng dengar. Akang terjadi pas orang coba, bacarita, bikin sasatu, deng baku dapa sacara setara. Jadwal kopdar baru selalu katong bagi di grup Telegram resmi.",
+      "calloutPrimaryCta": "Liat Cara Gabung & Kabar Kopdar",
+      "calloutSecondaryCta": "Kenal Budaya Paguyuban"
+    },
+    "nilaiPage": {
+      "heroEyebrow": "Nilai & Prinsip",
+      "heroTitle": "Pertumbuhan yang Sehat Parlu",
+      "heroHighlight": "Fondasi yang Kuat",
+      "heroSubtitle": "Tabuka parlu tanggung jawab. Kabebasan parlu adab. Pertumbuhan parlu nilai yang jadi pegangan bersama biar ruang ini tetap aman deng bermartabat.",
+      "breadcrumb": "Nilai & Prinsip",
+      "sec1Eyebrow": "01 · Delapan Prinsip Budaya",
+      "sec1Title": "Pegangan Teras Makna",
+      "sec2Eyebrow": "02 · Tuju Nilai Kebersamaan",
+      "sec2Title": "Etika Baku Dapa Hari-Hari",
+      "sec2Subtitle": "Pegangan praktis pas katong bacarita, beda pendapat, deng saling belajar seng kase randah satu deng lain.",
+      "safeTitle": "Satu Ruang yang Aman par Tumbuh",
+      "safeDesc": "Aman bukang berarti bebas dari beda pendapat atau kritik. Aman berarti tiap orang bisa belajar, tanya, bicara diri, deng tumbuh seng dikase randah, dibikin malu, dibeda-bedakan, atau dimanfaatkan sepihak. Katong hormati orangnya sekaligus tetap tarang uji gagasannya.",
+      "safeQuote": "Beda seng harus bamusu. Belajar seng harus saling kase randah. Tumbuh seng harus saling kalahkan.",
+      "safeCta": "Ikut Jaga Ruang Ini"
+    },
+    "perjalananPage": {
+      "heroEyebrow": "Akar & Perjalanan",
+      "heroTitle": "Mulai dari Bojonegoro,",
+      "heroHighlight": "Tumbuh par Hidop yang Lebe Bermakna",
+      "heroSubtitle": "Tiap perjalanan basar selalu ada titik awal. Bojonegoro jadi akar tampat rasa galisah deng harapan ini tumbuh — par jangkau lebe banyak orang lewat batas wilayah.",
+      "breadcrumb": "Perjalanan",
+      "imageCaption": "Baakar di Bojonegoro · Tumbuh par Hidop yang Lebe Bermakna",
+      "sec1Eyebrow": "01 · Jejak & Akar Gagasan",
+      "sec1Title": "Lima Babak Perjalanan Katong",
+      "sec2Eyebrow": "02 · Tahap Tumbuh Tiap Orang",
+      "sec2TitlePrefix": "Dari Kenal Diri Pi",
+      "sec2TitleHighlight": "Bikin Hidop Makna",
+      "closingQuote": "Baakar di Bojonegoro. Tumbuh bersama orang. Bagerak pi hidop yang lebe bermakna.",
+      "closingCta": "Jadi Bagian dari Perjalanan Ini"
+    },
+    "bergabungPage": {
+      "breadcrumb": "Gabung",
+      "heroBadge": "Pusat Paguyuban · Telegram",
+      "heroTitle": "Tiap Perjalanan Ada Awalnya.",
+      "heroHighlight": "Mungkin Ini Awal Perjalanan Ose.",
+      "heroSubtitle": "Seng peduli di mana ose mulai atau ose su dapa bakat ka balum — ose tetap ada tampat yang setara di Teras Makna. Samua bacarita hari-hari deng kabar kopdar ada di grup Telegram resmi katong.",
+      "ctaTelegram": "Gabung Grup Telegram",
+      "ctaInstagram": "Instagram @terasmakna.id",
+      "step1": "Buka tautan atau pindai QR Telegram resmi.",
+      "step2": "Sapa warga lain deng ikut bacarita yang sapa ose.",
+      "step3Prefix": "Minta aktivasi surel",
+      "step3Suffix": "ka pengurus.",
+      "qrAriaLabel": "Buka grup Telegram resmi Teras Makna di t.me/terasmakna",
+      "qrAlt": "Pindai par gabung ka grup Telegram @terasmakna",
+      "qrCaption": "Pindai lewat kamera hape atau tekan gambar par langsung pi grup Telegram resmi Teras Makna.",
+      "emailMechanism": "Mekanisme: habis gabung di Telegram deng baku kenal, cukup hubungi pengurus par ajukan nama pilihan ose. Aktivasi dibikin manual oleh pengurus sacara berkala.",
+      "beforeEyebrow": "Sabalum Malangkah",
+      "beforeTitle": "Yang Ose Bisa Dapa & Harapan Katong",
+      "findTitle": "Apa yang Ose Bisa Dapa?",
+      "hopeTitle": "Apa yang Katong Harapkan?",
+      "closingQuote": "Cukup mulai deng rasa ingin tau deng kasadiaan par buka diri ka pengalaman baru."
+    },
+    "tentangPage": {
+      "heroEyebrow": "Soal Katong",
+      "heroTitle": "Satu Gagasan soal Orang, Pertumbuhan &",
+      "heroHighlight": "Hidop yang Bermakna",
+      "heroSubtitle": "Teras Makna lahir dari pikiran sederhana: orang parlu lebe dari sekadar ruang par bakarya deng kejar prestasi — dia jua parlu ruang aman par mangarti diri, dapa arah, deng tumbuh bersama.",
+      "breadcrumb": "Soal Katong",
+      "imageCaption": "Teras Makna Indonesia · Baranda Singgah & Renungan",
+      "sec1Eyebrow": "01 · Arti di Balik Nama",
+      "sec1Title": "Akang Manga Nama Teras Makna?",
+      "wordLabel": "Makna Kata",
+      "nameQuote": "Katong seng anggap diri sabagai tampat yang ada samua jawaban. Katong justru mau jadi ruang tampat pertanyaan, pengetahuan, pengalaman, deng pancarian bisa baku dapa.",
+      "sec2Eyebrow": "02 · Pijakan Dasar",
+      "sec2Title": "Lima Pegangan Katong",
+      "sec2Subtitle": "Pijakan yang kase satu cara bapikir, bagaul, deng bakarya di samua ruang Teras Makna.",
+      "sec3Eyebrow": "03 · Perubahan yang Mau Katong Kase",
+      "sec3Title": "Ampat Jejak Kebaikan par Hidop",
+      "sec4Eyebrow": "04 · Arah & Komitmen",
+      "sec4Title": "Tujuan & Janji Bersama",
+      "purposesBadge": "Tuju Tujuan Teras Makna Indonesia",
+      "commitmentsBadge": "Janji & Arah Hidop",
+      "commitmentsIntro": "Penghayatan batin par Teras Makna bukang alat par banding orang, mar ruang renungan soal nilai, kesadaran, hubungan deng Sang Pencipta, deng tanggung jawab ka hidop.",
+      "linkJourney": "Akar & Perjalanan",
+      "linkValues": "Nilai & Prinsip",
+      "ctaJoin": "Mari Gabung"
+    },
+    "ekosistemPage": {
+      "heroEyebrow": "Rumah Tumbuh Bersama",
+      "heroTitle": "Anam Ruang yang",
+      "heroHighlight": "Baku Sambung",
+      "heroSubtitle": "Manusia itu satu kesatuan yang utuh. Pikiran, perasaan, badan, kesadaran, nilai hidop, daya cipta, deng sumbangsih baku pengaruh — itu sababnya pertumbuhan seng dibangun cuma dari satu bidang.",
+      "breadcrumb": "Ruang Tumbuh",
+      "imageCaption": "Papat Kiblat Lima Pancer · Anam Ruang, Satu Kesadaran",
+      "sec1Eyebrow": "01 · Jalan-jalan di 6 Ruang",
+      "sec1Title": "Pilih Ruang yang Sapa Ose Hari Ini",
+      "sec1Subtitle": "Tiap bidang bisa jadi pintu masuk pi bidang yang lain.",
+      "sec2Eyebrow": "02 · Kerangka 7 Sudut Pandang",
+      "sec2Title": "Peta Jejaring Makna",
+      "sec2Subtitle": "Tuju sudut pandang ini jadi jendela par mangarti manusia deng hidop — termasuk Ilmu Jiwa & Pemulihan (olah badan pelepas tegang TRE, peluk rasa letting-in, deng sisi galap & luka masa kecil).",
+      "sec3Eyebrow": "03 · Peta Jalan Digital",
+      "sec3Title": "Wadah Digital yang Katong Ada Tumbuhkan",
+      "sec3Subtitle": "Selain lingkar baku dapa deng kegiatan komunitas, katong siap tiga ruang digital par temani perjalanan baca, pulih, deng bakarya.",
+      "ruangPulihDisclaimer": "Catatan: Ruang Pulih itu teman renungan deng latihan sandiri, bukang ganti layanan medis atau terapi profesional.",
+      "followTelegram": "Ikut di Telegram",
+      "linkPrograms": "Liat Agenda & Kegiatan",
+      "linkCommunity": "Kenal Paguyuban",
+      "ctaJoin": "Mari Gabung"
     }
   }
 }

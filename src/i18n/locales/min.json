@@ -185,7 +185,270 @@
         "Manyaloan kabaranian basuaro jo mancipta, malahiaan karya, mambukak jalan karajo basamo, sarato maluehan paluang indak jo budaya saliang mahakimi.",
         "Marawat kapadulian, kamatangan parangai, raso amanah, jo kasadaran untuak mahadiaan bakti nyato untuak sasamo sarato lingkungan sakitar.",
         "Mahubuangan urang-urang dari barbagai daerah supayo lingka balaja jo gotong royong iko taruih hiduik dari wakatu ka wakatu."
+      ],
+      "sixStages": [
+        {
+          "step": "01",
+          "idTitle": "Tajago",
+          "subtitle": "Sada & Tajago",
+          "summary": "Sada baso hiduik indak sakadar maikuik arui, manuruikkan kato urang rami, atau mangaja ukuran sukses urang lain.",
+          "reflection": "Titik baliak wakatu kito mulai baranti sabanta jo barani maajukan patanyoan jujur tantang arah hiduik surang."
+        },
+        {
+          "step": "02",
+          "idTitle": "Manjalehi Diri",
+          "subtitle": "Manyalami Diri",
+          "summary": "Manjalehi jati diri, nilai nan dipegang, watek, minaik, bakaik, kakuatan, karapuhan, sarato dayo nan tasimpan dalam diri.",
+          "reflection": "Maliek diri sacaro janiah — indak untuak maadili, tapi untuak mamahami peta batin surang."
+        },
+        {
+          "step": "03",
+          "idTitle": "Manarimo Diri",
+          "subtitle": "Rukun jo Diri",
+          "summary": "Baraja marangkuah diri jo sehat, badamai jo jatuah bangun pajalanan, mamahami kaunikan, jo barani tampil apo adonyo.",
+          "reflection": "Panarimoan tu bukanlah manyarah pado kaadaan, tapi pijakan nan kuek untuak tumbuah tanpa mambanci diri surang."
+        },
+        {
+          "step": "04",
+          "idTitle": "Maasah Diri",
+          "subtitle": "Manumbuahkan Diri",
+          "summary": "Maolah dayo diri, mampakayo kapandaian, manempo watek, sarato manumbuahkan kamatangan jo tangguang jawek.",
+          "reflection": "Katekunnan nan lambuik nan maubah kasadaran manjadi mutu diri, kabiasaan elok, jo kapandaian nyato."
+        },
+        {
+          "step": "05",
+          "idTitle": "Babagi Karya",
+          "subtitle": "Mawujuikkan Raso",
+          "summary": "Barani mancipta, bakarya, manjajai hal baru, manunjuakkan kamampuan, jo maambiak peran dalam kahiduikan.",
+          "reflection": "Malahiakan dayo diri ka dunia malalui tulisan, seni, gagasan, jo kabaraniah hadia tanpa takuik dihakimi."
+        },
+        {
+          "step": "06",
+          "idTitle": "Mampahiduik Makna",
+          "subtitle": "Mambaktikan Hiduik",
+          "summary": "Mampagunokan ilmu, pangalaman, jo saganok kamampuan untuak manyeba manfaaik bagi sasamo sabagai jalan bakti kapado Tuhan.",
+          "reflection": "Puncak patumbuahan nan indak baranti pado diri surang, tapi mangalia manjadi kabaikan nan labiah laweh."
+        }
       ]
-    }
+    },
+    "notFound": {
+      "eyebrow": "404 · Jajak Indak Basobok",
+      "title": "Laman Iko Alun Tasadio",
+      "subtitle": "Mungkin tautan nan sanak tuju alah bapindah atau alun sempat dibangun. Sanak bisa baliak ka barando atau langsuang manalusuri ruang tumbuah Teras Makna.",
+      "homeCta": "Baliak ka Barando",
+      "ecosystemCta": "Talusuri Ruang Tumbuah"
+    },
+    "programPage": {
+      "heroEyebrow": "Agendo & Kagiatan",
+      "heroTitle": "Maidui Gagasan Malalui",
+      "heroHighlight": "Pangalaman Nyato",
+      "heroSubtitle": "Teras Makna indak baranti sabagai kumpulan gagasan. Kami maagiah ruang pangalaman tampek satiok urang baraja, mancubo, gagal, badiskusi, bakarya, jo tumbuah basamo.",
+      "breadcrumb": "Kagiatan",
+      "sec1Eyebrow": "01 · Tujuah Ragam Kagiatan",
+      "sec1Title": "Jalahi Kagiatan Kami",
+      "calloutBadge": "Aktif Bajalan · Kopdar & Ota Angek",
+      "calloutTitle": "Tumbuah Malalui Pajumpaan",
+      "calloutDesc": "Pambalajaran indak hanyo tajadi katiko urang duduak jo mandanga. Itu tajadi katiko urang mancubo, badiskusi, manciptoan sasuatu, jo bajumpo sacaro sataro. Jadwal kopdar tabaru salalu dibagian di grup Telegram rasmi kami.",
+      "calloutPrimaryCta": "Caliak Caro Gabuang & Kaba Kopdar",
+      "calloutSecondaryCta": "Kanali Budayo Paguyuban"
+    },
+    "nilaiPage": {
+      "heroEyebrow": "Nilai & Prinsip",
+      "heroTitle": "Patumbuahan nan Sehat Mamarluan",
+      "heroHighlight": "Fondasi nan Kuek",
+      "heroSubtitle": "Katabukaan mamarluan tangguang jawab. Kabebasan mamarluan adab. Patumbuahan mamarluan nilai nan manjadi pagangan basamo supayo ruang ko tatap aman jo bamatabat.",
+      "breadcrumb": "Nilai & Prinsip",
+      "sec1Eyebrow": "01 · Salapan Prinsip Budayo",
+      "sec1Title": "Pagangan Teras Makna",
+      "sec2Eyebrow": "02 · Tujuah Nilai Kabasamoan",
+      "sec2Title": "Etika Pajumpaan Sahari-hari",
+      "sec2Subtitle": "Pagangan praktis katiko kito badiskusi, bedo pandapek, jo saling baraja tanpa marandahan ciek samo lain.",
+      "safeTitle": "Sabuah Ruang nan Aman untuak Tumbuah",
+      "safeDesc": "Aman bukan baarti bebas dari bedo pandapek atau kritik. Aman baarti satiok urang bisa baraja, batanyo, manyatokan diri, jo tumbuah tanpa dirandahan, dipamaluan, dibedo-bedoan, atau dimanfaatan sapihak. Kami mahormati manusianyo sakaligus tatap janiah manguji gagasannyo.",
+      "safeQuote": "Bedo indak paralu bamusuhan. Baraja indak paralu saling marandahan. Tumbuah indak paralu saling mangalahan.",
+      "safeCta": "Ikuk Marawat Ruang Iko"
+    },
+    "perjalananPage": {
+      "heroEyebrow": "Aka & Pajalanan",
+      "heroTitle": "Baawal dari Bojonegoro,",
+      "heroHighlight": "Tumbuah untuak Kahidupan nan Labiah Bamakno",
+      "heroSubtitle": "Satiok pajalanan gadang salalu punyo titiak awal. Bojonegoro adolah aka tampek karisauan jo harapan ko tumbuah — untuak manjangkau labiah banyak manusia manambuih bateh wilayah.",
+      "breadcrumb": "Pajalanan",
+      "imageCaption": "Baaka di Bojonegoro · Tumbuah untuak Kahidupan nan Labiah Bamakno",
+      "sec1Eyebrow": "01 · Jajak & Aka Gagasan",
+      "sec1Title": "Limo Babak Pajalanan Kami",
+      "sec2Eyebrow": "02 · Tahapan Tumbuah Satiok Urang",
+      "sec2TitlePrefix": "Dari Mangana Diri Manuju",
+      "sec2TitleHighlight": "Maidui Makno",
+      "closingQuote": "Baaka di Bojonegoro. Tumbuah basamo manusia. Bagerak manuju kahidupan nan labiah bamakno.",
+      "closingCta": "Jadilah Bagian dari Pajalanan Iko"
+    },
+    "bergabungPage": {
+      "breadcrumb": "Bagabuang",
+      "heroBadge": "Pusek Paguyuban · Telegram",
+      "heroTitle": "Satiok Pajalanan Punyo Awal.",
+      "heroHighlight": "Mungkin Iko Awal Pajalanan Sanak.",
+      "heroSubtitle": "Indak paduli di mano sanak mamulai atau apokoh sanak alah manamuan bakat sanak — sanak tatap punyo tampek nan sataro di Teras Makna. Saluruah ota harian jo kaba kopdar bapusek di grup Telegram rasmi kami.",
+      "ctaTelegram": "Gabung Grup Telegram",
+      "ctaInstagram": "Instagram @terasmakna.id",
+      "step1": "Buka tautan atau pindai QR Telegram rasmi.",
+      "step2": "Sapo wargo lain jo ikuk ota nan manyapo sanak.",
+      "step3Prefix": "Minto aktivasi surel",
+      "step3Suffix": "kapado pangurus.",
+      "qrAriaLabel": "Buka grup Telegram rasmi Teras Makna di t.me/terasmakna",
+      "qrAlt": "Pindai untuak bagabuang ka grup Telegram @terasmakna",
+      "qrCaption": "Pindai lewat kamera ponsel atau takan gamba untuak langsuang manuju grup Telegram rasmi Teras Makna.",
+      "emailMechanism": "Mekanisme: sasudah bagabuang di Telegram jo bakanalan, cukuik hubuangi pangurus untuak mangajuan namo piliahan sanak. Aktivasi dilakuan manual dek pangurus sacaro bakala.",
+      "beforeEyebrow": "Sabalun Malangkah",
+      "beforeTitle": "Nan Bisa Sanak Tamuan & Harapan Kami",
+      "findTitle": "Apo nan Bisa Sanak Tamuan?",
+      "hopeTitle": "Apo nan Kami Harapan?",
+      "closingQuote": "Cukuik mulai jo raso ingin tahu jo kasadiaan untuak mambukak diri taadok pangalaman baru."
+    },
+    "tentangPage": {
+      "heroEyebrow": "Tantang Kami",
+      "heroTitle": "Sabuah Gagasan tantang Manusia, Patumbuahan &",
+      "heroHighlight": "Kahidupan nan Bamakno",
+      "heroSubtitle": "Teras Makna laia dari pamikiran saderhana: manusia mamarluan labiah dari sakadar ruang untuak bakarajo jo mangaja pancapaian — inyo jua mamarluan ruang aman untuak mamahami dirinyo, manamuan arah, jo tumbuah basamo.",
+      "breadcrumb": "Tantang",
+      "imageCaption": "Teras Makna Indonesia · Barando Singgah & Paranungan",
+      "sec1Eyebrow": "01 · Arti di Balik Namo",
+      "sec1Title": "Mangapo Namo Teras Makna?",
+      "wordLabel": "Makno Kato",
+      "nameQuote": "Kami indak maanggap diri sabagai tampek nan punyo saluruah jawek. Kami justru nio manjadi ruang tampek patanyaan, pangatahuan, pangalaman, jo pancarian bisa basobok.",
+      "sec2Eyebrow": "02 · Pijakan Dasa",
+      "sec2Title": "Limo Pagangan Kami",
+      "sec2Subtitle": "Pijakan nan manyatuan caro bapikia, bagaul, jo bakarya di saluruah ruang Teras Makna.",
+      "sec3Eyebrow": "03 · Parubahan nan Nio Dihadiaan",
+      "sec3Title": "Ampek Jajak Kabaikan untuak Kahidupan",
+      "sec4Eyebrow": "04 · Arah & Komitmen",
+      "sec4Title": "Tujuan & Janji Basamo",
+      "purposesBadge": "Tujuah Tujuan Teras Makna Indonesia",
+      "commitmentsBadge": "Janji & Arah Hiduik",
+      "commitmentsIntro": "Panghayatan batin untuak Teras Makna bukan alaik untuak mambandiangan manusia, malainkan ruang paranungan tantang nilai, kasadaran, hubuangan jo Sang Pancipto, jo tangguang jawab taadok kahidupan.",
+      "linkJourney": "Aka & Pajalanan",
+      "linkValues": "Nilai & Prinsip",
+      "ctaJoin": "Mari Bagabuang"
+    },
+    "ekosistemPage": {
+      "heroEyebrow": "Rumah Tumbuah Basamo",
+      "heroTitle": "Anam Ruang nan",
+      "heroHighlight": "Saling Tahubuang",
+      "heroSubtitle": "Manusia adolah kasatuan nan utuah. Pikiran, parasaan, tubuah, kasadaran, nilai hiduik, dayo cipto, jo sumbangsih saling mamangaruahi — karano itu patumbuahan indak dibangun hanyo dari ciek bidang.",
+      "breadcrumb": "Ruang Tumbuah",
+      "imageCaption": "Papat Kiblat Lima Pancer · Anam Ruang, Ciek Kasadaran",
+      "sec1Eyebrow": "01 · Manjalahi 6 Ruang",
+      "sec1Title": "Piliah Ruang nan Manyapo Sanak Hari Iko",
+      "sec1Subtitle": "Satiok bidang bisa manjadi pintu masuak manuju bidang lainnyo.",
+      "sec2Eyebrow": "02 · Karangka 7 Suduik Pandang",
+      "sec2Title": "Peta Jejaring Makno",
+      "sec2Subtitle": "Katujuah suduik pandang ko adolah jandela untuak mamahami manusia jo kahidupan — tamasuak Ilumu Jiwo & Pamulihan (olah tubuah palapeh tagang TRE, marangkuah raso letting-in, sarato sisi kalam & luko maso ketek).",
+      "sec3Eyebrow": "03 · Peta Jalan Digital",
+      "sec3Title": "Wadah Digital nan Sadang Kami Tumbuahan",
+      "sec3Subtitle": "Salain lingka pajumpaan jo kagiatan komunitas, kami manyadioan tigo ruang digital untuak manamani pajalanan mambaco, puliah, jo bakarya.",
+      "ruangPulihDisclaimer": "Catatan: Ruang Pulih adolah kawan refleksi jo latihan mandiri, bukan pangganti layanan medis atau terapi profesional.",
+      "followTelegram": "Ikuk di Telegram",
+      "linkPrograms": "Caliak Agendo & Kagiatan",
+      "linkCommunity": "Kanali Paguyuban",
+      "ctaJoin": "Mari Bagabuang"
+    },
+    "ecosystemSpaces": [
+      {
+        "number": "01",
+        "id": "kesadaran-diri",
+        "title": "Kasadaran & Panganalan Diri",
+        "tagline": "Manjalehi diri adolah langkah awal untuak mamahami kahiduikan.",
+        "description": "Ruang ko maajak satiok urang manyalami jati diri, watek, nilai hiduik, alua pikia, raso hati, minaik, bakaik, kakuatan, karapuhan, sarato tujuan hiduiknyo.",
+        "topics": [
+          "Kasadaran Diri",
+          "Manjalehi Jati Diri",
+          "Paranuangan Diri",
+          "Kapekaan Raso",
+          "Watek & Nilai",
+          "Tujuan Hiduik"
+        ],
+        "connection": "Manjadi panunjuak arah batin bagi saluruah ruang lainnyo."
+      },
+      {
+        "number": "02",
+        "id": "pengetahuan-kebijaksanaan",
+        "title": "Pangatahuan & Kabijaksanaan",
+        "tagline": "Ilmu mamahami dunia; kabijaksanaan manggunokannyo jo amanah.",
+        "description": "Ruang ko mampatamukan ilmu alam, filsafat, pandidikan, budayo baco, sajarah, nalar janiah, jo baragam suduik pandang untuak mampalaweh pamahaman manusia.",
+        "topics": [
+          "Ilmu Alam & Utak",
+          "Filsafat",
+          "Pandidikan",
+          "Budayo Baco & Tulih",
+          "Akal Sehat & Nalar Janiah",
+          "Kaarifan Sahari-hari"
+        ],
+        "connection": "Malatiah kajaniahan nalar tanpa maraso paliang pintar."
+      },
+      {
+        "number": "03",
+        "id": "psikologi-kesejahteraan",
+        "title": "Ilmu Jiwo & Kasajahteraan Diri",
+        "tagline": "Mamahami manusia bararti marawaik pajalanan batin jo pamulihannyo.",
+        "description": "Ruang ko mambahas garak batin, kasihatan jiwo, hubuangan antarsasamo, caro marawaik gejolak raso, pamulihan diri (tamasuak olah badan palapeh tagang TRE & seni marangkuah raso letting-in), jo kasaimbangan hiduik.",
+        "topics": [
+          "Ilmu Jiwo",
+          "Kasihatan Jiwo",
+          "Olah Badan (TRE)",
+          "Marangkuah Raso",
+          "Dayo Lantiang Batin",
+          "Hubuangan Sehat"
+        ],
+        "connection": "Manjago kasihatan batin supayo patumbuahan balangsuang utuah."
+      },
+      {
+        "number": "04",
+        "id": "spiritualitas-nilai",
+        "title": "Laku Batin & Nilai Kahiduikan",
+        "tagline": "Hiduik bukan hanyo tantang apo nan dicapai, malainkan nilai nan mampahiduiknyo.",
+        "description": "Ruang ko maajak kito maranuangkan kasadaran rohani, hubuangan jo Nan Maha Panyipta, nilai kamanusiaan basamo, kabijaksanaan, budi pekerti, jo tangguang jawek ka sasamo sarato alam.",
+        "topics": [
+          "Laku Batin & Tasawuf",
+          "Nilai Luhua Basamo",
+          "Hubuangan jo Tuhan",
+          "Paranuangan & Haniang",
+          "Adab Kahiduikan",
+          "Tangguang Jawek Samesta"
+        ],
+        "connection": "Mambari kadalaman raso, randah hati, jo arah pangabdian."
+      },
+      {
+        "number": "05",
+        "id": "seni-kreativitas",
+        "title": "Seni, Dayo Cipta & Karya",
+        "tagline": "Indak sadoalah hal dapek diungkapkan malalui kato-kato.",
+        "description": "Seni jo dayo cipta manjadi ruang untuak manuangan pikia, parasaan, pangalaman, angan-angan, sarato mambuka kasampatan mancubo hal baru jo malahiakan karya.",
+        "topics": [
+          "Seni Rupo",
+          "Musik",
+          "Foto & Rupo",
+          "Gambar & Rancang",
+          "Sastra & Tulisan",
+          "Busana & Kriya"
+        ],
+        "connection": "Manarjamahkan kadalaman batin manjadi wujuik karya nyato."
+      },
+      {
+        "number": "06",
+        "id": "kolaborasi-ekonomi",
+        "title": "Gotong Royong, Usaho & Sumbangsih",
+        "tagline": "Bakaik samakin bamukna katiko diwujuikkan jo mambari manfaaik.",
+        "description": "Ruang ko mampatamukan urang-urang, kapandaian, karya, gagasan, paluang, jo kabutuahan warga malalui karajo basamo, usaho karya cipta, pangambangan pakarajoan, sarato panguatan warga.",
+        "topics": [
+          "Jalan Karajo & Kaahlian",
+          "Kamandirian Usaho",
+          "Marajuik Jajariang",
+          "Usaho Karya Cipta",
+          "Garapan Gotong Royong",
+          "Bakti Warga"
+        ],
+        "connection": "Maubah bakaik jo karya manjadi kabaikan nyato di masyarakat."
+      }
+    ]
   }
 }
