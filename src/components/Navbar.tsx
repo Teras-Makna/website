@@ -6,7 +6,6 @@ import { usePathname } from "next/navigation";
 import { Menu, Moon, Sun, X, ArrowUpRight } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
 import { useTheme } from "./ThemeProvider";
-import { TerasEmblem } from "./SacredGeometry";
 import { siteConfig } from "@/config/site";
 
 export function Navbar() {
@@ -54,7 +53,13 @@ export function Navbar() {
           href="/"
           className="group flex shrink-0 items-center gap-2.5 whitespace-nowrap rounded-xl"
         >
-          <TerasEmblem className="h-9 w-9 shrink-0 text-[var(--accent-gold)] transition-transform duration-500 group-hover:rotate-12" />
+          <img
+            src="/icon-192.png"
+            alt="Logo Teras Makna"
+            width={36}
+            height={36}
+            className="h-9 w-9 shrink-0 rounded-full ring-1 ring-[var(--border-strong)] transition-transform duration-500 group-hover:scale-105"
+          />
           <div className="flex flex-col leading-none">
             <span className="font-display text-sm font-semibold tracking-[0.16em] text-[var(--text-primary)] sm:text-base">
               TERAS MAKNA

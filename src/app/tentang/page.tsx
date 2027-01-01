@@ -4,7 +4,6 @@ import { ArrowRight, ArrowUpRight, CheckCircle2, Sparkles } from "lucide-react";
 import { pagesData } from "@/config/pages";
 import { PageHero } from "@/components/PageHero";
 import { Reveal } from "@/components/Reveal";
-import { TerasEmblem } from "@/components/SacredGeometry";
 
 export const metadata: Metadata = {
   title: "Tentang Teras Makna",
@@ -61,7 +60,13 @@ export default function TentangPage() {
                     <span className="font-mono text-xs font-medium text-[var(--accent-gold-ink)]">
                       0{idx + 1} · Makna Kata
                     </span>
-                    <TerasEmblem className="h-8 w-8 text-[var(--accent-gold)] opacity-75" />
+                    <img
+                      src="/icon-192.png"
+                      alt="Logo Teras Makna"
+                      width={36}
+                      height={36}
+                      className="h-9 w-9 shrink-0 rounded-full ring-1 ring-[var(--border-strong)]"
+                    />
                   </div>
                   <h3 className="mt-5 font-display text-3xl font-semibold tracking-[0.06em]">
                     {item.word}

@@ -14,7 +14,7 @@ import { siteConfig } from "@/config/site";
 import { pagesData } from "@/config/pages";
 import { TorusKnotCanvas } from "./TorusKnotCanvas";
 import { InteractiveQuestions } from "./InteractiveQuestions";
-import { TerasArchDivider, TerasEmblem } from "./SacredGeometry";
+import { TerasArchDivider } from "./SacredGeometry";
 import { Reveal } from "./Reveal";
 
 export function LandingPage() {
@@ -112,20 +112,28 @@ export function LandingPage() {
             </motion.div>
           </div>
 
-          {/* Crisp Geometric Emblem Medallion (avoids duplicating "TERAS MAKNA" text next to H1) */}
+          {/* Official Teras Makna Logo Medallion (preserved exactly as provided) */}
           <motion.div
             initial={{ opacity: 0, scale: 0.96 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.7, delay: 0.16 }}
             className="flex justify-center md:col-span-5 md:justify-end"
           >
-            <div className="relative flex flex-col items-center">
-              <div className="flex h-52 w-52 items-center justify-center rounded-full border border-[var(--border-strong)] bg-[var(--bg-card)]/70 p-8 shadow-[0_0_50px_var(--glow-gold)] surface-glass sm:h-64 sm:w-64 lg:h-72 lg:w-72">
-                <TerasEmblem className="h-full w-full text-[var(--accent-gold)]" />
+            <div className="surface-card relative overflow-hidden rounded-3xl p-2.5 shadow-[0_0_50px_var(--glow-gold)]">
+              <div className="relative overflow-hidden rounded-2xl border border-[var(--border-subtle)] bg-[#0c2a42]">
+                <img
+                  src="/images/logo-teras-makna.jpg"
+                  alt="Logo Teras Makna — Ruang Refleksi & Kolaborasi"
+                  width={1024}
+                  height={571}
+                  fetchPriority="high"
+                  decoding="async"
+                  className="h-auto w-full max-w-[340px] object-contain sm:max-w-[380px] lg:max-w-[420px]"
+                />
               </div>
-              <span className="mt-4 font-sans text-xs font-medium uppercase tracking-[0.16em] text-[var(--text-muted)]">
+              <div className="px-3 pt-2.5 pb-1 text-center font-sans text-xs font-medium tracking-[0.12em] text-[var(--text-muted)]">
                 Berakar di Bojonegoro · Indonesia
-              </span>
+              </div>
             </div>
           </motion.div>
         </div>

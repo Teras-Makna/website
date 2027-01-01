@@ -4,7 +4,6 @@ import React from "react";
 import Link from "next/link";
 import { Github, Instagram, Mail, Send } from "lucide-react";
 import { siteConfig } from "@/config/site";
-import { TerasEmblem } from "./SacredGeometry";
 
 export function Footer() {
   return (
@@ -14,7 +13,13 @@ export function Footer() {
           {/* Brand column */}
           <div className="md:col-span-5">
             <Link href="/" className="inline-flex items-center gap-3 rounded-xl">
-              <TerasEmblem className="h-10 w-10 text-[var(--accent-gold)]" />
+              <img
+                src="/icon-192.png"
+                alt="Logo Teras Makna"
+                width={44}
+                height={44}
+                className="h-11 w-11 shrink-0 rounded-full ring-1 ring-[var(--border-strong)]"
+              />
               <div>
                 <div className="font-display text-base font-semibold tracking-[0.16em] text-[var(--text-primary)]">
                   TERAS MAKNA
