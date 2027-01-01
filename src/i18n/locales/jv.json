@@ -108,6 +108,36 @@
       "cultureSubtitle": "Mirengaken menika perangan saking sinau. Pitaken menika perangan saking urung karya. Andum pangalaman menika obor sinau sesarengan.",
       "culturePrimaryCta": "Gabung Paguyuban",
       "cultureSecondaryCta": "Mirsani Kagiyatan"
+    },
+    "home": {
+      "beliefs": [
+        {
+          "number": "01",
+          "title": "Gadhah Aji Wiwit Wonten",
+          "text": "Saben manungsa gadhah aji wiwit piyambakipun wonten ing donya — mboten dipunukur saking ijazah, kalenggahan, pangkat, kasil, utawi kaprigelan ingkang dipungadhahi."
+        },
+        {
+          "number": "02",
+          "title": "Bakat Tuwuh ing Marginipun",
+          "text": "Daya dhiri mboten tansah katingal wiwit rumiyin. Wonten ingkang pinanggih lumantar dhawah tangining pangalaman, wonten ingkang tuwuh lumantar sinau, lan wonten ingkang mekar nalika kaparingan siti ingkang subur."
+        },
+        {
+          "number": "03",
+          "title": "Kawruh Mboten Namung ing Pawiyatan",
+          "text": "Pangalaman gesang, kaprigelan asta, raos tanggap dhateng kawontenan, daya cipta, lan pamikir batin ugi dados guru ingkang aji kangge mangertosi gesang."
+        },
+        {
+          "number": "04",
+          "title": "Ngrembaka Sanes Tetandhingan",
+          "text": "Ngrembaka sanes papan kangge dhisik-dhisikan, nanging margi dados pribadhi ingkang saya sadhar, diwasa, saged dipunpitados, lan entheng tangan dhateng sesami."
+        },
+        {
+          "number": "05",
+          "title": "Makna Nglangkungi Asilipun",
+          "text": "Ngenali dhiri menika kori mlebet, ngrembaka menika laku saben dinten, lan nyebar paedah dhateng sesami sarta jagad menika wohing gesang ingkang gadhah makna."
+        }
+      ],
+      "vision": "Dados griya ngrembaka sesarengan ingkang tinarbuka kangge sinten kemawon — papan saben tiyang sinau ngenali dhiri, ngasah kaprigelan, njagi budi pekerti, lan makarya kangge kasaenan sesami sarta ngabdi dhateng Gusti."
     }
   }
 }

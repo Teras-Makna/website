@@ -108,6 +108,36 @@
       "cultureSubtitle": "Mahining te bagian bara balajar. Misek te bagian bara sumbangsih. Babagi pangalaman te suluh balajar haya-hayak.",
       "culturePrimaryCta": "Umba Paguyuban",
       "cultureSecondaryCta": "Ite Kagiatan"
+    },
+    "home": {
+      "beliefs": [
+        {
+          "number": "01",
+          "title": "Baraga Bara Ie Hadir",
+          "text": "Gagenep oloh baraga bara ie dumah akan kalunen — dia iukur bara ijazah, kadudukan, jabatan, hasil, atawa kakapintar je aton hong ie."
+        },
+        {
+          "number": "02",
+          "title": "Bakat Tumbuh Hong Jalane",
+          "text": "Daya arep dia satalus gitan bara mula. Aton je idinun lewat rumpang-bangun pangalaman, aton je tumbuh lewat balajar, tuntang aton je bakembang wayah inenga petak je subur."
+        },
+        {
+          "number": "03",
+          "title": "Ilmu Dia Baya Hong Bangku Sakola",
+          "text": "Pangalaman pambelom, kapintar lengen, kapeka mambasa kaadaan, daya cipta, tuntang ranungan batin te kia guru je baraga huang mamahami pambelom."
+        },
+        {
+          "number": "04",
+          "title": "Tumbuh Beken Parlombaan",
+          "text": "Tumbuh beken eka saling mandahului, tapi jalan jadi oloh je makin sadar, matang, amanah, tuntang murah lengen mandohop oloh beken."
+        },
+        {
+          "number": "05",
+          "title": "Makna Malampaui Hasil",
+          "text": "Mangatawan arep te lawang tamang, tumbuh te laku gagenep andau, tuntang manyabar manfaat akan oloh beken tuntang samandiai kalunen te buah pambelom je bamakna."
+        }
+      ],
+      "vision": "Jadi huma tumbuh haya-hayak je taungkap akan eweh bewei — eka gagenep oloh balajar mangatawan arep, mangasah kapintar, marawat budi pakerti, tuntang bakarya uka kabajik oloh beken tuntang bakti akan Hatalla."
     }
   }
 }

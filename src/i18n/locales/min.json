@@ -108,6 +108,36 @@
       "cultureSubtitle": "Mandanga adolah bagian dari baraja. Batanyo adolah bagian dari sumbangsih. Babagi pangalaman adolah palito baraja basamo.",
       "culturePrimaryCta": "Gabuang Paguyuban",
       "cultureSecondaryCta": "Caliak Kagiatan"
+    },
+    "home": {
+      "beliefs": [
+        {
+          "number": "01",
+          "title": "Bahargo Sajak Ado",
+          "text": "Satiok manusia bahargo sajak inyo ado di dunie — indak diukua dari ijazah, kadudukan, pangkek, hasia, ataupun kapandaian nan inyo punyo."
+        },
+        {
+          "number": "02",
+          "title": "Bakat Tumbuah di Jalannyo",
+          "text": "Dayo diri indak salalu tampak sajak awal. Ado nan basuo malalui jatuah bangun pangalaman, ado nan tumbuah malalui baraja, jo ado nan maka katiko dibari tanah nan subua."
+        },
+        {
+          "number": "03",
+          "title": "Ilmu Indak Hanyo di Bangku Sikolah",
+          "text": "Pangalaman hiduik, kapandaian tangan, raso tanggap mambaco kaadaan, dayo cipta, jo ranuangan batin juo marupoan guru nan bahargo dalam mamahami hiduik."
+        },
+        {
+          "number": "04",
+          "title": "Tumbuah Indak Balomba",
+          "text": "Tumbuah indak tampek saliang mandahului, tapi jalan manjadi pribadi nan makin sada, dewasa, dapek dipicayo, jo ringan tangan ka sasamo."
+        },
+        {
+          "number": "05",
+          "title": "Makna Malampaui Hasia",
+          "text": "Manganali diri adolah pintu masuak, tumbuah adolah laku sahari-hari, jo manyeba manfaat ka sasamo sarato alam semesta adolah buah hiduik nan bamakna."
+        }
+      ],
+      "vision": "Manjadi rumah tumbuah basamo nan tabukak untuak sia sajo — tampek satiok urang baraja manganali diri, maasah kamampuan, marawat budi pakarti, jo bakarya untuak kabaiakan sasamo sarato pangabdian ka Tuhan."
     }
   }
 }

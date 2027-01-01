@@ -108,6 +108,36 @@
       "cultureSubtitle": "Mirengang punika pahan saking mlajah. Mataken punika pahan saking sumbangsih. Mabagi pangalaman punika suluh mlajah sareng.",
       "culturePrimaryCta": "Nyarengin Paguyuban",
       "cultureSecondaryCta": "Cingakin Parikrama"
+    },
+    "home": {
+      "beliefs": [
+        {
+          "number": "01",
+          "title": "Maaji Sasukat Wenten",
+          "text": "Sabilang manusa maaji sasukat ipun wenten ring jagate — nenten kasikut saking ijazah, linggih, pangkat, pikolih, utawi kawagedan sane kadruenang."
+        },
+        {
+          "number": "02",
+          "title": "Bakat Tumuwuh ring Margine",
+          "text": "Kawagedan raga nenten satata kacingak saking pangawit. Wenten sane kapanggih malarapan labuh-bangun pangalaman, wenten sane tumuwuh malarapan malajah, miwah wenten sane mekar ritatkala kaicen tanah sane subur."
+        },
+        {
+          "number": "03",
+          "title": "Kaweruhan Nenten Wantah ring Sekolah",
+          "text": "Pangalaman urip, kawagedan tangan, alus rasa maca kawentenan, daya cipta, miwah mamanah-manah batin taler dados guru sane maaji sajeroning ngresepang urip."
+        },
+        {
+          "number": "04",
+          "title": "Tumuwuh Nenten Matanding",
+          "text": "Tumuwuh nenten genah saling malunan, nanging margi dados angga sane sayan eling, wicaksana, prasida kapracaya, miwah lascarya mapitulung ring sasama."
+        },
+        {
+          "number": "05",
+          "title": "Makna Nglintangin Pikolih",
+          "text": "Uning ring raga inggih punika kori pangawit, tumuwuh inggih punika laku sarahina, miwah ngwetuang guna majeng ring sasama miwah jagate inggih punika wohing urip sane mamakna."
+        }
+      ],
+      "vision": "Dados umah tumuwuh sareng sane mabuka majeng ring sira kewanten — genah sabilang jadma malajah uning ring raga, ngasah kawagedan, miara budi pekerti, miwah makarya anggen kabecikan sasama taler pangabaktian ring Ida Sang Hyang Widhi."
     }
   }
 }

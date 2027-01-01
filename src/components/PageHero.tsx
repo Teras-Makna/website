@@ -1,6 +1,9 @@
+"use client";
+
 import React from "react";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
+import { useLocale } from "@/i18n/LocaleProvider";
 import { SacredGeometryBackdrop } from "./SacredGeometry";
 import { buildBreadcrumbJsonLd } from "@/lib/seo";
 
@@ -19,12 +22,6 @@ interface PageHeroProps {
   children?: React.ReactNode;
 }
 
-/**
- * Server-rendered PageHero:
- * - Zero SSR `opacity: 0` (immediate LCP paint!)
- * - Injects semantic BreadcrumbList JSON-LD
- * - Supports transparent Nusantara vector `artwork` (zero black boxes in Light Mode)
- */
 export function PageHero({
   eyebrow,
   title,
@@ -39,10 +36,11 @@ export function PageHero({
   artwork,
   children,
 }: PageHeroProps) {
+  const { dict } = useLocale();
   const hasVisual = Boolean(artwork || imageSrc);
   const mode = variant ?? (hasVisual ? "split" : "editorial");
   const breadcrumbJsonLd = buildBreadcrumbJsonLd([
-    { name: "Beranda", path: "/" },
+    { name: dict.nav["/"] ?? "Beranda", path: "/" },
     { name: breadcrumb, path: breadcrumbPath },
   ]);
 
@@ -55,15 +53,14 @@ export function PageHero({
       <SacredGeometryBackdrop className="absolute -top-24 right-0 h-[500px] w-[500px] opacity-[0.06]" />
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        {/* Semantic Breadcrumb */}
         <nav
-          aria-label="Jejak halaman"
+          aria-label={dict.ui.breadcrumbAria ?? "Jejak halaman"}
           className={`mb-5 ${mode === "centered" ? "flex justify-center" : ""}`}
         >
           <ol className="flex items-center gap-1.5 font-sans text-xs text-[var(--text-muted)]">
             <li>
               <Link href="/" className="hover:text-[var(--accent-gold-ink)]">
-                Beranda
+                {dict.nav["/"] ?? "Beranda"}
               </Link>
             </li>
             <li aria-hidden="true">

@@ -108,6 +108,36 @@
       "cultureSubtitle": "A'pilangngeri iami bagian battu appilajara'. Akkuta'nang iami bagian battu sumbangsih. A'bage pangalamang iami sulu' appilajara' siagang.",
       "culturePrimaryCta": "Gabung Paguyuban",
       "cultureSecondaryCta": "Cini' Kagiatan"
+    },
+    "home": {
+      "beliefs": [
+        {
+          "number": "01",
+          "title": "Niangga' Battu Appammulana Nia'",
+          "text": "Tunggala' rupa tau niangga' battu appammulana nia' ri linoa — tena niukuru' battu ijazah, kadudukang, jabatang, hasil, iareka kakacarang iya nia'a ri kalena."
+        },
+        {
+          "number": "02",
+          "title": "Bakat Tuwo Ri Aganna",
+          "text": "Daya kale tena tette' nicini' battu appammulana. Nia' nigappa lalang pangalamang tuwo, nia' tuwo lalang appilajara', siagang nia' makkemba' wattu nisare butta baji'."
+        },
+        {
+          "number": "03",
+          "title": "Panngassengang Teai Bawang Ri Bangku Sikola",
+          "text": "Pangalamang katallassang, kakacarang lima, kapeka amba'ca kaadaang, daya cipta, siagang a'pikkiri' batin iami guru baji' ri lalang angngassengi katallassang."
+        },
+        {
+          "number": "04",
+          "title": "Tuwo Teai Parlumbaang",
+          "text": "Tuwo teai tampang assingiriolo, mingka agang a'jari rupa tau iya la'bi sadda', mateng, amanah, siagang maringang lima antulung sikamma taua."
+        },
+        {
+          "number": "05",
+          "title": "Battuang Lalo Battu Hasil",
+          "text": "Angngassengi kale iami pakkebu' tama, tuwo iami ampe allo-allo, siagang a'bage manfa' ri sikamma taua siagang linoa iami bua katallassang iya niaka' battuanna."
+        }
+      ],
+      "vision": "A'jari balla' tuwo siagang iya tassungke untu' inai-inai — tampang tunggala' tau appilajara' angngassengi kale, angngasah kakacarang, anjagai budi pakerti, siagang a'karya untu' kabajikang sikamma taua siagang pangabdian ri Karaeng."
     }
   }
 }

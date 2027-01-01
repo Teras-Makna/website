@@ -108,6 +108,36 @@
       "cultureSubtitle": "Mandangarakan itu bagian dari balajar. Batakun itu bagian dari sumbangsih. Babagi pangalaman itu suluh balajar baimbai.",
       "culturePrimaryCta": "Gabung Paguyuban",
       "cultureSecondaryCta": "Itihi Kagiatan"
+    },
+    "home": {
+      "beliefs": [
+        {
+          "number": "01",
+          "title": "Baharga Sajak Hadir",
+          "text": "Saban manusia baharga sajak inya hadir di dunia — kada diukur dari ijazah, kadudukan, pangkat, hasil, atawa kabisaan nang inya baisi."
+        },
+        {
+          "number": "02",
+          "title": "Bakat Tumbuh di Jalannya",
+          "text": "Daya diri kada salalu kalihatan sajak awal. Ada nang ditamuakan liwat gugur bangun pangalaman, ada nang tumbuh liwat balajar, wan ada nang kambang wayah dibari tanah nang subur."
+        },
+        {
+          "number": "03",
+          "title": "Ilmu Kada Cuma di Bangku Sakulah",
+          "text": "Pangalaman hidup, kabisaan tangan, rasa tanggap mambaca kaadaan, daya cipta, wan ranungan batin jua marupakan guru nang baharga dalam mamahami hidup."
+        },
+        {
+          "number": "04",
+          "title": "Tumbuh Kada Balumbaan",
+          "text": "Tumbuh kada wadah saling mandahului, tagal jalan manjadi pribadi nang makin sadar, dewasa, kawa diparcaya, wan katuju manulungi sasama."
+        },
+        {
+          "number": "05",
+          "title": "Makna Malampaui Hasil",
+          "text": "Manganali diri adalah lawang masuk, tumbuh adalah laku sahari-hari, wan manyabar manfaat gasan sasama sarta samasta adalah buah hidup nang bamakna."
+        }
+      ],
+      "vision": "Manjadi rumah tumbuh baimbai nang tabuka gasan siapa haja — wadah saban urang balajar manganali diri, maasah kabisaan, marawat budi pakarti, wan bakarya gasan kabaikan sasama sarta pangabdian ka Tuhan."
     }
   }
 }

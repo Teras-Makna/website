@@ -108,6 +108,36 @@
       "cultureSubtitle": "Ngaregepkeun teh bagian tina diajar. Naros teh bagian tina sumbangsih. Babagi pangalaman teh obor diajar babarengan.",
       "culturePrimaryCta": "Gabung Paguyuban",
       "cultureSecondaryCta": "Tingali Kagiatan"
+    },
+    "home": {
+      "beliefs": [
+        {
+          "number": "01",
+          "title": "Diajenan Ti Kawit Gumelar",
+          "text": "Saban jalmi gaduh ajen ti kawit anjeunna gumelar di dunya — teu diukur tina ijazah, kalungguhan, pangkat, hasil, atawa kamampuh anu dipibanda."
+        },
+        {
+          "number": "02",
+          "title": "Bakat Tumuwuh dina Jalanna",
+          "text": "Daya diri teu salawasna katingali ti mimiti. Aya anu kapendak ngaliwatan labuh-hudangna pangalaman, aya anu tumuwuh ku diajar, sareng aya anu mekar nalika dipasihan taneuh anu subur."
+        },
+        {
+          "number": "03",
+          "title": "Elmu Teu Mung di Bangku Sakola",
+          "text": "Pangalaman hirup, kaparigelan panangan, rasa tanggap kana kaayaan, daya cipta, sareng lenyepan batin oge janten guru anu ageung ajenna dina maham kahirupan."
+        },
+        {
+          "number": "04",
+          "title": "Tumuwuh Sanes Paheula-heula",
+          "text": "Tumuwuh sanes tempat paheula-heula, namung jalan janten pribadi anu beuki sadar, sawawa, tiasa dipercaya, sareng hampang leungeun ka sasama."
+        },
+        {
+          "number": "05",
+          "title": "Makna Ngalangkungan Hasil",
+          "text": "Wanoh ka diri mangrupikeun panto lebet, tumuwuh mangrupikeun laku sapopoe, sareng nyebarkeun mangpaat ka sasama katut alam dunya mangrupikeun buah hirup anu gaduh makna."
+        }
+      ],
+      "vision": "Janten bumi tumuwuh babarengan anu tinarbuka kanggo saha bae — tempat saban jalmi diajar wanoh ka diri, ngasah kamampuh, ngarawat budi pekerti, sareng nyipta karya pikeun kahadean sasama katut pangabdian ka Gusti."
     }
   }
 }

@@ -108,6 +108,36 @@
       "cultureSubtitle": "Mappurengkalinga iyana bagian polé magguru. Makkutana iyana bagian polé sumbangsih. Mabbage pangalamang iyana lampu magguru sibawa.",
       "culturePrimaryCta": "Massiddi ri Paguyuban",
       "cultureSecondaryCta": "Itai Jama-jamang"
+    },
+    "home": {
+      "beliefs": [
+        {
+          "number": "01",
+          "title": "Masuli' Polé Engkana",
+          "text": "Tungke'-tungke' rupa tau masuli' polé engkana ri linoé — dé' riukuru' polé ri ijazah, kadudukang, jabatang, hasil, iyaré'ga accarang iya napunnaiyé."
+        },
+        {
+          "number": "02",
+          "title": "Bakat Tuwo Ri Lalengna",
+          "text": "Daya alé dé' naengka nariita polé pammulanna. Engka rilolongeng lalo ri pangalamang atuwong, engka tuwo lalo ri magguru, enrengngé engka makkemba' wettu riwéréngngi tana macommo'."
+        },
+        {
+          "number": "03",
+          "title": "Paddissengeng Tenniya Bawang Ri Bangku Sikola",
+          "text": "Pangalamang atuwong, accarang lima, paccapa' mabbaca kaadaang, daya cipta, enrengngé mannawa-nawa batin iyana guru masuli' ri lalenna missengngi atuwongngé."
+        },
+        {
+          "number": "04",
+          "title": "Tuwo Tenniya Parlumbaang",
+          "text": "Tuwo tenniya onrong saling mariolo, iyakiya laleng mancaji rupa tau iya lebbi sadda', mateng, amanah, enrengngé maringeng lima mattulung padanna tau."
+        },
+        {
+          "number": "05",
+          "title": "Battuanna Lebbi Polé Ri Hasilna",
+          "text": "Missengngi alé iyana tange' tama, tuwo iyana ampe esso-esso, enrengngé mabbere manfa' ri padanna tau sibawa linoé iyana bua atuwong iya mabbattuangngé."
+        }
+      ],
+      "vision": "Mancaji bola tuwo sibawa iya tattimpa' untu' niga-niga — onrong tungke'-tungke' tau magguru missengngi alé, mangasah accarang, marawa' ada' madécéng, enrengngé makkarya untu' madécéngna padanna tau sibawa pangabdian ri Puang."
     }
   }
 }

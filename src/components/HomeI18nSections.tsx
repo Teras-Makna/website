@@ -31,12 +31,12 @@ export function I18nBeliefsList() {
       {beliefs.map((b) => (
         <article
           key={b.number}
-          className="grid grid-cols-1 gap-3 py-6 sm:grid-cols-12 sm:items-baseline sm:gap-6 sm:py-7"
+          className="flex items-baseline gap-5 py-6 sm:gap-6 sm:py-7"
         >
-          <span className="font-sans text-sm font-semibold tabular-nums tracking-[0.08em] text-[var(--accent-gold-ink)] sm:col-span-2">
+          <span className="shrink-0 font-sans text-sm font-semibold tabular-nums tracking-[0.08em] text-[var(--accent-gold-ink)]">
             {b.number}
           </span>
-          <div className="sm:col-span-10">
+          <div className="min-w-0 flex-1">
             <h3 className="font-serif text-2xl font-semibold text-[var(--text-primary)]">
               {b.title}
             </h3>

@@ -108,6 +108,36 @@
       "cultureSubtitle": "Dengar itu bagian dari belajar. Tanya itu bagian dari sumbangsih. Babagi pengalaman itu palita belajar bersama.",
       "culturePrimaryCta": "Gabung Paguyuban",
       "cultureSecondaryCta": "Liat Kegiatan"
+    },
+    "home": {
+      "beliefs": [
+        {
+          "number": "01",
+          "title": "Berharga Sejak Ada",
+          "text": "Tiap manusia berharga sejak dia ada di dunia — seng diukur dari ijazah, kedudukan, jabatan, hasil, atau keahlian yang dia pung."
+        },
+        {
+          "number": "02",
+          "title": "Bakat Tumbuh di Dia Pung Jalan",
+          "text": "Kemampuan diri seng salalu kaliatan dari awal. Ada yang dapa lewat jatuh bangun pengalaman, ada yang tumbuh lewat belajar, deng ada yang mekar waktu dikase tanah yang subur."
+        },
+        {
+          "number": "03",
+          "title": "Ilmu Seng Cuma di Bangku Sakola",
+          "text": "Pengalaman hidop, keahlian tangan, peka baca keadaan, daya cipta, deng renungan batin jua jadi guru yang berharga par pahami hidop."
+        },
+        {
+          "number": "04",
+          "title": "Tumbuh Bukang Perlombaan",
+          "text": "Tumbuh bukang tampat par baku balap, mar jalan par jadi orang yang makin sadar, matang, amanah, deng ringan tangan par bantu sasama."
+        },
+        {
+          "number": "05",
+          "title": "Makna Lebe Dari Hasil",
+          "text": "Kenal diri itu pintu maso, tumbuh itu laku tiap hari, deng kase manfaat par sasama deng samesta itu buah hidop yang bermakna."
+        }
+      ],
+      "vision": "Jadi rumah tumbuh bersama yang tabuka par sapa saja — tampat tiap orang belajar kenal diri, asah kemampuan, jaga budi pekerti, deng bakarya par kebaikan sasama deng pengabdian par Tuhan."
     }
   }
 }
