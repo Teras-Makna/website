@@ -71,7 +71,14 @@
     "stepLabel": "Langkah",
     "stageNote": "Pajalanan iko indak janjang nan kaku — satiok urang punyo irama jo jalannyo surang-surang.",
     "stagePrevAria": "Tahap sabalunnyo",
-    "stageNextAria": "Tahap sasudahnyo"
+    "stageNextAria": "Tahap sasudahnyo",
+    "graphMobileHeading": "Talusuri 7 Bidang & Cabangnyo",
+    "graphBranchesSuffix": "cabang bahasan",
+    "graphTitle": "Peta Keterhubungan Makna · 2 Lapis",
+    "graphHint": "Klik satiok bidang untuak malihek cabangnyo",
+    "graphBranchesIn": "Cabang di dalam",
+    "graphBackToMain": "Baliak ka pokok utamo",
+    "graphCrossDomain": "Tahubuang Lintas Bidang"
   },
   "nav": {
     "/": "Barando",
@@ -137,7 +144,48 @@
           "text": "Manganali diri adolah pintu masuak, tumbuah adolah laku sahari-hari, jo manyeba manfaat ka sasamo sarato alam semesta adolah buah hiduik nan bamakna."
         }
       ],
-      "vision": "Manjadi rumah tumbuah basamo nan tabukak untuak sia sajo — tampek satiok urang baraja manganali diri, maasah kamampuan, marawat budi pakarti, jo bakarya untuak kabaiakan sasamo sarato pangabdian ka Tuhan."
+      "vision": "Manjadi rumah tumbuah basamo nan tabukak untuak sia sajo — tampek satiok urang baraja manganali diri, maasah kamampuan, marawat budi pakarti, jo bakarya untuak kabaiakan sasamo sarato pangabdian ka Tuhan.",
+      "reflectiveQuestions": [
+        {
+          "id": "siapa-aku",
+          "question": "Sia sabananyo diri ambo?",
+          "resonance": "Di baliak tuntutan kaluarga, anggapan urang sabalah, jo gala nan manempel, satiok urang bahak punyo jeda nan tanang untuak mangana dirinyo nan sabana-bana.",
+          "tag": "Jati Diri"
+        },
+        {
+          "id": "potensi",
+          "question": "Apo bakat jo dayo nan sabananyo ambo punyo?",
+          "resonance": "Dayo jo bakat indak salalu tampak sajak mulo. Sabagian baru kalua katiko kito barani mancubo di tangah lingkungan nan angek jo saliang manopang.",
+          "tag": "Dayo Diri"
+        },
+        {
+          "id": "arah-hidup",
+          "question": "Apo nan sungguah-sungguah nio ambo karajoan dalam hiduik?",
+          "resonance": "Banyak urang manyimpan banyak pangatahuan, tapi alun sabananyo tau ka mano ka malangkah. Ota dari baragam suduik pandang mambantu manjanihan arah hiduik.",
+          "tag": "Arah"
+        },
+        {
+          "id": "otentik",
+          "question": "Baa ambo bisa batumbuah indak paralu jadi urang lain?",
+          "resonance": "Batumbuah bukan lomba maniru ukuaan sukses urang lain, malainkan laku marawat warno unik diri surang jo sihaik.",
+          "tag": "Kaunikan"
+        },
+        {
+          "id": "manfaat",
+          "question": "Baa kamampuan jo hiduik ambo bisa baguno untuak sasamo?",
+          "resonance": "Mangana diri adolah langkah mulo, batumbuah adolah pajalanannyo, jo mambao guno untuak sasamo sarato Tuhan adolah wujuik hiduik nan bamakna.",
+          "tag": "Bakti"
+        }
+      ],
+      "missions": [
+        "Manumbuahan kasadaran batapo bahargonyo mangana, badamai jo, sarato mangasah diri surang.",
+        "Mahadiaan barando nan taduh, tabukak, ramah untuak sadonyo, jo saliang mahormati — tampek sia pun laluaso manitipan buah pikia, kisa hiduik, sarato tanyo hatinyo.",
+        "Mampatamuan ilmu bangku kuliah, pangalaman sahari-hari, nalar ilmiah, ranuangan filsafat, ilmu jiwa, dayo cipta, jo laku batin dalam ota nan angek jo mambangun.",
+        "Manamani satiok urang mangana jo mangasah bakat, kacakapan, wataik, sarato arah hiduiknyo jo bapacik ka nilai-nilai katuhanan.",
+        "Manyaloan kabaranian basuaro jo mancipta, malahiaan karya, mambukak jalan karajo basamo, sarato maluehan paluang indak jo budaya saliang mahakimi.",
+        "Marawat kapadulian, kamatangan parangai, raso amanah, jo kasadaran untuak mahadiaan bakti nyato untuak sasamo sarato lingkungan sakitar.",
+        "Mahubuangan urang-urang dari barbagai daerah supayo lingka balaja jo gotong royong iko taruih hiduik dari wakatu ka wakatu."
+      ]
     }
   }
 }

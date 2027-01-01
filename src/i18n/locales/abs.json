@@ -71,7 +71,14 @@
     "stepLabel": "Langkah",
     "stageNote": "Perjalanan ini bukang tangga yang kaku — tiap orang ada irama deng jalan sandiri.",
     "stagePrevAria": "Tahap sabalum",
-    "stageNextAria": "Tahap barikut"
+    "stageNextAria": "Tahap barikut",
+    "graphMobileHeading": "Liat 7 Bidang & Cabangnya",
+    "graphBranchesSuffix": "cabang bahasan",
+    "graphTitle": "Peta Keterhubungan Makna · 2 Lapis",
+    "graphHint": "Klik tiap bidang par liat cabang-cabangnya",
+    "graphBranchesIn": "Cabang di dalam",
+    "graphBackToMain": "Bale ka pokok utama",
+    "graphCrossDomain": "Baku Sambung Lintas Bidang"
   },
   "nav": {
     "/": "Baranda",
@@ -137,7 +144,48 @@
           "text": "Kenal diri itu pintu maso, tumbuh itu laku tiap hari, deng kase manfaat par sasama deng samesta itu buah hidop yang bermakna."
         }
       ],
-      "vision": "Jadi rumah tumbuh bersama yang tabuka par sapa saja — tampat tiap orang belajar kenal diri, asah kemampuan, jaga budi pekerti, deng bakarya par kebaikan sasama deng pengabdian par Tuhan."
+      "vision": "Jadi rumah tumbuh bersama yang tabuka par sapa saja — tampat tiap orang belajar kenal diri, asah kemampuan, jaga budi pekerti, deng bakarya par kebaikan sasama deng pengabdian par Tuhan.",
+      "reflectiveQuestions": [
+        {
+          "id": "siapa-aku",
+          "question": "Sapa sebenarnya beta pung diri ini?",
+          "resonance": "Di balik tuntutan keluarga, anggapan tetangga, deng gelar yang menempel, tiap orang berhak ada jeda yang tenang par kenal dia pung diri yang sabanarnya.",
+          "tag": "Jati Diri"
+        },
+        {
+          "id": "potensi",
+          "question": "Apa bakat deng daya yang sabanarnya beta pung?",
+          "resonance": "Daya deng bakat seng salalu kaliatan dari awal. Sabagian baru muncul waktu katong barani coba di tangah lingkungan yang hangat deng baku dukung.",
+          "tag": "Daya Diri"
+        },
+        {
+          "id": "arah-hidup",
+          "question": "Apa yang sungguh-sungguh beta mau bikin dalam hidop?",
+          "resonance": "Banya orang simpan banya pengetahuan, mar balum sabanarnya tau pi mana mau malangkah. Bacarita dari baragam sudut pandang bantu kase jernih arah hidop.",
+          "tag": "Arah"
+        },
+        {
+          "id": "otentik",
+          "question": "Bagemana beta bisa tumbuh tanpa harus jadi orang laeng?",
+          "resonance": "Tumbuh bukang perlombaan tiru ukuran sukses orang laeng, mar laku jaga warna unik diri sandiri deng sehat.",
+          "tag": "Keunikan"
+        },
+        {
+          "id": "manfaat",
+          "question": "Bagemana kemampuan deng beta pung hidop bisa berguna par sasama?",
+          "resonance": "Kenal diri itu langkah awal, tumbuh itu dia pung perjalanan, deng kase guna par sasama deng Tuhan itu wujud hidop yang bermakna.",
+          "tag": "Bakti"
+        }
+      ],
+      "missions": [
+        "Bikin tumbuh kesadaran betapa berharganya kenal, badamai deng, deng asah diri sandiri.",
+        "Kase hadir baranda yang teduh, tabuka, ramah par samua, deng baku hormati — tampat sapa saja bebas titip buah pikir, cerita hidop, deng pertanyaan dia pung hati.",
+        "Baku dapa ilmu bangku kuliah, pengalaman tiap hari, akal sehat, renungan filsafat, ilmu jiwa, daya cipta, deng laku batin dalam bacarita yang hangat deng membangun.",
+        "Tamani tiap orang kenal deng asah bakat, keahlian, watak, deng arah dia pung hidop deng bapegang di nilai-nilai ketuhanan.",
+        "Kasnyala keberanian basuara deng bacipta, lahirkan karya, buka jalan kerja sama, deng parluas peluang tanpa budaya baku hakimi.",
+        "Jaga kepedulian, kematangan sikap, rasa amanah, deng kesadaran par kase hadir bakti nyata par sasama deng lingkungan sakitar.",
+        "Kasambung warga dari baragam daerah supaya lingkar belajar deng baku bantu ini tarus hidop dari waktu ka waktu."
+      ]
     }
   }
 }

@@ -71,7 +71,14 @@
     "stepLabel": "Langkah",
     "stageNote": "Parjalanan tuh dia tangga je kaku — gagenep oloh aton irama tuntang jalane kabuat.",
     "stagePrevAria": "Tahap sahindai",
-    "stageNextAria": "Tahap limbah tuh"
+    "stageNextAria": "Tahap limbah tuh",
+    "graphMobileHeading": "Ite 7 Bidang & Cabange",
+    "graphBranchesSuffix": "cabang bahasan",
+    "graphTitle": "Peta Kahubungan Makna · 2 Lapis",
+    "graphHint": "Klik gagenep bidang uka mite cabange",
+    "graphBranchesIn": "Cabang huang",
+    "graphBackToMain": "Buli akan pokok utama",
+    "graphCrossDomain": "Tahubung Lintas Bidang"
   },
   "nav": {
     "/": "Baranda",
@@ -137,7 +144,48 @@
           "text": "Mangatawan arep te lawang tamang, tumbuh te laku gagenep andau, tuntang manyabar manfaat akan oloh beken tuntang samandiai kalunen te buah pambelom je bamakna."
         }
       ],
-      "vision": "Jadi huma tumbuh haya-hayak je taungkap akan eweh bewei — eka gagenep oloh balajar mangatawan arep, mangasah kapintar, marawat budi pakerti, tuntang bakarya uka kabajik oloh beken tuntang bakti akan Hatalla."
+      "vision": "Jadi huma tumbuh haya-hayak je taungkap akan eweh bewei — eka gagenep oloh balajar mangatawan arep, mangasah kapintar, marawat budi pakerti, tuntang bakarya uka kabajik oloh beken tuntang bakti akan Hatalla.",
+      "reflectiveQuestions": [
+        {
+          "id": "siapa-aku",
+          "question": "Eweh sabujure arepku?",
+          "resonance": "Hong likut tuntutan kaluarga, sangkaan oloh sakitar, tuntang galar je manempel, gagenep oloh barhak aton jeda je tanang uka mangatawan arepe je sabujur-bujure.",
+          "tag": "Jati Arep"
+        },
+        {
+          "id": "potensi",
+          "question": "Narai bakat tuntang daya je sabujure aton hong aku?",
+          "resonance": "Daya tuntang bakat dia satalus gitan bara mula. Sabagian taheta tarampak wayah itah barani manyoba hong tangah lingkungan je hangat tuntang saling manupang.",
+          "tag": "Daya Arep"
+        },
+        {
+          "id": "arah-hidup",
+          "question": "Narai je bujur-bujur handak ilakuiku huang pambelom?",
+          "resonance": "Areh oloh manyimpan areh pangatawan, tapi hindai bujur-bujur katawan akan kueh handak malangkah. Panderan bara baragam sudut pandang mandohop mambarasih arah pambelom.",
+          "tag": "Arah"
+        },
+        {
+          "id": "otentik",
+          "question": "Kilen aku tau tumbuh tanpa harus jadi oloh beken?",
+          "resonance": "Tumbuh beken parlombaan maniru ukuran sukses oloh beken, tapi laku marawat warna unik arep kabuat dengan sehat.",
+          "tag": "Kaunikan"
+        },
+        {
+          "id": "manfaat",
+          "question": "Kilen kapintar tuntang pambelomku tau baguna akan oloh beken?",
+          "resonance": "Mangatawan arep te langkah mula, tumbuh te parjalanane, tuntang mimbit guna akan oloh beken tuntang Hatalla te wujud pambelom je bamakna.",
+          "tag": "Bakti"
+        }
+      ],
+      "missions": [
+        "Manumbuhkan kasadaran kilen baragae mangatawan, badamai dengan, tuntang mangasah arep kabuat.",
+        "Mahadirkan baranda je teduh, taungkap, ramah akan samandiai, tuntang saling mahormati — eka eweh bewei lapang manitip buah pikir, kisah pambelom, tuntang panisek ateie.",
+        "Mandapukan ilmu bangku kuliah, pangalaman gagenep andau, nalar ilmiah, ranungan filsafat, ilmu jiwa, daya cipta, tuntang laku batin huang panderan je hangat tuntang mandukung.",
+        "Mangawani gagenep oloh mangatawan tuntang mangasah bakat, kapintar, watak, tuntang arah pambelome dengan bapegang hong nilai-nilai kahatallaan.",
+        "Manyalakan kabarani basuara tuntang mancipta, malahirkan karya, mangungkab jalan gawi haya-hayak, tuntang mamparluas paluang tanpa budaya saling mahakimi.",
+        "Marawat kapadulian, kamatangan sikap, rasa amanah, tuntang kasadaran uka mahadirkan bakti nyata akan oloh beken tuntang lingkungan sakitar.",
+        "Manyambung warga bara baragam daerah uka lingkar balajar tuntang hadohop haya-hayak tuh tarus belom bara wayah akan wayah."
+      ]
     }
   }
 }

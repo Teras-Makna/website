@@ -15,6 +15,7 @@ import {
   type GraphNode,
   type GraphSubNode,
 } from "@/config/site";
+import { useLocale } from "@/i18n/LocaleProvider";
 
 const categoryMeta: Record<
   GraphNode["category"],
@@ -77,6 +78,16 @@ interface PositionedNode extends GraphNode {
 }
 
 export function KnowledgeGraph() {
+  const { dict } = useLocale();
+  const ui = dict.ui as typeof dict.ui & {
+    graphMobileHeading?: string;
+    graphBranchesSuffix?: string;
+    graphTitle?: string;
+    graphHint?: string;
+    graphBranchesIn?: string;
+    graphBackToMain?: string;
+    graphCrossDomain?: string;
+  };
   const { nodes, edges } = siteConfig.graph;
 
   const [activeParentId, setActiveParentId] = useState<string>("kesadaran");
@@ -245,7 +256,7 @@ export function KnowledgeGraph() {
       <div className="space-y-3 md:hidden">
         <div className="flex items-center gap-2 font-sans text-xs font-semibold uppercase tracking-[0.14em] text-[var(--accent-gold-ink)]">
           <Share2 className="h-3.5 w-3.5" aria-hidden="true" />
-          Jelajahi 7 Bidang &amp; Cabangnya
+          {ui.graphMobileHeading ?? "Jelajahi 7 Bidang & Cabangnya"}
         </div>
         {positionedNodes.map((node) => {
           const isOpen = node.id === activeParentId;
@@ -277,7 +288,7 @@ export function KnowledgeGraph() {
                       {node.label}
                     </div>
                     <div className="text-xs text-[var(--text-muted)]">
-                      {node.positionedChildren.length} cabang bahasan
+                      {node.positionedChildren.length} {ui.graphBranchesSuffix ?? "cabang bahasan"}
                     </div>
                   </div>
                 </div>
@@ -343,10 +354,10 @@ export function KnowledgeGraph() {
           <div className="mb-3 flex flex-wrap items-center justify-between gap-2 text-xs">
             <span className="inline-flex items-center gap-1.5 font-sans font-semibold uppercase tracking-[0.14em] text-[var(--accent-gold-ink)]">
               <Share2 className="h-3.5 w-3.5" aria-hidden="true" />
-              Peta Keterhubungan Makna · 2 Lapis
+              {ui.graphTitle ?? "Peta Keterhubungan Makna · 2 Lapis"}
             </span>
             <span className="text-[var(--text-muted)]">
-              Klik tiap bidang untuk melihat cabang bahasannya
+              {ui.graphHint ?? "Klik tiap bidang untuk melihat cabang bahasannya"}
             </span>
           </div>
 
@@ -754,7 +765,7 @@ export function KnowledgeGraph() {
                   <div className="mb-2.5 flex items-center justify-between gap-2">
                     <span className="flex items-center gap-1.5 font-sans text-xs font-semibold uppercase tracking-[0.12em] text-[var(--accent-gold-ink)]">
                       <GitBranch className="h-3.5 w-3.5" aria-hidden="true" />
-                      Cabang di dalam {activeParent.label}
+                      {ui.graphBranchesIn ?? "Cabang di dalam"} {activeParent.label}
                     </span>
                     {activeSub && (
                       <button
@@ -762,7 +773,7 @@ export function KnowledgeGraph() {
                         onClick={() => setActiveSubId(null)}
                         className="text-xs text-[var(--text-muted)] underline-offset-4 hover:text-[var(--accent-gold-ink)] hover:underline"
                       >
-                        Kembali ke topik utama
+                        {ui.graphBackToMain ?? "Kembali ke topik utama"}
                       </button>
                     )}
                   </div>
@@ -819,7 +830,7 @@ export function KnowledgeGraph() {
                       className="h-3.5 w-3.5 text-[var(--accent-gold-ink)]"
                       aria-hidden="true"
                     />
-                    Terhubung Lintas Bidang ({activeConnections.length})
+                    {ui.graphCrossDomain ?? "Terhubung Lintas Bidang"} ({activeConnections.length})
                   </div>
                   <div className="flex flex-wrap gap-1.5">
                     {activeConnections.map((conn) => (

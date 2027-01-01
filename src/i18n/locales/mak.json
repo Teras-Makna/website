@@ -71,7 +71,14 @@
     "stepLabel": "Langkah",
     "stageNote": "Jappa inne teai tukakang kaku — tunggala' tau nia' irama siagang aganna.",
     "stagePrevAria": "Tahap riolona",
-    "stageNextAria": "Tahap bokoana"
+    "stageNextAria": "Tahap bokoana",
+    "graphMobileHeading": "Cini' 7 Bidang & Cabangna",
+    "graphBranchesSuffix": "cabang bahasan",
+    "graphTitle": "Peta Passambung Makna · 2 Lapis",
+    "graphHint": "Klik tunggala' bidang untu' cini' cabangna",
+    "graphBranchesIn": "Cabang ri lalanna",
+    "graphBackToMain": "Ammotere' ri pokok utama",
+    "graphCrossDomain": "Assambung Lintas Bidang"
   },
   "nav": {
     "/": "Baranda",
@@ -137,7 +144,48 @@
           "text": "Angngassengi kale iami pakkebu' tama, tuwo iami ampe allo-allo, siagang a'bage manfa' ri sikamma taua siagang linoa iami bua katallassang iya niaka' battuanna."
         }
       ],
-      "vision": "A'jari balla' tuwo siagang iya tassungke untu' inai-inai — tampang tunggala' tau appilajara' angngassengi kale, angngasah kakacarang, anjagai budi pakerti, siagang a'karya untu' kabajikang sikamma taua siagang pangabdian ri Karaeng."
+      "vision": "A'jari balla' tuwo siagang iya tassungke untu' inai-inai — tampang tunggala' tau appilajara' angngassengi kale, angngasah kakacarang, anjagai budi pakerti, siagang a'karya untu' kabajikang sikamma taua siagang pangabdian ri Karaeng.",
+      "reflectiveQuestions": [
+        {
+          "id": "siapa-aku",
+          "question": "Inai sitojenna kaleku?",
+          "resonance": "Ri bokoa tuntutang kaluarga, pikkirang pabbanua siagang galar iya nia'a ri kalena, tunggala' tau nia' haki'na ammake jeda iya tangkasa' untu' angngassengi kalena sitojenna.",
+          "tag": "Jati Kale"
+        },
+        {
+          "id": "potensi",
+          "question": "Apa bakat siagang daya iya sitojenna kupunnai?",
+          "resonance": "Daya siagang bakat tena tette' nicini' battu appammulana. Sabagian beru battu wattu barani'ki' ancoba ri tangnga lingkungan iya baji'a siagang saling antulung.",
+          "tag": "Daya Kale"
+        },
+        {
+          "id": "arah-hidup",
+          "question": "Apa iya sitojenna erok kugaukang lalang ri katallassang?",
+          "resonance": "Jai tau anyimpa' jai panngassengang, mingka tenapa naasseng sitojenna kemae erok a'jappa. A'bicara battu rupa-rupa paitang antulung a'jari tangkasa' arah katallassang.",
+          "tag": "Arah"
+        },
+        {
+          "id": "otentik",
+          "question": "Ante'kamma akkullea' tuwo tena naperlu a'jari tau maraeng?",
+          "resonance": "Tuwo teai parlumbaang aniru sukkara' suksésna tau maraenga, mingka ampe anjagai warna unik kale baji'.",
+          "tag": "Kaunikan"
+        },
+        {
+          "id": "manfaat",
+          "question": "Ante'kamma kakacarang siagang katallassangku akkulle baguna untu' sikamma taua?",
+          "resonance": "Angngassengi kale iami langkah appammula, tuwo iami jappana, siagang assare guna untu' sikamma taua siagang Karaeng iami rupa katallassang iya niaka' battuanna.",
+          "tag": "Bakti"
+        }
+      ],
+      "missions": [
+        "Patuwo kasadaran ante'kamma niangga'na angngassengi, badamai siagang, siagang angngasah kale.",
+        "Assadiyai baranda iya tena'a, tassungke, ramé untu' sikontu tau, siagang saling pakalebbi' — tampang inai-inai bebas assare buah pikkiri', carita katallassang, siagang pakkuta'nang atina.",
+        "Pasambung panngassengang bangku kuliah, pangalamang allo-allo, nalar ilmiah, a'pikkiri' filsafat, ilmu jiwa, daya cipta, siagang laku batin lalang ri a'bicaraang iya baji' siagang ammbangun.",
+        "Assingara'i tunggala' tau angngassengi siagang angngasah bakat, kakacarang, watak, siagang arah katallassangna siagang ammake nilai-nilai kakaraengang.",
+        "Panyala kabaraniang a'bicara siagang ancipta, a'pajaji karya, assungke agang a'jama siagang, siagang paluwa' paluang tena ada' saling ahakimi.",
+        "Anjagai kapaduliang, kamatangngang sikap, rasa amanah, siagang kasadaran untu' assare bakti nyata untu' sikamma taua siagang lingkungan ri tampangna.",
+        "Pasambung warga battu rupa-rupa daerah sollanna lingkar appilajara' siagang gotong royong inne tette' tuwo battu wattu mange ri wattu."
+      ]
     }
   }
 }

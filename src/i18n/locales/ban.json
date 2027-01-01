@@ -71,7 +71,14 @@
     "stepLabel": "Tindakan",
     "stageNote": "Pamargi puniki nenten undagan sane kaku — sabilang jadma madue irama lan margi soang-soang.",
     "stagePrevAria": "Undagan sadurungne",
-    "stageNextAria": "Undagan selanturne"
+    "stageNextAria": "Undagan selanturne",
+    "graphMobileHeading": "Siksik 7 Wewidangan & Cabangne",
+    "graphBranchesSuffix": "cabang baosan",
+    "graphTitle": "Peta Pasambungan Makna · 2 Lapis",
+    "graphHint": "Klik sabilang wewidangan anggen nyingakin cabangne",
+    "graphBranchesIn": "Cabang ring tengah",
+    "graphBackToMain": "Mawali ka pokok utama",
+    "graphCrossDomain": "Nyambung Lintas Wewidangan"
   },
   "nav": {
     "/": "Amben",
@@ -137,7 +144,48 @@
           "text": "Uning ring raga inggih punika kori pangawit, tumuwuh inggih punika laku sarahina, miwah ngwetuang guna majeng ring sasama miwah jagate inggih punika wohing urip sane mamakna."
         }
       ],
-      "vision": "Dados umah tumuwuh sareng sane mabuka majeng ring sira kewanten — genah sabilang jadma malajah uning ring raga, ngasah kawagedan, miara budi pekerti, miwah makarya anggen kabecikan sasama taler pangabaktian ring Ida Sang Hyang Widhi."
+      "vision": "Dados umah tumuwuh sareng sane mabuka majeng ring sira kewanten — genah sabilang jadma malajah uning ring raga, ngasah kawagedan, miara budi pekerti, miwah makarya anggen kabecikan sasama taler pangabaktian ring Ida Sang Hyang Widhi.",
+      "reflectiveQuestions": [
+        {
+          "id": "siapa-aku",
+          "question": "Sira sujatine tiang puniki?",
+          "resonance": "Ring ungkurin panyuwunan kulawarga, pamineh pisaga, miwah gelar sane nempel, sabilang jadma madue hak ngrereh galah sane degdeg mangda prasida uning ring deweknyane sane sujati.",
+          "tag": "Jati Raga"
+        },
+        {
+          "id": "potensi",
+          "question": "Napi bakat miwah daya sane sujatine tiang madue?",
+          "resonance": "Daya miwah bakat nenten satata kacingak saking pangawit. Pahanipun wau medal ritatkala iraga purun nyoba ring genah sane anget miwah saling tunjang.",
+          "tag": "Daya Raga"
+        },
+        {
+          "id": "arah-hidup",
+          "question": "Napi sane sujati kayunang tiang ring urip puniki?",
+          "resonance": "Akeh jadma nyimpen kaweruhan sane jimbar, nanging durung sujati uning kija pacang mamargi. Bebaosan saking makudang pamineh wantu ngajernihang arah urip.",
+          "tag": "Arah"
+        },
+        {
+          "id": "otentik",
+          "question": "Sapunapi tiang prasida tumuwuh tanpa patut dados anak lianan?",
+          "resonance": "Tumuwuh nenten lomba niruk sikut kasuksesan anak lianan, nanging laku miara warnan raga sane unik antuk becik.",
+          "tag": "Kaunikan"
+        },
+        {
+          "id": "manfaat",
+          "question": "Sapunapi kawikanan miwah urip tiang prasida maguna majeng ring sasama?",
+          "resonance": "Uning ring raga inggih punika tindakan pangawit, tumuwuh inggih punika pamargine, miwah ngaturang guna majeng ring sasama taler Ida Sang Hyang Widhi inggih punika wujud urip sane mamakna.",
+          "tag": "Bakti"
+        }
+      ],
+      "missions": [
+        "Numuwuhang rasa eling indik sapunapi majina uning ring raga, rukun, miwah ngasah deweknyane.",
+        "Ngawentenang amben sane teduh, mabuka, grapyak majeng ring makasami, miwah saling ajenin — genah sira manten bebas nitipang pamineh, satua urip, taler pitaken manahnyane.",
+        "Matemuang kaweruhan pawiyatan, pangalaman sarahina, nalar ilmiah, pamineh filsafat, kaweruhan jiwa, daya cipta, miwah laku batin ring bebaosan sane anget miwah ngwangun.",
+        "Nyarengin sabilang jadma uning miwah ngasah bakat, kawikanan, watek, taler arah uripnyane antuk ngagem nilai-nilai kapracayan ring Ida Sang Hyang Widhi.",
+        "Ngauripang rasa wanen masuara miwah nyipta, ngasilang karya, ngungkab margi makarya sareng, taler ngajimbarang galah tanpa adat saling nyalahang.",
+        "Miara rasa rungu, kadewasan parilaksana, rasa amanah, miwah rasa eling mangda prasida ngaturang bakti nyata majeng ring sasama taler palemahan sakiwa-tengen.",
+        "Nyambungang krama saking makudang wewidangan mangda pasamuan mlajah miwah gotong royong puniki satata urip saking galah ka galah."
+      ]
     }
   }
 }

@@ -71,7 +71,14 @@
     "stepLabel": "Langkah",
     "stageNote": "Lelampahan menika sanes undhak-undhakan ingkang kaku — saben tiyang gadhah wirama lan marginipun piyambak-piyambak.",
     "stagePrevAria": "Tataran saderengipun",
-    "stageNextAria": "Tataran salajengipun"
+    "stageNextAria": "Tataran salajengipun",
+    "graphMobileHeading": "Tliti 7 Bidang & Cabangipun",
+    "graphBranchesSuffix": "cabang rembug",
+    "graphTitle": "Peta Sesambungan Makna · 2 Lapis",
+    "graphHint": "Klik saben bidang kangge mirsani cabangipun",
+    "graphBranchesIn": "Cabang ing lebet",
+    "graphBackToMain": "Wangsul dhateng pokok utama",
+    "graphCrossDomain": "Sesambungan Lintas Bidang"
   },
   "nav": {
     "/": "Kaca Utama",
@@ -137,7 +144,48 @@
           "text": "Ngenali dhiri menika kori mlebet, ngrembaka menika laku saben dinten, lan nyebar paedah dhateng sesami sarta jagad menika wohing gesang ingkang gadhah makna."
         }
       ],
-      "vision": "Dados griya ngrembaka sesarengan ingkang tinarbuka kangge sinten kemawon — papan saben tiyang sinau ngenali dhiri, ngasah kaprigelan, njagi budi pekerti, lan makarya kangge kasaenan sesami sarta ngabdi dhateng Gusti."
+      "vision": "Dados griya ngrembaka sesarengan ingkang tinarbuka kangge sinten kemawon — papan saben tiyang sinau ngenali dhiri, ngasah kaprigelan, njagi budi pekerti, lan makarya kangge kasaenan sesami sarta ngabdi dhateng Gusti.",
+      "reflectiveQuestions": [
+        {
+          "id": "siapa-aku",
+          "question": "Sinten sajatosipun kula menika?",
+          "resonance": "Ing wingkingipun panyuwunan kulawarga, panganggep tangga tepalih, kaliyan sesebutan ingkang tumempel, saben tiyang gadhah hak nglampahi wekdal kendel ingkang ayem kangge nepangi pribadinipun ingkang sajatosipun.",
+          "tag": "Jati Dhiri"
+        },
+        {
+          "id": "potensi",
+          "question": "Punapa bakat kaliyan daya ingkang sajatosipun kula gadhah?",
+          "resonance": "Daya kaliyan bakat mboten tansah katingal wiwit rumiyin. Saperangan nembe katingal nalika kita purun nyobi ing papan ingkang guyub, anget, kaliyan sami nyengkuyung.",
+          "tag": "Daya Dhiri"
+        },
+        {
+          "id": "arah-hidup",
+          "question": "Punapa ingkang saestu kula kepengin tindakaken ing gesang menika?",
+          "resonance": "Kathah tiyang nyimpen kawruh ingkang wiyar, nanging dereng saestu mangertos badhe mlampah dhateng pundi. Wawan rembug saking maneka warni pamawas mbiyantu mbeningaken arah gesang.",
+          "tag": "Arah"
+        },
+        {
+          "id": "otentik",
+          "question": "Kados pundi kula saged ngrembaka tanpa kedah dados tiyang sanes?",
+          "resonance": "Ngrembaka sanes lomba niruk ukuran kabegjanipun tiyang sanes, nanging laku ngrawat warni ingkang mligi saking pribadinipun piyambak kanthi saras.",
+          "tag": "Kamligèn"
+        },
+        {
+          "id": "manfaat",
+          "question": "Kados pundi kasagedan kaliyan gesang kula saged migunani tumrap sesami?",
+          "resonance": "Nepangi dhiri menika langkah wiwitan, ngrembaka menika lelampahanipun, dene ngaturaken guna tumrap sesami kaliyan Gusti Allah menika wujud gesang ingkang nggadhahi makna.",
+          "tag": "Bakti"
+        }
+      ],
+      "missions": [
+        "Nuwuhaken kasadharan sepinten ageng ajinipun nepangi, rukun kaliyan, sarta ngasah pribadinipun piyambak.",
+        "Nggayuh griya ingkang ayom, tinarbuka, sumeh tumrap sedaya, kaliyan sami ngurmati — papan sinten kemawon saged ngaturaken gagasan, cariyos gesang, sarta pitakenan manahipun kanthi lega.",
+        "Pinanggihaken kawruh bangku pawiyatan, pangalaman saben dinten, nalar ilmiah, pangangen filsafat, kawruh jiwa, daya cipta, kaliyan laku batin ing wawan rembug ingkang anget sarta mbangun.",
+        "Ngancani saben tiyang nepangi kaliyan ngasah bakat, kaprigelan, watak, sarta arah gesangipun kanthi nyepeng nilai-nilai kapitadosan dhateng Gusti.",
+        "Murubaken kawanen matur kaliyan nyipta, nglairaken karya, mbikak margi makarya sesarengan, sarta njembaraken kalodhangan tanpa adat sami ngadili.",
+        "Ngrawat raos preduli, kadewasan solah bawa, raos amanah, kaliyan kasadharan kangge andum bakti nyata tumrap sesami sarta wewengkon sakiwa-tengenipun.",
+        "Nyambungaken warga saking maneka warni tlatah supados pakempalan sinau kaliyan gotong royong menika tansah gesang saking wekdal dhateng wekdal."
+      ]
     }
   }
 }

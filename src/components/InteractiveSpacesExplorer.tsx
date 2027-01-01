@@ -168,15 +168,18 @@ function InteractiveSpacesInner() {
   );
 }
 
+function SpacesFallback() {
+  const { dict } = useLocale();
+  return (
+    <div className="surface-card rounded-3xl p-8 text-sm text-[var(--text-muted)]">
+      {dict.ui.spacesLoading ?? "Memuat ruang pertumbuhan..."}
+    </div>
+  );
+}
+
 export function InteractiveSpacesExplorer() {
   return (
-    <Suspense
-      fallback={
-        <div className="surface-card rounded-3xl p-8 text-sm text-[var(--text-muted)]">
-          Memuat ruang pertumbuhan...
-        </div>
-      }
-    >
+    <Suspense fallback={<SpacesFallback />}>
       <InteractiveSpacesInner />
     </Suspense>
   );

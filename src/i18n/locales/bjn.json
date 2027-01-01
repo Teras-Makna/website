@@ -71,7 +71,14 @@
     "stepLabel": "Langkah",
     "stageNote": "Parjalanan ini kada tangga nang kaku — saban urang baisi irama wan jalannya saurang.",
     "stagePrevAria": "Tahap sabalumnya",
-    "stageNextAria": "Tahap salanjutnya"
+    "stageNextAria": "Tahap salanjutnya",
+    "graphMobileHeading": "Tiliki 7 Bidang & Cabangnya",
+    "graphBranchesSuffix": "cabang bahasan",
+    "graphTitle": "Peta Katatautan Makna · 2 Lapis",
+    "graphHint": "Klik saban bidang gasan maitihi cabangnya",
+    "graphBranchesIn": "Cabang di dalam",
+    "graphBackToMain": "Babulik ka pokok utama",
+    "graphCrossDomain": "Tahubung Lintas Bidang"
   },
   "nav": {
     "/": "Baranda",
@@ -137,7 +144,48 @@
           "text": "Manganali diri adalah lawang masuk, tumbuh adalah laku sahari-hari, wan manyabar manfaat gasan sasama sarta samasta adalah buah hidup nang bamakna."
         }
       ],
-      "vision": "Manjadi rumah tumbuh baimbai nang tabuka gasan siapa haja — wadah saban urang balajar manganali diri, maasah kabisaan, marawat budi pakarti, wan bakarya gasan kabaikan sasama sarta pangabdian ka Tuhan."
+      "vision": "Manjadi rumah tumbuh baimbai nang tabuka gasan siapa haja — wadah saban urang balajar manganali diri, maasah kabisaan, marawat budi pakarti, wan bakarya gasan kabaikan sasama sarta pangabdian ka Tuhan.",
+      "reflectiveQuestions": [
+        {
+          "id": "siapa-aku",
+          "question": "Siapa sabujurnya diriku?",
+          "resonance": "Di balakang tuntutan kaluarga, anggapan tatangga, wan galar nang manampil, saban urang bahak baisi waktu ranung nang tanang gasan manganali dirinya nang sabujur-bujurnya.",
+          "tag": "Jati Diri"
+        },
+        {
+          "id": "potensi",
+          "question": "Apa bakat wan daya nang sabujurnya ku baisi?",
+          "resonance": "Daya wan bakat kada salalu talihat mulai pamulaan. Sabagian hanyar cangul wayah kita wani mancubai di tangah lingkungan nang hangat wan saling manupang.",
+          "tag": "Daya Diri"
+        },
+        {
+          "id": "arah-hidup",
+          "question": "Apa nang bujur-bujur handak kugawi dalam hidup?",
+          "resonance": "Banyak urang manyimpan banyak pangatahuan, tagal balum bujur-bujur tahu ka mana handak malangkah. Panderan dari baragam sudut pandang mambantu manjarinihakan arah hidup.",
+          "tag": "Arah"
+        },
+        {
+          "id": "otentik",
+          "question": "Kayapa aku kawa tumbuh kada harus jadi urang lain?",
+          "resonance": "Tumbuh lain palumbaan maniru ukuran sukses urang lain, tagal laku marawat warna unik diri saurang lawan sihat.",
+          "tag": "Kaunikan"
+        },
+        {
+          "id": "manfaat",
+          "question": "Kayapa kamampuan wan hidupku kawa baguna gasan sasama?",
+          "resonance": "Manganali diri adalah langkah pamulaan, tumbuh adalah parjalanannya, wan mambawa guna gasan sasama sarata Tuhan adalah wujud hidup nang bamakna.",
+          "tag": "Bakti"
+        }
+      ],
+      "missions": [
+        "Manumbuhakan kasadaran kayapa baharganya manganali, badamai lawan, wan mangasah diri saurang.",
+        "Mahadirakan surambi nang taduh, tabuka, ramah gasan barataan, wan saling mahurmati — wadah siapa haja laluasa manitipakan buah pikir, kisah hidup, sarata patakunan hatinya.",
+        "Mampatamuakan ilmu bangku kuliah, pangalaman sahari-hari, nalar ilmiah, ranungan filsafat, ilmu jiwa, daya cipta, wan laku batin dalam panderan nang hangat wan mambangun.",
+        "Mangawani saban urang manganali wan mangasah bakat, kacakapan, watak, sarata arah hidupnya lawan bapigang ka nilai-nilai katuhanan.",
+        "Manyalaakan kawani basuara wan mancipta, malahiraakan karya, mambuka jalan gawi baimbai, sarata maluasakan paluang kada lawan budaya saling mahakimi.",
+        "Marawat kapadulian, kamatangan sikap, rasa amanah, wan kasadaran gasan mahadirakan bakti nyata gasan sasama sarata lingkungan sakitaran.",
+        "Mahubungakan warga dari barbagai daerah supaya lingkar balajar wan gotong royong ini tarus hidup dari waktu ka waktu."
+      ]
     }
   }
 }

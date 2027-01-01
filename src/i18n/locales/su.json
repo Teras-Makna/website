@@ -71,7 +71,14 @@
     "stepLabel": "Lengkah",
     "stageNote": "Lalampahan ieu sanes tangga anu kaku — saban jalmi gaduh wirahma sareng jalanna masing-masing.",
     "stagePrevAria": "Tahap samemehna",
-    "stageNextAria": "Tahap salajengna"
+    "stageNextAria": "Tahap salajengna",
+    "graphMobileHeading": "Paluruh 7 Widang & Cabangna",
+    "graphBranchesSuffix": "cabang bahasan",
+    "graphTitle": "Peta Hubungan Makna · 2 Lapis",
+    "graphHint": "Klik saban widang kanggo ningali cabangna",
+    "graphBranchesIn": "Cabang di jero",
+    "graphBackToMain": "Balik ka jejer utama",
+    "graphCrossDomain": "Nyambung Lintas Widang"
   },
   "nav": {
     "/": "Tepas",
@@ -137,7 +144,48 @@
           "text": "Wanoh ka diri mangrupikeun panto lebet, tumuwuh mangrupikeun laku sapopoe, sareng nyebarkeun mangpaat ka sasama katut alam dunya mangrupikeun buah hirup anu gaduh makna."
         }
       ],
-      "vision": "Janten bumi tumuwuh babarengan anu tinarbuka kanggo saha bae — tempat saban jalmi diajar wanoh ka diri, ngasah kamampuh, ngarawat budi pekerti, sareng nyipta karya pikeun kahadean sasama katut pangabdian ka Gusti."
+      "vision": "Janten bumi tumuwuh babarengan anu tinarbuka kanggo saha bae — tempat saban jalmi diajar wanoh ka diri, ngasah kamampuh, ngarawat budi pekerti, sareng nyipta karya pikeun kahadean sasama katut pangabdian ka Gusti.",
+      "reflectiveQuestions": [
+        {
+          "id": "siapa-aku",
+          "question": "Saha saleresna diri abdi?",
+          "resonance": "Di tukangeun pamenta kulawargi, anggapan tatangga, sareng gelar anu napel, saban jalmi gaduh hak nampi waktos reureuh anu tenang kanggo mikawanoh dirina anu saleresna.",
+          "tag": "Jati Diri"
+        },
+        {
+          "id": "potensi",
+          "question": "Naon bakat sareng tanaga anu saleresna abdi gaduh?",
+          "resonance": "Daya sareng bakat teu salamina katingali ti kawit. Sabagian kakara mucunghul nalika urang wani nyobi di tengah lingkungan anu haneut sareng silih rojong.",
+          "tag": "Daya Diri"
+        },
+        {
+          "id": "arah-hidup",
+          "question": "Naon anu leres-leres hoyong dipilampah dina hirup abdi?",
+          "resonance": "Seueur jalmi nyimpen seueur elmu, namung teu acan leres-leres terang ka mana kedah ngalengkah. Wangkongan tina rupa-rupa sawangan ngabantos ngajernihkeun arah hirup.",
+          "tag": "Arah"
+        },
+        {
+          "id": "otentik",
+          "question": "Kumaha abdi tiasa tumuwuh teu kedah janten jalmi sanes?",
+          "resonance": "Tumuwuh sanes pasanggiri nurutan takeran kasuksesan jalmi sanes, namung laku miara warna unik diri sorangan kalawan sehat.",
+          "tag": "Kaunikan"
+        },
+        {
+          "id": "manfaat",
+          "question": "Kumaha kamampuh sareng hirup abdi tiasa mangpaat kanggo sasama?",
+          "resonance": "Mikawanoh diri nyaeta lengkah kawitan, tumuwuh nyaeta lalampahanana, sareng masihan mangpaat kanggo sasama katut Gusti nyaeta wujud hirup anu gaduh makna.",
+          "tag": "Bakti"
+        }
+      ],
+      "missions": [
+        "Numuwuhkeun kasadaran kumaha ajenna mikawanoh, rukun sareng, katut ngasah diri sorangan.",
+        "Ngahadirkeun tepas anu iuh, tinarbuka, somah kanggo sadayana, sareng silih ajenan — tempat saha wae laluasa nitipkeun buah pikir, carita hirup, katut pananya manahna.",
+        "Nepungkeun elmu bangku kuliah, pangalaman sadidinten, akal sehat ilmiah, lenyepan filsafat, elmu jiwa, daya cipta, sareng laku batin dina wangkongan anu haneut tur ngawangun.",
+        "Ngabarengan saban jalmi mikawanoh sareng ngasah bakat, kamampuh, watek, katut arah hirupna kalawan nyekel kana nilai-nilai katuhanan.",
+        "Ngahurungkeun kawani nyarita sareng nyipta, ngalahirkeun karya, mukakeun jalan gawe babarengan, katut ngalegaan kasempetan tanpa adat silih nyalahkeun.",
+        "Miara kapadulian, kadewasaan sikep, rasa amanah, sareng kasadaran kanggo ngahadirkeun bakti nyata kanggo sasama katut sabudeureun.",
+        "Nyambungkeun warga tina rupa-rupa wewengkon sangkan riungan diajar sareng gotong royong ieu terus hirup ti waktos ka waktos."
+      ]
     }
   }
 }

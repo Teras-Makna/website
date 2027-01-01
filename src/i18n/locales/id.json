@@ -71,7 +71,14 @@
     "stepLabel": "Langkah",
     "stageNote": "Perjalanan ini bukan tangga yang kaku — setiap orang memiliki ritme dan jalannya masing-masing.",
     "stagePrevAria": "Tahap sebelumnya",
-    "stageNextAria": "Tahap berikutnya"
+    "stageNextAria": "Tahap berikutnya",
+    "graphMobileHeading": "Jelajahi 7 Bidang & Cabangnya",
+    "graphBranchesSuffix": "cabang bahasan",
+    "graphTitle": "Peta Keterhubungan Makna · 2 Lapis",
+    "graphHint": "Klik tiap bidang untuk melihat cabang bahasannya",
+    "graphBranchesIn": "Cabang di dalam",
+    "graphBackToMain": "Kembali ke topik utama",
+    "graphCrossDomain": "Terhubung Lintas Bidang"
   },
   "nav": {
     "/": "Beranda",

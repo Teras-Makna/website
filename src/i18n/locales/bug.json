@@ -71,7 +71,14 @@
     "stepLabel": "Joppang",
     "stageNote": "Joppangngéwé tenniya addengeng maku — tungke'-tungke' tau engka irama sibawa lalengna.",
     "stagePrevAria": "Tahap rioloé",
-    "stageNextAria": "Tahap monrié"
+    "stageNextAria": "Tahap monrié",
+    "graphMobileHeading": "Itai 7 Bidang & Cabangna",
+    "graphBranchesSuffix": "cabang bahasan",
+    "graphTitle": "Peta Paccambung Makna · 2 Lapis",
+    "graphHint": "Klik tungke'-tungke' bidang untu' itai cabangna",
+    "graphBranchesIn": "Cabang ri lalenna",
+    "graphBackToMain": "Lisu ri pokok utama",
+    "graphCrossDomain": "Tassambung Lintas Bidang"
   },
   "nav": {
     "/": "Baranda",
@@ -137,7 +144,48 @@
           "text": "Missengngi alé iyana tange' tama, tuwo iyana ampe esso-esso, enrengngé mabbere manfa' ri padanna tau sibawa linoé iyana bua atuwong iya mabbattuangngé."
         }
       ],
-      "vision": "Mancaji bola tuwo sibawa iya tattimpa' untu' niga-niga — onrong tungke'-tungke' tau magguru missengngi alé, mangasah accarang, marawa' ada' madécéng, enrengngé makkarya untu' madécéngna padanna tau sibawa pangabdian ri Puang."
+      "vision": "Mancaji bola tuwo sibawa iya tattimpa' untu' niga-niga — onrong tungke'-tungke' tau magguru missengngi alé, mangasah accarang, marawa' ada' madécéng, enrengngé makkarya untu' madécéngna padanna tau sibawa pangabdian ri Puang.",
+      "reflectiveQuestions": [
+        {
+          "id": "siapa-aku",
+          "question": "Niga sitongeng-tongengna aléku?",
+          "resonance": "Ri bokoé tuntutanna kaluwarga, pikkiranna pabbanua sibawa gelar iya nappéngngé, tungke'-tungke' tau engka haki'na mappunnai pappésau matennang untu' missengngi aléna iya sitongeng-tongengna.",
+          "tag": "Jati Alé"
+        },
+        {
+          "id": "potensi",
+          "question": "Aga bakat enrengngé daya iya sitongeng-tongengna upunnai?",
+          "resonance": "Daya enrengngé bakat dé' naengka nariita polé pammulanna. Sebagiang baru ompo wettu baraniki' macoba ri tengnga lingkungan iya makessingngé enrengngé saling mattulung.",
+          "tag": "Daya Alé"
+        },
+        {
+          "id": "arah-hidup",
+          "question": "Aga iya sitongeng-tongengna maélo ujama ri lalenna atuwongngé?",
+          "resonance": "Maéga tau simpa' maéga paddissengeng, iyakiya dé'pa naisseng sitongeng-tongeng kéga maélo lao. Mabbicara polé rupa-rupa paitang mattulung mapaccingi arah atuwongngé.",
+          "tag": "Arah"
+        },
+        {
+          "id": "otentik",
+          "question": "Pégai weddikku' tuwo dé' naparallu mancaji tau laing?",
+          "resonance": "Tuwo tenniya parlumbaang maniru sukka' suksésna tau laingngé, iyakiya ampe marawa' warna unik alé madécéng.",
+          "tag": "Kaunikan"
+        },
+        {
+          "id": "manfaat",
+          "question": "Pégai accarang enrengngé atuwongku wedding maguna untu' padanna tau?",
+          "resonance": "Missengngi alé iyana joppang pammula, tuwo iyana lalengna, enrengngé mabbere guna untu' padanna tau sibawa Puang iyana rupa atuwong iya mabbattuangngé.",
+          "tag": "Bakti"
+        }
+      ],
+      "missions": [
+        "Patuwo kasadaran pékkona masuli'na missengngi, madamai sibawa, enrengngé mangasah alé.",
+        "Passadiyai baranda iya matennang, tattimpa', ramé untu' sininna tau, enrengngé saling pakalebbi' — onrong niga-niga bebas mabbere nawa-nawa, carita atuwong, enrengngé pakkutanang atina.",
+        "Pasitujuwang paddissengeng bangku kuliah, pangalamang esso-esso, nalar ilmiah, mannawa-nawa filsafat, ilmu jiwa, daya cipta, enrengngé laku batin ri lalenna assibicaraang iya madécéng enrengngé mabbangun.",
+        "Saling sibawai tungke'-tungke' tau missengngi enrengngé mangasah bakat, accarang, sipa', enrengngé arah atuwongna sibawa mappégang ri nilai-nilai kappuangngé.",
+        "Patudang kabanriang massaddang enrengngé maccipta, pajaji karya, timpa' laleng majjama sibawa, enrengngé paluwa' paluang dé' gaga ada' saling pahakimi.",
+        "Marawa' kapaduliang, kamatangngang sipa', rasa amanah, enrengngé kasadaran untu' mabbere bakti nyata untu' padanna tau enrengngé lingkungan ri lalenna.",
+        "Pasambung pabbanua polé rupa-rupa daerah kuwammengngi lingkar magguru enrengngé assamaturusengngéwé tette' tuwo polé wettu lao ri wettu."
+      ]
     }
   }
 }
