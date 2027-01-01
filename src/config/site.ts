@@ -37,8 +37,7 @@ export const siteConfig = {
     "Teras Makna adalah ruang pertumbuhan dan ekosistem kolaborasi manusia yang mempertemukan pengetahuan, pengalaman, kreativitas, psikologi, nilai kehidupan, dan spiritualitas.",
 
   /**
-   * Tautan Komunitas & Kontak
-   * Ganti telegramCommunity dengan invite link grup Telegram resmi Teras Makna.
+   * Tautan Komunitas & Kontak Resmi Teras Makna
    */
   links: {
     telegramCommunity: "https://t.me/terasmakna",

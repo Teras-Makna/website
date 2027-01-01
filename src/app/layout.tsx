@@ -35,7 +35,6 @@ const jakarta = Plus_Jakarta_Sans({
 
 const jetbrains = JetBrains_Mono({
   subsets: ["latin"],
-  weight: ["400", "500"],
   variable: "--font-jetbrains",
   display: "swap",
 });
@@ -53,10 +52,11 @@ export const metadata: Metadata = {
     "kesadaran",
     "neurosains",
     "spiritualitas",
-    "sufisme",
-    "kopdar",
-    "kesehatan mental",
+    "psikologi",
     "penyembuhan diri",
+    "TRE",
+    "letting-in",
+    "Bojonegoro",
     "ruang refleksi",
   ],
   openGraph: {
@@ -69,8 +69,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/images/logo-teras-makna.jpg",
-        width: 1200,
-        height: 675,
+        width: 1024,
+        height: 571,
         alt: "Teras Makna — Ruang Refleksi & Kolaborasi",
       },
     ],
@@ -119,11 +119,19 @@ export default function RootLayout({
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>
-      <body className="antialiased selection:bg-[#d4b46a] selection:text-[#091a2e]">
+      <body className="antialiased">
         <ThemeProvider>
+          <a
+            href="#main-content"
+            className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:rounded-full focus:bg-[var(--brand-gold-btn)] focus:px-5 focus:py-2.5 focus:text-sm focus:font-semibold focus:text-[var(--text-on-gold)]"
+          >
+            Lewati ke konten utama
+          </a>
           <div className="flex min-h-screen flex-col bg-[var(--bg-primary)] text-[var(--text-primary)]">
             <Navbar />
-            <main className="flex-1">{children}</main>
+            <main id="main-content" tabIndex={-1} className="flex-1 outline-none">
+              {children}
+            </main>
             <Footer />
           </div>
         </ThemeProvider>

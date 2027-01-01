@@ -12,6 +12,7 @@ interface PageHeroProps {
   highlight?: string;
   subtitle: string;
   breadcrumb: string;
+  variant?: "split" | "centered" | "editorial";
   imageSrc?: string;
   imageAlt?: string;
   imageCaption?: string;
@@ -23,45 +24,134 @@ export function PageHero({
   highlight,
   subtitle,
   breadcrumb,
+  variant,
   imageSrc,
   imageAlt,
   imageCaption,
 }: PageHeroProps) {
+  const mode = variant ?? (imageSrc ? "split" : "editorial");
+
   return (
-    <section className="bg-cosmic-glow relative overflow-hidden pt-28 pb-16 sm:pt-36 sm:pb-20">
-      <SacredGeometryBackdrop className="pointer-events-none absolute -top-24 right-0 h-[520px] w-[520px] opacity-[0.06]" />
+    <section className="bg-cosmic-glow relative overflow-hidden pt-24 pb-12 sm:pt-32 sm:pb-16 lg:pt-36 lg:pb-20">
+      <SacredGeometryBackdrop className="pointer-events-none absolute -top-24 right-0 h-[520px] w-[520px] opacity-[0.05]" />
 
-      <div className="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        {/* Breadcrumb */}
-        <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.45 }}
-          className="mb-5 flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.18em] text-[var(--text-muted)]"
+      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        {/* Semantic Breadcrumb */}
+        <nav
+          aria-label="Breadcrumb"
+          className={`mb-5 ${mode === "centered" ? "flex justify-center" : ""}`}
         >
-          <Link href="/" className="hover:text-[var(--accent-gold)]">
-            Beranda
-          </Link>
-          <ChevronRight className="h-3 w-3" />
-          <span className="text-[var(--accent-gold)]">{breadcrumb}</span>
-        </motion.div>
+          <ol className="flex items-center gap-1.5 font-sans text-xs text-[var(--text-muted)]">
+            <li>
+              <Link href="/" className="hover:text-[var(--accent-gold-ink)]">
+                Beranda
+              </Link>
+            </li>
+            <li aria-hidden="true">
+              <ChevronRight className="h-3.5 w-3.5" />
+            </li>
+            <li
+              aria-current="page"
+              className="font-medium text-[var(--accent-gold-ink)]"
+            >
+              {breadcrumb}
+            </li>
+          </ol>
+        </nav>
 
-        <div
-          className={`grid grid-cols-1 gap-10 ${
-            imageSrc ? "lg:grid-cols-12 lg:items-center" : ""
-          }`}
-        >
+        {mode === "split" && imageSrc && (
+          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center">
+            <motion.div
+              initial={{ opacity: 0, y: 14 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
+              className="lg:col-span-7"
+            >
+              <span className="inline-flex items-center gap-2 rounded-full border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] px-3.5 py-1 font-sans text-xs font-semibold uppercase tracking-[0.12em] text-[var(--accent-gold-ink)]">
+                {eyebrow}
+              </span>
+
+              <h1 className="mt-5 font-serif text-3xl leading-[1.12] font-semibold tracking-[-0.01em] text-[var(--text-primary)] sm:text-5xl lg:text-[3.75rem] lg:leading-[1.08]">
+                {title}{" "}
+                {highlight && (
+                  <span className="italic text-[var(--accent-gold)]">
+                    {highlight}
+                  </span>
+                )}
+              </h1>
+
+              <p className="mt-5 max-w-[60ch] text-base leading-relaxed text-[var(--text-secondary)] sm:text-lg">
+                {subtitle}
+              </p>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, scale: 0.97 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.65, delay: 0.08 }}
+              className="lg:col-span-5"
+            >
+              <div className="surface-card overflow-hidden rounded-3xl p-2 shadow-xl">
+                <div className="relative aspect-video overflow-hidden rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-secondary)]">
+                  <img
+                    src={imageSrc}
+                    alt={imageAlt ?? title}
+                    width={1344}
+                    height={756}
+                    fetchPriority="high"
+                    decoding="async"
+                    className="h-full w-full object-cover"
+                  />
+                </div>
+                {imageCaption && (
+                  <div className="px-3 py-2 font-sans text-xs text-[var(--text-muted)]">
+                    {imageCaption}
+                  </div>
+                )}
+              </div>
+            </motion.div>
+          </div>
+        )}
+
+        {mode === "editorial" && (
           <motion.div
-            initial={{ opacity: 0, y: 18 }}
+            initial={{ opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-            className={imageSrc ? "lg:col-span-7" : "max-w-3xl"}
+            transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
+            className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-end"
           >
-            <span className="inline-flex items-center gap-2 rounded-full border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] px-3.5 py-1 font-mono text-[11px] uppercase tracking-[0.18em] text-[var(--accent-gold)]">
+            <div className="lg:col-span-7">
+              <span className="inline-flex items-center gap-2 rounded-full border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] px-3.5 py-1 font-sans text-xs font-semibold uppercase tracking-[0.12em] text-[var(--accent-gold-ink)]">
+                {eyebrow}
+              </span>
+              <h1 className="mt-5 font-serif text-3xl leading-[1.12] font-semibold tracking-[-0.01em] text-[var(--text-primary)] sm:text-5xl lg:text-[3.75rem] lg:leading-[1.08]">
+                {title}{" "}
+                {highlight && (
+                  <span className="italic text-[var(--accent-gold)]">
+                    {highlight}
+                  </span>
+                )}
+              </h1>
+            </div>
+            <div className="lg:col-span-5 lg:border-l lg:border-[var(--border-subtle)] lg:pl-8">
+              <p className="text-base leading-relaxed text-[var(--text-secondary)] sm:text-lg">
+                {subtitle}
+              </p>
+            </div>
+          </motion.div>
+        )}
+
+        {mode === "centered" && (
+          <motion.div
+            initial={{ opacity: 0, y: 14 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
+            className="mx-auto max-w-3xl text-center"
+          >
+            <span className="inline-flex items-center gap-2 rounded-full border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] px-3.5 py-1 font-sans text-xs font-semibold uppercase tracking-[0.12em] text-[var(--accent-gold-ink)]">
               {eyebrow}
             </span>
-
-            <h1 className="mt-5 font-serif text-4xl leading-[1.12] font-semibold tracking-tight text-[var(--text-primary)] sm:text-5xl lg:text-6xl">
+            <h1 className="mt-5 font-serif text-3xl leading-[1.12] font-semibold tracking-[-0.01em] text-[var(--text-primary)] sm:text-5xl lg:text-[3.75rem] lg:leading-[1.08]">
               {title}{" "}
               {highlight && (
                 <span className="italic text-[var(--accent-gold)]">
@@ -69,37 +159,11 @@ export function PageHero({
                 </span>
               )}
             </h1>
-
-            <p className="mt-5 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)] sm:text-lg">
+            <p className="mx-auto mt-5 max-w-[60ch] text-base leading-relaxed text-[var(--text-secondary)] sm:text-lg">
               {subtitle}
             </p>
           </motion.div>
-
-          {imageSrc && (
-            <motion.div
-              initial={{ opacity: 0, scale: 0.96 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.75, delay: 0.12 }}
-              className="lg:col-span-5"
-            >
-              <div className="surface-card overflow-hidden rounded-3xl p-2.5 shadow-2xl">
-                <div className="relative aspect-[16/10] overflow-hidden rounded-2xl border border-[var(--border-subtle)] bg-[#091a2e]">
-                  <img
-                    src={imageSrc}
-                    alt={imageAlt ?? title}
-                    className="h-full w-full object-cover"
-                  />
-                  <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#091a2e]/60 via-transparent to-transparent" />
-                </div>
-                {imageCaption && (
-                  <div className="px-3 py-2 font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--text-muted)]">
-                    {imageCaption}
-                  </div>
-                )}
-              </div>
-            </motion.div>
-          )}
-        </div>
+        )}
       </div>
     </section>
   );

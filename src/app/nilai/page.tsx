@@ -4,7 +4,6 @@ import { ArrowRight, ShieldCheck, Sparkles } from "lucide-react";
 import { pagesData } from "@/config/pages";
 import { PageHero } from "@/components/PageHero";
 import { Reveal } from "@/components/Reveal";
-import { TerasArchDivider } from "@/components/SacredGeometry";
 
 export const metadata: Metadata = {
   title: "Nilai & Prinsip",
@@ -23,35 +22,31 @@ export default function NilaiPage() {
         highlight="Fondasi yang Kuat"
         subtitle="Keterbukaan membutuhkan tanggung jawab. Kebebasan membutuhkan etika. Pertumbuhan membutuhkan nilai yang menjadi pegangan bersama agar ruang ini tetap aman dan bermartabat."
         breadcrumb="Nilai & Prinsip"
+        variant="centered"
       />
 
-      <TerasArchDivider />
-
-      {/* 8 Prinsip Fondasi */}
-      <section className="py-16 sm:py-24">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+      {/* 01 · 8 Prinsip Budaya — Clean 2x4 on xl, 2x2 on sm/lg (NO label collision at 1024px!) */}
+      <section className="border-t border-[var(--border-subtle)] bg-[var(--bg-secondary)]/40 py-20 sm:py-24">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal className="mb-12 max-w-2xl">
-            <span className="font-mono text-xs uppercase tracking-[0.22em] text-[var(--accent-gold)]">
+            <span className="font-sans text-xs font-semibold uppercase tracking-[0.16em] text-[var(--accent-gold-ink)]">
               01 · Delapan Prinsip Budaya
             </span>
-            <h2 className="mt-3 font-serif text-3xl font-semibold sm:text-5xl">
-              Pegangan{" "}
-              <span className="italic text-[var(--accent-gold)]">
-                Teras Makna
-              </span>
+            <h2 className="mt-3 font-serif text-[1.85rem] leading-[1.18] font-semibold sm:text-4xl lg:text-[2.625rem]">
+              Pegangan Teras Makna
             </h2>
           </Reveal>
 
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
             {eightPrinciples.map((p, idx) => (
               <Reveal key={p.num} delay={0.04 * idx}>
                 <article className="surface-card flex h-full flex-col justify-between rounded-2xl p-6">
                   <div>
-                    <div className="flex items-center justify-between">
-                      <span className="font-mono text-xl font-medium text-[var(--accent-gold)]">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <span className="font-mono text-sm font-semibold text-[var(--accent-gold-ink)]">
                         {p.num}
                       </span>
-                      <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--accent-teal)]">
+                      <span className="font-sans text-xs font-medium text-[var(--accent-teal)]">
                         {p.en}
                       </span>
                     </div>
@@ -69,77 +64,79 @@ export default function NilaiPage() {
         </div>
       </section>
 
-      <TerasArchDivider />
+      {/* 02 · 7 Nilai Kebersamaan — Sticky Split Typographic List (NO fake col-span-2 hack!) */}
+      <section className="py-20 sm:py-24">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
+            <Reveal className="lg:col-span-5">
+              <div className="lg:sticky lg:top-28">
+                <span className="inline-flex items-center gap-1.5 font-sans text-xs font-semibold uppercase tracking-[0.16em] text-[var(--accent-teal)]">
+                  <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+                  02 · Tujuh Nilai Kebersamaan
+                </span>
+                <h2 className="mt-3 font-serif text-[1.85rem] leading-[1.18] font-semibold sm:text-4xl lg:text-[2.625rem]">
+                  Etika Perjumpaan Sehari-hari
+                </h2>
+                <p className="mt-4 max-w-[44ch] text-base leading-relaxed text-[var(--text-secondary)]">
+                  Pegangan praktis saat kita berdiskusi, berbeda pendapat, dan
+                  saling belajar tanpa merendahkan satu sama lain.
+                </p>
+              </div>
+            </Reveal>
 
-      {/* 7 Nilai Kebersamaan (dari DOCX) */}
-      <section className="py-16 sm:py-24">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <Reveal className="mx-auto mb-12 max-w-2xl text-center">
-            <span className="inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-[0.22em] text-[var(--accent-teal)]">
-              <Sparkles className="h-3.5 w-3.5" />
-              02 · Tujuh Nilai Kebersamaan
-            </span>
-            <h2 className="mt-3 font-serif text-3xl font-semibold sm:text-5xl">
-              Etika Perjumpaan{" "}
-              <span className="italic text-[var(--accent-gold)]">
-                Sehari-hari
-              </span>
-            </h2>
-          </Reveal>
-
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {sevenTogetherness.map((val, idx) => (
-              <Reveal
-                key={val.title}
-                delay={0.04 * idx}
-                className={idx === 6 ? "sm:col-span-2 lg:col-span-2" : ""}
-              >
-                <div className="surface-card h-full rounded-2xl p-6">
-                  <span className="font-mono text-xs text-[var(--accent-gold)]">
-                    0{idx + 1}
-                  </span>
-                  <h3 className="mt-2 font-serif text-2xl font-semibold text-[var(--text-primary)]">
-                    {val.title}
-                  </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">
-                    {val.desc}
-                  </p>
-                </div>
-              </Reveal>
-            ))}
+            <Reveal delay={0.06} className="lg:col-span-7">
+              <ol className="divide-y divide-[var(--border-subtle)] border-y border-[var(--border-subtle)]">
+                {sevenTogetherness.map((val, idx) => (
+                  <li
+                    key={val.title}
+                    className="grid grid-cols-1 gap-2 py-5 sm:grid-cols-12 sm:items-baseline sm:gap-4"
+                  >
+                    <span className="font-mono text-xs font-semibold text-[var(--accent-gold-ink)] sm:col-span-1">
+                      0{idx + 1}
+                    </span>
+                    <h3 className="font-serif text-2xl font-semibold text-[var(--text-primary)] sm:col-span-4">
+                      {val.title}
+                    </h3>
+                    <p className="text-[15px] leading-relaxed text-[var(--text-secondary)] sm:col-span-7">
+                      {val.desc}
+                    </p>
+                  </li>
+                ))}
+              </ol>
+            </Reveal>
           </div>
 
           {/* Manifesto Ruang Aman */}
-          <Reveal delay={0.12} className="mt-14">
+          <Reveal delay={0.1} className="mt-20">
             <div className="surface-card relative overflow-hidden rounded-3xl p-8 text-center sm:p-14">
               <div className="mx-auto max-w-3xl">
-                <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full border border-[var(--accent-gold)] bg-[var(--accent-gold-soft)] text-[var(--accent-gold)]">
-                  <ShieldCheck className="h-6 w-6" />
+                <div className="mx-auto mb-5 flex h-12 w-12 items-center justify-center rounded-full border border-[var(--accent-gold)] bg-[var(--accent-gold-soft)] text-[var(--accent-gold-ink)]">
+                  <ShieldCheck className="h-6 w-6" aria-hidden="true" />
                 </div>
-                <h2 className="font-serif text-3xl font-semibold sm:text-4xl">
+                <h2 className="font-serif text-3xl leading-[1.18] font-semibold sm:text-4xl">
                   Sebuah Ruang yang Aman untuk Bertumbuh
                 </h2>
-                <p className="mt-4 text-sm leading-relaxed text-[var(--text-secondary)] sm:text-base">
+                <p className="mx-auto mt-4 max-w-[64ch] text-base leading-relaxed text-[var(--text-secondary)]">
                   Aman bukan berarti bebas dari perbedaan pendapat atau kritik.
                   Aman berarti setiap orang dapat belajar, bertanya, berekspresi,
-                  dan berkembang tanpa direndahkan, dipermalukan, didiskriminasi,
-                  atau dieksploitasi. Kami menghargai manusia sekaligus tetap
-                  kritis terhadap gagasan.
+                  dan berkembang tanpa direndahkan, dipermalukan,
+                  didiskriminasi, atau dieksploitasi. Kami menghargai manusia
+                  sekaligus tetap kritis terhadap gagasan.
                 </p>
 
-                <p className="mt-7 font-serif text-2xl italic text-[var(--accent-gold)] sm:text-3xl">
+                <blockquote className="mt-7 font-serif text-2xl italic leading-snug text-[var(--accent-gold)] sm:text-3xl">
                   &ldquo;Berbeda tidak harus bermusuhan. Belajar tidak harus
                   saling merendahkan. Bertumbuh tidak harus saling
                   mengalahkan.&rdquo;
-                </p>
+                </blockquote>
 
                 <div className="mt-8">
                   <Link
                     href="/bergabung"
-                    className="inline-flex items-center gap-2 rounded-full bg-[var(--accent-gold)] px-6 py-3 text-sm font-semibold text-[#091a2e]"
+                    className="inline-flex items-center gap-2 rounded-full bg-[var(--brand-gold-btn)] px-6 py-3 text-sm font-semibold text-[var(--text-on-gold)] transition-opacity hover:opacity-90"
                   >
                     Ikut Merawat Ruang Ini
-                    <ArrowRight className="h-4 w-4" />
+                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </Link>
                 </div>
               </div>

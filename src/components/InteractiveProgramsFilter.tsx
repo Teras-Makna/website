@@ -21,20 +21,30 @@ export function InteractiveProgramsFilter() {
       ? pagesData.programs
       : pagesData.programs.filter((p) => p.category === selectedCategory);
 
+  const isAllView = selectedCategory === "Semua";
+
+  const gridClasses =
+    filtered.length === 1
+      ? "grid-cols-1 max-w-2xl mx-auto"
+      : filtered.length === 2
+      ? "grid-cols-1 md:grid-cols-2 max-w-4xl mx-auto"
+      : "grid-cols-1 md:grid-cols-2 lg:grid-cols-3";
+
   return (
     <div>
       {/* Filter Pills */}
-      <div className="mb-8 flex flex-wrap items-center justify-center gap-2">
+      <div className="mb-4 flex flex-wrap items-center justify-center gap-2">
         {categories.map((cat) => {
           const active = cat === selectedCategory;
           return (
             <button
               key={cat}
               type="button"
+              aria-pressed={active}
               onClick={() => setSelectedCategory(cat)}
-              className={`rounded-full border px-4 py-1.5 text-xs font-medium transition-all ${
+              className={`rounded-full border px-4 py-1.5 text-xs font-medium transition-colors ${
                 active
-                  ? "border-[var(--accent-gold)] bg-[var(--accent-gold)] font-semibold text-[#091a2e]"
+                  ? "border-[var(--brand-gold-btn)] bg-[var(--brand-gold-btn)] font-semibold text-[var(--text-on-gold)]"
                   : "border-[var(--border-subtle)] bg-[var(--bg-card)] text-[var(--text-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]"
               }`}
             >
@@ -44,55 +54,80 @@ export function InteractiveProgramsFilter() {
         })}
       </div>
 
-      {/* Program Cards Grid */}
-      <motion.div
-        layout
-        className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3"
+      {/* Live count readout */}
+      <p
+        aria-live="polite"
+        className="mb-8 text-center text-xs text-[var(--text-muted)]"
       >
-        <AnimatePresence mode="popLayout">
-          {filtered.map((prog) => (
-            <motion.article
-              key={prog.number}
-              layout
-              initial={{ opacity: 0, scale: 0.96 }}
-              animate={{ opacity: 1, scale: 1 }}
-              exit={{ opacity: 0, scale: 0.96 }}
-              transition={{ duration: 0.28 }}
-              className="surface-card flex h-full flex-col justify-between rounded-2xl p-7"
-            >
-              <div>
-                <div className="flex items-center justify-between gap-2">
-                  <span className="font-mono text-2xl font-medium text-[var(--accent-gold)]">
-                    {prog.number}
-                  </span>
-                  <span className="rounded-full border border-[var(--border-subtle)] bg-[var(--bg-secondary)] px-3 py-1 font-mono text-[10px] uppercase tracking-[0.14em] text-[var(--accent-teal)]">
-                    {prog.category}
-                  </span>
+        Menampilkan {filtered.length} dari {pagesData.programs.length} pilar
+        program
+      </p>
+
+      {/* Symmetrical Program Cards Grid (zero orphan #07!) */}
+      <AnimatePresence mode="wait">
+        <motion.div
+          key={selectedCategory}
+          initial={{ opacity: 0, y: 8 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0, y: -6 }}
+          transition={{ duration: 0.2 }}
+          className={`grid gap-6 ${gridClasses}`}
+        >
+          {filtered.map((prog) => {
+            // In "Semua" mode, feature #04 (Kopdar / Community Gathering) full-width
+            // so the remaining 6 programs form a perfectly balanced 3x2 grid!
+            const isFeatured = isAllView && prog.number === "04";
+
+            return (
+              <article
+                key={prog.number}
+                className={`surface-card flex h-full flex-col justify-between rounded-2xl p-7 ${
+                  isFeatured
+                    ? "md:col-span-2 lg:col-span-3 lg:flex-row lg:items-center lg:gap-10 lg:border-l-2 lg:border-l-[var(--accent-gold)]"
+                    : ""
+                }`}
+              >
+                <div className={isFeatured ? "lg:flex-1" : ""}>
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="font-mono text-sm font-medium text-[var(--accent-gold-ink)]">
+                      {prog.number}
+                      {isFeatured && " · Program Aktif Utama"}
+                    </span>
+                    <span className="rounded-full border border-[var(--border-subtle)] bg-[var(--bg-secondary)] px-3 py-1 font-sans text-xs font-medium text-[var(--accent-teal)]">
+                      {prog.category}
+                    </span>
+                  </div>
+
+                  <h3 className="mt-4 font-serif text-2xl font-semibold leading-snug text-[var(--text-primary)]">
+                    {prog.title}
+                  </h3>
+
+                  <p className="mt-3 max-w-[65ch] text-sm leading-relaxed text-[var(--text-secondary)]">
+                    {prog.description}
+                  </p>
                 </div>
 
-                <h3 className="mt-5 font-serif text-2xl font-semibold text-[var(--text-primary)]">
-                  {prog.title}
-                </h3>
-
-                <p className="mt-3 text-sm leading-relaxed text-[var(--text-secondary)]">
-                  {prog.description}
-                </p>
-              </div>
-
-              <div className="mt-6 flex flex-wrap gap-1.5 border-t border-[var(--border-subtle)] pt-4">
-                {prog.formats.map((f) => (
-                  <span
-                    key={f}
-                    className="rounded-md border border-[var(--border-subtle)] bg-[var(--bg-secondary)]/70 px-2.5 py-1 text-[11px] text-[var(--text-muted)]"
-                  >
-                    {f}
-                  </span>
-                ))}
-              </div>
-            </motion.article>
-          ))}
-        </AnimatePresence>
-      </motion.div>
+                <div
+                  className={`mt-6 flex flex-wrap gap-1.5 border-t border-[var(--border-subtle)] pt-4 ${
+                    isFeatured
+                      ? "lg:mt-0 lg:w-72 lg:shrink-0 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-8"
+                      : ""
+                  }`}
+                >
+                  {prog.formats.map((f) => (
+                    <span
+                      key={f}
+                      className="rounded-md border border-[var(--border-subtle)] bg-[var(--bg-secondary)]/70 px-2.5 py-1 text-xs text-[var(--text-secondary)]"
+                    >
+                      {f}
+                    </span>
+                  ))}
+                </div>
+              </article>
+            );
+          })}
+        </motion.div>
+      </AnimatePresence>
     </div>
   );
 }

@@ -7,6 +7,7 @@ import {
   Compass,
   Share2,
   ChevronRight,
+  ChevronDown,
   GitBranch,
 } from "lucide-react";
 import {
@@ -22,7 +23,7 @@ const categoryMeta: Record<
   inti: {
     label: "Poros Utama",
     badgeClass:
-      "border-[var(--accent-gold)] bg-[var(--accent-gold-soft)] text-[var(--accent-gold)]",
+      "border-[var(--accent-gold)] bg-[var(--accent-gold-soft)] text-[var(--accent-gold-ink)]",
     dotColor: "var(--accent-gold)",
   },
   logika: {
@@ -34,7 +35,7 @@ const categoryMeta: Record<
   batin: {
     label: "Kedalaman Batin",
     badgeClass:
-      "border-[var(--accent-gold)] bg-[var(--accent-gold-soft)] text-[var(--accent-gold)]",
+      "border-[var(--accent-gold)] bg-[var(--accent-gold-soft)] text-[var(--accent-gold-ink)]",
     dotColor: "var(--accent-gold)",
   },
   penyembuhan: {
@@ -46,18 +47,18 @@ const categoryMeta: Record<
   ekspresi: {
     label: "Ekspresi & Karya",
     badgeClass:
-      "border-[var(--border-strong)] bg-[var(--accent-gold-soft)] text-[var(--accent-gold)]",
+      "border-[var(--border-strong)] bg-[var(--accent-gold-soft)] text-[var(--accent-gold-ink)]",
     dotColor: "var(--accent-gold)",
   },
 };
 
-const W = 720;
-const H = 560;
+const W = 820;
+const H = 620;
 const CX = W / 2;
 const CY = H / 2;
-const MAIN_RADIUS = 148;
-const CHILD_OFFSET = 66;
-const CORE_CHILD_RADIUS = 64;
+const MAIN_RADIUS = 165;
+const CHILD_OFFSET = 78;
+const CORE_CHILD_RADIUS = 76;
 
 interface PositionedSubNode extends GraphSubNode {
   parentId: string;
@@ -71,23 +72,23 @@ interface PositionedSubNode extends GraphSubNode {
 interface PositionedNode extends GraphNode {
   x: number;
   y: number;
+  labelYOffset: number;
   positionedChildren: PositionedSubNode[];
 }
 
 export function KnowledgeGraph() {
   const { nodes, edges } = siteConfig.graph;
 
-  // Default to "psikologi" or "kesadaran" — let's default to "kesadaran" so the whole nested web greets the visitor cleanly
   const [activeParentId, setActiveParentId] = useState<string>("kesadaran");
   const [activeSubId, setActiveSubId] = useState<string | null>(null);
   const [hoveredParentId, setHoveredParentId] = useState<string | null>(null);
 
-  // Compute deterministic geometric coordinates for Level-1 and Level-2 nested nodes
+  // Geometric positioning that prevents edges from slicing through parent labels
   const positionedNodes = useMemo<PositionedNode[]>(() => {
     return nodes.map((node) => {
       if (node.id === "kesadaran" || node.angleDeg === undefined) {
-        // Place center's 3 nested children between the 6 spokes (-60, 60, 180 deg)
-        const coreAngles = [-60, 60, 180];
+        // Place center's 3 nested children symmetrically away from bottom label
+        const coreAngles = [-120, 0, 120];
         const positionedChildren: PositionedSubNode[] = node.children.map(
           (child, idx) => {
             const deg = coreAngles[idx % coreAngles.length];
@@ -99,9 +100,9 @@ export function KnowledgeGraph() {
               parentId: node.id,
               x,
               y,
-              labelAlign: "middle",
-              labelDx: 0,
-              labelDy: deg === 60 ? 18 : -13,
+              labelAlign: deg === 0 ? "start" : "end",
+              labelDx: deg === 0 ? 12 : -12,
+              labelDy: deg === 120 ? 10 : 4,
             };
           }
         );
@@ -110,6 +111,7 @@ export function KnowledgeGraph() {
           ...node,
           x: CX,
           y: CY,
+          labelYOffset: -36,
           positionedChildren,
         };
       }
@@ -118,7 +120,9 @@ export function KnowledgeGraph() {
       const x = CX + Math.cos(rad) * MAIN_RADIUS;
       const y = CY + Math.sin(rad) * MAIN_RADIUS;
 
-      const fanOffsets = [-38, 0, 38];
+      // Fan children outward while placing parent label on the INNER side (facing center)
+      // so nested branch lines never cross through the parent label!
+      const fanOffsets = [-42, 0, 42];
       const positionedChildren: PositionedSubNode[] = node.children.map(
         (child, idx) => {
           const childDeg = node.angleDeg! + fanOffsets[idx % fanOffsets.length];
@@ -131,13 +135,13 @@ export function KnowledgeGraph() {
 
           let labelAlign: "start" | "middle" | "end" = "middle";
           let labelDx = 0;
-          let labelDy = sin >= 0 ? 18 : -12;
+          let labelDy = sin >= 0 ? 19 : -12;
 
-          if (cos > 0.45) {
+          if (cos > 0.35) {
             labelAlign = "start";
             labelDx = 12;
             labelDy = 4;
-          } else if (cos < -0.45) {
+          } else if (cos < -0.35) {
             labelAlign = "end";
             labelDx = -12;
             labelDy = 4;
@@ -155,10 +159,15 @@ export function KnowledgeGraph() {
         }
       );
 
+      // Put label on top if node is in bottom half? Actually push slightly inward along Y
+      const isBottomNode = node.angleDeg > 0 && node.angleDeg < 180;
+      const labelYOffset = isBottomNode ? -29 : 34;
+
       return {
         ...node,
         x,
         y,
+        labelYOffset,
         positionedChildren,
       };
     });
@@ -229,85 +238,183 @@ export function KnowledgeGraph() {
     : activeParent.keywords;
 
   return (
-    <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-stretch">
-      {/* Interactive Nested Graph Canvas */}
-      <div className="surface-card relative overflow-hidden rounded-2xl p-4 sm:p-6 lg:col-span-7">
-        <div className="mb-3 flex flex-wrap items-center justify-between gap-2 text-xs">
-          <span className="inline-flex items-center gap-1.5 font-mono uppercase tracking-[0.18em] text-[var(--accent-gold)]">
-            <Share2 className="h-3.5 w-3.5" />
-            Graf Jejaring Makna · 2 Tingkat
-          </span>
-          <span className="text-[var(--text-muted)]">
-            Pilih bidang untuk membuka cabang sub-simpul
-          </span>
+    <div className="space-y-6">
+      {/* ============================================================
+          MOBILE INTERACTIVE TREE EXPLORER (< md) — Crisp >= 44px touch targets
+         ============================================================ */}
+      <div className="space-y-3 md:hidden">
+        <div className="flex items-center gap-2 font-sans text-xs font-semibold uppercase tracking-[0.14em] text-[var(--accent-gold-ink)]">
+          <Share2 className="h-3.5 w-3.5" aria-hidden="true" />
+          Eksplorasi 7 Bidang &amp; Sub-Simpul
         </div>
+        {positionedNodes.map((node) => {
+          const isOpen = node.id === activeParentId;
+          return (
+            <div
+              key={node.id}
+              className={`rounded-2xl border transition-colors ${
+                isOpen
+                  ? "border-[var(--accent-gold)] bg-[var(--bg-card-hover)]"
+                  : "border-[var(--border-subtle)] bg-[var(--bg-card)]"
+              }`}
+            >
+              <button
+                type="button"
+                aria-expanded={isOpen}
+                onClick={() => handleSelectParent(node.id)}
+                className="flex min-h-[52px] w-full items-center justify-between gap-3 px-4 py-3 text-left"
+              >
+                <div className="flex items-center gap-3">
+                  <span
+                    className="h-2.5 w-2.5 shrink-0 rounded-full"
+                    style={{ backgroundColor: categoryMeta[node.category].dotColor }}
+                  />
+                  <div>
+                    <div className="font-serif text-lg font-semibold text-[var(--text-primary)]">
+                      {node.label}
+                    </div>
+                    <div className="text-xs text-[var(--text-muted)]">
+                      {node.positionedChildren.length} cabang sub-simpul
+                    </div>
+                  </div>
+                </div>
+                <ChevronDown
+                  className={`h-4 w-4 shrink-0 text-[var(--accent-gold-ink)] transition-transform ${
+                    isOpen ? "rotate-180" : ""
+                  }`}
+                  aria-hidden="true"
+                />
+              </button>
 
-        <div className="relative aspect-[720/560] w-full">
-          <svg
-            viewBox={`0 0 ${W} ${H}`}
-            className="h-full w-full overflow-visible"
-            role="img"
+              {isOpen && (
+                <div className="space-y-3 border-t border-[var(--border-subtle)] px-4 pt-4 pb-5">
+                  <p className="text-sm leading-relaxed text-[var(--text-secondary)]">
+                    {activeSub ? activeSub.reflection : node.reflection}
+                  </p>
+                  <div className="space-y-2">
+                    {node.positionedChildren.map((child) => {
+                      const selected = activeSubId === child.id;
+                      return (
+                        <button
+                          key={child.id}
+                          type="button"
+                          aria-pressed={selected}
+                          onClick={() =>
+                            setActiveSubId(selected ? null : child.id)
+                          }
+                          className={`flex min-h-[44px] w-full items-center justify-between gap-2 rounded-xl border px-3.5 py-2.5 text-left transition-colors ${
+                            selected
+                              ? "border-[var(--accent-gold)] bg-[var(--accent-gold-soft)]"
+                              : "border-[var(--border-subtle)] bg-[var(--bg-secondary)]/70"
+                          }`}
+                        >
+                          <div>
+                            <div className="text-sm font-semibold text-[var(--text-primary)]">
+                              {child.label}
+                            </div>
+                            <div className="mt-0.5 text-xs text-[var(--text-muted)]">
+                              {child.shortDesc}
+                            </div>
+                          </div>
+                          <ChevronRight
+                            className="h-4 w-4 shrink-0 text-[var(--accent-gold-ink)]"
+                            aria-hidden="true"
+                          />
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              )}
+            </div>
+          );
+        })}
+      </div>
+
+      {/* ============================================================
+          TABLET & DESKTOP INTERACTIVE SVG GRAPH (md+)
+         ============================================================ */}
+      <div className="hidden gap-6 md:grid md:grid-cols-1 xl:grid-cols-12 xl:items-stretch">
+        {/* Interactive Graph Canvas */}
+        <div className="surface-card relative overflow-hidden rounded-3xl p-5 sm:p-6 xl:col-span-7">
+          <div className="mb-3 flex flex-wrap items-center justify-between gap-2 text-xs">
+            <span className="inline-flex items-center gap-1.5 font-sans font-semibold uppercase tracking-[0.14em] text-[var(--accent-gold-ink)]">
+              <Share2 className="h-3.5 w-3.5" aria-hidden="true" />
+              Graf Jejaring Makna · 2 Tingkat
+            </span>
+            <span className="text-[var(--text-muted)]">
+              Klik bidang untuk membuka cabang sub-simpul
+            </span>
+          </div>
+
+          <div
+            className="relative aspect-[820/620] w-full"
+            role="region"
             aria-label="Graf interaktif 2 tingkat jejaring disiplin ilmu, psikologi penyembuhan diri, dan kesadaran Teras Makna"
           >
-            <defs>
-              <radialGradient id="graphCoreGlow" cx="50%" cy="50%" r="50%">
-                <stop
-                  offset="0%"
-                  stopColor="var(--accent-gold)"
-                  stopOpacity="0.28"
-                />
-                <stop
-                  offset="100%"
-                  stopColor="var(--accent-gold)"
-                  stopOpacity="0"
-                />
-              </radialGradient>
-            </defs>
+            <svg
+              viewBox={`0 0 ${W} ${H}`}
+              className="h-full w-full"
+            >
+              <defs>
+                <radialGradient id="graphCoreGlow" cx="50%" cy="50%" r="50%">
+                  <stop
+                    offset="0%"
+                    stopColor="var(--accent-gold)"
+                    stopOpacity="0.22"
+                  />
+                  <stop
+                    offset="100%"
+                    stopColor="var(--accent-gold)"
+                    stopOpacity="0"
+                  />
+                </radialGradient>
+              </defs>
 
-            {/* Sacred geometry concentric rings */}
-            <circle
-              cx={CX}
-              cy={CY}
-              r={MAIN_RADIUS + CHILD_OFFSET + 12}
-              fill="none"
-              stroke="var(--border-subtle)"
-              strokeDasharray="3 7"
-              strokeWidth="1"
-              opacity="0.65"
-            />
-            <circle
-              cx={CX}
-              cy={CY}
-              r={MAIN_RADIUS}
-              fill="none"
-              stroke="var(--border-subtle)"
-              strokeWidth="1"
-              opacity="0.7"
-            />
-            <circle
-              cx={CX}
-              cy={CY}
-              r={CORE_CHILD_RADIUS}
-              fill="none"
-              stroke="var(--border-subtle)"
-              strokeDasharray="2 5"
-              strokeWidth="0.9"
-              opacity="0.6"
-            />
-            <circle cx={CX} cy={CY} r={96} fill="url(#graphCoreGlow)" />
+              {/* Sacred geometry concentric rings */}
+              <circle
+                cx={CX}
+                cy={CY}
+                r={MAIN_RADIUS + CHILD_OFFSET + 10}
+                fill="none"
+                stroke="var(--border-subtle)"
+                strokeDasharray="3 7"
+                strokeWidth="1"
+                opacity="0.6"
+              />
+              <circle
+                cx={CX}
+                cy={CY}
+                r={MAIN_RADIUS}
+                fill="none"
+                stroke="var(--border-subtle)"
+                strokeWidth="1"
+                opacity="0.65"
+              />
+              <circle
+                cx={CX}
+                cy={CY}
+                r={CORE_CHILD_RADIUS}
+                fill="none"
+                stroke="var(--border-subtle)"
+                strokeDasharray="2 5"
+                strokeWidth="0.9"
+                opacity="0.55"
+              />
+              <circle cx={CX} cy={CY} r={108} fill="url(#graphCoreGlow)" />
 
-            {/* Level-1 Edges */}
-            {edges.map((edge, idx) => {
-              const from = positionedNodes.find((n) => n.id === edge.from);
-              const to = positionedNodes.find((n) => n.id === edge.to);
-              if (!from || !to) return null;
+              {/* Level-1 Edges */}
+              {edges.map((edge) => {
+                const from = positionedNodes.find((n) => n.id === edge.from);
+                const to = positionedNodes.find((n) => n.id === edge.to);
+                if (!from || !to) return null;
 
-              const highlighted =
-                edge.from === focusedParentId || edge.to === focusedParentId;
+                const highlighted =
+                  edge.from === focusedParentId || edge.to === focusedParentId;
 
-              return (
-                <g key={`${edge.from}-${edge.to}`}>
+                return (
                   <line
+                    key={`${edge.from}-${edge.to}`}
                     x1={from.x}
                     y1={from.y}
                     x2={to.x}
@@ -317,439 +424,403 @@ export function KnowledgeGraph() {
                         ? "var(--accent-gold)"
                         : "var(--border-subtle)"
                     }
-                    strokeWidth={highlighted ? 1.7 : 0.95}
+                    strokeWidth={highlighted ? 1.8 : 1}
                     strokeOpacity={highlighted ? 0.85 : 0.4}
-                    className="transition-all duration-300"
+                    className="transition-[stroke,stroke-opacity] duration-300"
                   />
+                );
+              })}
 
-                  {highlighted && (
-                    <motion.circle
-                      r={2.6}
-                      fill="var(--accent-gold-bright)"
-                      initial={{ cx: from.x, cy: from.y, opacity: 0.2 }}
-                      animate={{
-                        cx: [from.x, to.x],
-                        cy: [from.y, to.y],
-                        opacity: [0.2, 1, 0.2],
-                      }}
-                      transition={{
-                        duration: 2.5 + (idx % 3) * 0.45,
-                        repeat: Infinity,
-                        ease: "easeInOut",
-                      }}
-                    />
-                  )}
-                </g>
-              );
-            })}
+              {/* Level-1 & Nested Level-2 Grouped per Parent (fixes hover-vanish bug!) */}
+              {positionedNodes.map((parent) => {
+                const isParentActive = parent.id === activeParentId;
+                const isParentFocused = parent.id === focusedParentId;
+                const isExpanded = isParentActive || isParentFocused;
+                const isSelected = isParentActive && !activeSubId;
+                const isParentOfActiveSub =
+                  isParentActive && Boolean(activeSubId);
+                const isConnected = isParentConnectedToFocus(parent.id);
+                const isCore = parent.id === "kesadaran";
+                const r = isCore ? 24 : 18;
 
-            {/* Level-2 Nested Edges & Sub-nodes */}
-            {positionedNodes.map((parent) => {
-              const isParentActive = parent.id === activeParentId;
-              const isParentFocused = parent.id === focusedParentId;
+                return (
+                  <g
+                    key={parent.id}
+                    onMouseEnter={() => setHoveredParentId(parent.id)}
+                    onMouseLeave={() => setHoveredParentId(null)}
+                  >
+                    {/* Nested Branch Lines & Sub-nodes */}
+                    {parent.positionedChildren.map((child) => {
+                      const isSubSelected =
+                        isParentActive && activeSubId === child.id;
 
-              return (
-                <g key={`nested-${parent.id}`}>
-                  {parent.positionedChildren.map((child, cIdx) => {
-                    const isSubSelected =
-                      isParentActive && activeSubId === child.id;
-                    const isExpanded = isParentActive || isParentFocused;
-
-                    return (
-                      <g key={child.id}>
-                        {/* Nested branch edge */}
-                        <line
-                          x1={parent.x}
-                          y1={parent.y}
-                          x2={child.x}
-                          y2={child.y}
-                          stroke={
-                            isSubSelected
-                              ? "var(--accent-gold-bright)"
-                              : isExpanded
-                              ? categoryMeta[parent.category].dotColor
-                              : "var(--border-subtle)"
-                          }
-                          strokeWidth={isSubSelected ? 1.8 : isExpanded ? 1.2 : 0.8}
-                          strokeDasharray={isExpanded ? "none" : "2 3"}
-                          strokeOpacity={isExpanded ? 0.85 : 0.35}
-                          className="transition-all duration-300"
-                        />
-
-                        {/* Energy pulse along active nested branch */}
-                        {isParentActive && (
-                          <motion.circle
-                            r={2}
-                            fill={categoryMeta[parent.category].dotColor}
-                            initial={{ cx: parent.x, cy: parent.y, opacity: 0.2 }}
-                            animate={{
-                              cx: [parent.x, child.x],
-                              cy: [parent.y, child.y],
-                              opacity: [0.25, 1, 0.25],
-                            }}
-                            transition={{
-                              duration: 2 + cIdx * 0.35,
-                              repeat: Infinity,
-                              ease: "easeInOut",
-                            }}
-                          />
-                        )}
-
-                        {/* Nested Sub-node interactive circle */}
-                        <g
-                          transform={`translate(${child.x}, ${child.y})`}
-                          onClick={() => handleSelectSub(parent.id, child.id)}
-                          className="cursor-pointer outline-none"
-                          role="button"
-                          tabIndex={0}
-                          aria-label={`Sub-simpul ${child.label} di bawah ${parent.label}`}
-                          onKeyDown={(e) => {
-                            if (e.key === "Enter" || e.key === " ") {
-                              e.preventDefault();
-                              handleSelectSub(parent.id, child.id);
-                            }
-                          }}
-                        >
-                          {isSubSelected && (
-                            <motion.circle
-                              r={13}
-                              fill="none"
-                              stroke="var(--accent-gold-bright)"
-                              strokeWidth="1.2"
-                              strokeDasharray="2 3"
-                              initial={{ scale: 0.85, opacity: 0.5 }}
-                              animate={{
-                                scale: [0.92, 1.12, 0.92],
-                                opacity: [0.5, 1, 0.5],
-                              }}
-                              transition={{
-                                duration: 2.6,
-                                repeat: Infinity,
-                                ease: "easeInOut",
-                              }}
-                            />
-                          )}
-
-                          <circle
-                            r={isSubSelected ? 8.5 : isExpanded ? 7 : 4.2}
-                            fill={
-                              isSubSelected
-                                ? "var(--accent-gold)"
-                                : "var(--bg-secondary)"
-                            }
+                      return (
+                        <g key={child.id}>
+                          <line
+                            x1={parent.x}
+                            y1={parent.y}
+                            x2={child.x}
+                            y2={child.y}
                             stroke={
-                              isExpanded
+                              isSubSelected
+                                ? "var(--accent-gold-bright)"
+                                : isExpanded
                                 ? categoryMeta[parent.category].dotColor
                                 : "var(--border-subtle)"
                             }
-                            strokeWidth={isSubSelected ? 2 : 1.3}
-                            opacity={isExpanded ? 1 : 0.55}
-                            className="transition-all duration-300"
+                            strokeWidth={isSubSelected ? 1.9 : isExpanded ? 1.3 : 0.8}
+                            strokeDasharray={isExpanded ? "none" : "2 3"}
+                            strokeOpacity={isExpanded ? 0.9 : 0.35}
+                            className="transition-[stroke,stroke-opacity] duration-300"
                           />
 
-                          <circle
-                            r={isSubSelected ? 2.6 : 2}
-                            fill={
-                              isSubSelected
-                                ? "var(--bg-primary)"
-                                : categoryMeta[parent.category].dotColor
+                          <g
+                            transform={`translate(${child.x}, ${child.y})`}
+                            onClick={() => handleSelectSub(parent.id, child.id)}
+                            className="cursor-pointer focus-visible:outline-none [&:focus-visible_.focus-ring]:opacity-100"
+                            role={isExpanded ? "button" : undefined}
+                            tabIndex={isExpanded ? 0 : -1}
+                            aria-hidden={!isExpanded}
+                            aria-pressed={isExpanded ? isSubSelected : undefined}
+                            aria-label={
+                              isExpanded
+                                ? `Sub-simpul ${child.label} di bawah ${parent.label}`
+                                : undefined
                             }
-                            opacity={isExpanded ? 1 : 0.65}
-                          />
-
-                          {/* Show sub-node labels cleanly when parent is active/focused */}
-                          {isExpanded && (
-                            <text
-                              x={child.labelDx}
-                              y={child.labelDy}
-                              textAnchor={child.labelAlign}
-                              className="select-none text-[10.5px] font-medium sm:text-[11px]"
+                            onKeyDown={(e) => {
+                              if (e.key === "Enter" || e.key === " ") {
+                                e.preventDefault();
+                                handleSelectSub(parent.id, child.id);
+                              }
+                            }}
+                          >
+                            <circle
+                              r={14}
+                              fill="none"
+                              stroke="var(--accent-gold)"
+                              strokeWidth="2"
+                              className="focus-ring opacity-0 transition-opacity"
+                            />
+                            <circle
+                              r={isSubSelected ? 9.5 : isExpanded ? 7.5 : 4.2}
                               fill={
                                 isSubSelected
-                                  ? "var(--accent-gold-bright)"
-                                  : "var(--text-secondary)"
+                                  ? "var(--brand-gold-btn)"
+                                  : "var(--bg-secondary)"
                               }
-                            >
-                              {child.label}
-                            </text>
-                          )}
+                              stroke={
+                                isExpanded
+                                  ? categoryMeta[parent.category].dotColor
+                                  : "var(--border-subtle)"
+                              }
+                              strokeWidth={isSubSelected ? 2 : 1.3}
+                              opacity={isExpanded ? 1 : 0.55}
+                              className="transition-[fill,stroke,opacity] duration-300"
+                            />
+                            <circle
+                              r={isSubSelected ? 2.8 : 2}
+                              fill={
+                                isSubSelected
+                                  ? "var(--text-on-gold)"
+                                  : categoryMeta[parent.category].dotColor
+                              }
+                              opacity={isExpanded ? 1 : 0.65}
+                            />
+
+                            {isExpanded && (
+                              <text
+                                x={child.labelDx}
+                                y={child.labelDy}
+                                textAnchor={child.labelAlign}
+                                paintOrder="stroke"
+                                stroke="var(--bg-primary)"
+                                strokeWidth="5"
+                                strokeLinejoin="round"
+                                className="select-none text-[12px] font-medium"
+                                fill={
+                                  isSubSelected
+                                    ? "var(--accent-gold-ink)"
+                                    : "var(--text-primary)"
+                                }
+                              >
+                                {child.label}
+                              </text>
+                            )}
+                          </g>
                         </g>
-                      </g>
-                    );
-                  })}
-                </g>
-              );
-            })}
+                      );
+                    })}
 
-            {/* Level-1 Domain Nodes */}
+                    {/* Parent Domain Node */}
+                    <g
+                      transform={`translate(${parent.x}, ${parent.y})`}
+                      onClick={() => handleSelectParent(parent.id)}
+                      className="cursor-pointer focus-visible:outline-none [&:focus-visible_.focus-ring]:opacity-100"
+                      role="button"
+                      tabIndex={0}
+                      aria-pressed={isSelected}
+                      aria-label={`Bidang ${parent.label}`}
+                      onKeyDown={(e) => {
+                        if (e.key === "Enter" || e.key === " ") {
+                          e.preventDefault();
+                          handleSelectParent(parent.id);
+                        }
+                      }}
+                    >
+                      <circle
+                        r={r + 10}
+                        fill="none"
+                        stroke="var(--accent-gold)"
+                        strokeWidth="2"
+                        className="focus-ring opacity-0 transition-opacity"
+                      />
+
+                      {(isSelected || isParentOfActiveSub) && (
+                        <circle
+                          r={r + 7}
+                          fill="none"
+                          stroke="var(--accent-gold)"
+                          strokeWidth="1.2"
+                          strokeDasharray="3 4"
+                        />
+                      )}
+
+                      <circle
+                        r={r}
+                        fill={
+                          isSelected
+                            ? "var(--brand-gold-btn)"
+                            : isParentOfActiveSub
+                            ? "var(--bg-elevated)"
+                            : "var(--bg-secondary)"
+                        }
+                        stroke={
+                          isConnected
+                            ? categoryMeta[parent.category].dotColor
+                            : "var(--border-subtle)"
+                        }
+                        strokeWidth={isSelected || isParentOfActiveSub ? 2.2 : 1.5}
+                        opacity={isConnected ? 1 : 0.5}
+                        className="transition-[fill,stroke,opacity] duration-300"
+                      />
+
+                      <circle
+                        r={isCore ? 5.5 : 4}
+                        fill={
+                          isSelected
+                            ? "var(--text-on-gold)"
+                            : categoryMeta[parent.category].dotColor
+                        }
+                      />
+
+                      <text
+                        y={parent.labelYOffset}
+                        textAnchor="middle"
+                        paintOrder="stroke"
+                        stroke="var(--bg-primary)"
+                        strokeWidth="6"
+                        strokeLinejoin="round"
+                        className="select-none text-[13px] font-semibold"
+                        fill={
+                          isSelected || isParentOfActiveSub
+                            ? "var(--accent-gold-ink)"
+                            : "var(--text-primary)"
+                        }
+                        opacity={isConnected ? 1 : 0.6}
+                      >
+                        {parent.label}
+                      </text>
+                    </g>
+                  </g>
+                );
+              })}
+            </svg>
+          </div>
+
+          {/* Quick-select domain pills */}
+          <div className="mt-3 flex flex-wrap gap-1.5 border-t border-[var(--border-subtle)] pt-3">
             {positionedNodes.map((node) => {
-              const isSelected = node.id === activeParentId && !activeSubId;
-              const isParentOfActiveSub =
-                node.id === activeParentId && Boolean(activeSubId);
-              const isConnected = isParentConnectedToFocus(node.id);
-              const isCore = node.id === "kesadaran";
-              const r = isCore ? 24 : 18;
-
+              const active = node.id === activeParentId;
               return (
-                <g
+                <button
                   key={node.id}
-                  transform={`translate(${node.x}, ${node.y})`}
+                  type="button"
+                  aria-pressed={active}
                   onClick={() => handleSelectParent(node.id)}
-                  onMouseEnter={() => setHoveredParentId(node.id)}
-                  onMouseLeave={() => setHoveredParentId(null)}
-                  className="cursor-pointer outline-none"
-                  role="button"
-                  tabIndex={0}
-                  aria-label={`Bidang ${node.label}`}
-                  onKeyDown={(e) => {
-                    if (e.key === "Enter" || e.key === " ") {
-                      e.preventDefault();
-                      handleSelectParent(node.id);
-                    }
-                  }}
-                >
-                  {(isSelected || isParentOfActiveSub) && (
-                    <motion.circle
-                      r={r + 10}
-                      fill="none"
-                      stroke="var(--accent-gold)"
-                      strokeWidth="1.2"
-                      strokeDasharray="3 4"
-                      initial={{ scale: 0.9, opacity: 0.4 }}
-                      animate={{
-                        scale: [0.95, 1.07, 0.95],
-                        opacity: [0.45, 0.95, 0.45],
-                      }}
-                      transition={{
-                        duration: 3.2,
-                        repeat: Infinity,
-                        ease: "easeInOut",
-                      }}
-                    />
-                  )}
-
-                  <circle
-                    r={r}
-                    fill={
-                      isSelected
-                        ? "var(--accent-gold)"
-                        : isParentOfActiveSub
-                        ? "var(--bg-elevated)"
-                        : "var(--bg-secondary)"
-                    }
-                    stroke={
-                      isConnected
-                        ? categoryMeta[node.category].dotColor
-                        : "var(--border-subtle)"
-                    }
-                    strokeWidth={isSelected || isParentOfActiveSub ? 2.2 : 1.4}
-                    opacity={isConnected ? 1 : 0.48}
-                    className="transition-all duration-300"
-                  />
-
-                  <circle
-                    r={isCore ? 5.5 : 4}
-                    fill={
-                      isSelected
-                        ? "var(--bg-primary)"
-                        : categoryMeta[node.category].dotColor
-                    }
-                  />
-
-                  <text
-                    y={r + 17}
-                    textAnchor="middle"
-                    className="select-none text-[11.5px] font-semibold transition-opacity duration-300 sm:text-[12.5px]"
-                    fill={
-                      isSelected || isParentOfActiveSub
-                        ? "var(--accent-gold-bright)"
-                        : "var(--text-primary)"
-                    }
-                    opacity={isConnected ? 1 : 0.55}
-                  >
-                    {node.label}
-                  </text>
-                </g>
-              );
-            })}
-          </svg>
-        </div>
-
-        {/* Quick-select domain pills (great for mobile) */}
-        <div className="mt-3 flex flex-wrap gap-1.5 border-t border-[var(--border-subtle)] pt-3">
-          {positionedNodes.map((node) => {
-            const active = node.id === activeParentId;
-            return (
-              <button
-                key={node.id}
-                type="button"
-                onClick={() => handleSelectParent(node.id)}
-                className={`rounded-full border px-3 py-1 text-xs transition-all ${
-                  active
-                    ? "border-[var(--accent-gold)] bg-[var(--accent-gold)] font-semibold text-[#091a2e]"
-                    : "border-[var(--border-subtle)] bg-transparent text-[var(--text-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]"
-                }`}
-              >
-                {node.label}
-              </button>
-            );
-          })}
-        </div>
-      </div>
-
-      {/* Nested Reflection Detail Panel */}
-      <div className="surface-card flex flex-col justify-between rounded-2xl p-6 sm:p-8 lg:col-span-5">
-        <AnimatePresence mode="wait">
-          <motion.div
-            key={`${activeParent.id}-${activeSub?.id ?? "root"}`}
-            initial={{ opacity: 0, y: 10 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -8 }}
-            transition={{ duration: 0.24 }}
-            className="flex h-full flex-col justify-between gap-6"
-          >
-            <div>
-              {/* Breadcrumb & Category */}
-              <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-                <span
-                  className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-[11px] font-medium tracking-wide ${
-                    categoryMeta[activeParent.category].badgeClass
+                  className={`rounded-full border px-3 py-1.5 text-xs transition-colors ${
+                    active
+                      ? "border-[var(--accent-gold)] bg-[var(--brand-gold-btn)] font-semibold text-[var(--text-on-gold)]"
+                      : "border-[var(--border-subtle)] bg-transparent text-[var(--text-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]"
                   }`}
                 >
-                  <Sparkles className="h-3 w-3" />
-                  {categoryMeta[activeParent.category].label}
-                </span>
+                  {node.label}
+                </button>
+              );
+            })}
+          </div>
+        </div>
 
-                <div className="flex items-center gap-1 font-mono text-[10px] uppercase tracking-wider text-[var(--text-muted)]">
-                  <button
-                    type="button"
-                    onClick={() => handleSelectParent(activeParent.id)}
-                    className={`transition-colors hover:text-[var(--accent-gold)] ${
-                      !activeSub ? "text-[var(--accent-gold)]" : ""
+        {/* Nested Reflection Detail Panel */}
+        <div
+          aria-live="polite"
+          className="surface-card flex flex-col justify-between rounded-3xl p-6 sm:p-8 xl:col-span-5"
+        >
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={`${activeParent.id}-${activeSub?.id ?? "root"}`}
+              initial={{ opacity: 0, y: 8 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -6 }}
+              transition={{ duration: 0.18 }}
+              className="flex h-full flex-col justify-between gap-6"
+            >
+              <div>
+                <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+                  <span
+                    className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-medium tracking-wide ${
+                      categoryMeta[activeParent.category].badgeClass
                     }`}
                   >
-                    {activeParent.label}
-                  </button>
-                  {activeSub && (
-                    <>
-                      <ChevronRight className="h-3 w-3" />
-                      <span className="text-[var(--accent-gold)]">
-                        {activeSub.label}
-                      </span>
-                    </>
-                  )}
-                </div>
-              </div>
-
-              <h3 className="font-serif text-3xl font-semibold tracking-tight text-[var(--text-primary)] sm:text-4xl">
-                {displayedTitle}
-              </h3>
-
-              <p className="mt-2 text-sm font-medium text-[var(--accent-gold)]">
-                {displayedShort}
-              </p>
-
-              <p className="mt-3 text-sm leading-relaxed text-[var(--text-secondary)] sm:text-[15px]">
-                {displayedReflection}
-              </p>
-
-              <div className="mt-4 flex flex-wrap gap-1.5">
-                {displayedKeywords.map((kw) => (
-                  <span
-                    key={kw}
-                    className="rounded-md border border-[var(--border-subtle)] bg-[var(--bg-secondary)] px-2.5 py-1 text-xs text-[var(--text-secondary)]"
-                  >
-                    {kw}
+                    <Sparkles className="h-3 w-3" aria-hidden="true" />
+                    {categoryMeta[activeParent.category].label}
                   </span>
-                ))}
-              </div>
-            </div>
 
-            {/* Nested Sub-branches Selector */}
-            <div className="space-y-5 border-t border-[var(--border-subtle)] pt-5">
-              <div>
-                <div className="mb-2.5 flex items-center justify-between">
-                  <span className="flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.16em] text-[var(--accent-gold)]">
-                    <GitBranch className="h-3.5 w-3.5" />
-                    Cabang di dalam {activeParent.label}
-                  </span>
-                  {activeSub && (
+                  <div className="flex items-center gap-1 font-sans text-xs text-[var(--text-muted)]">
                     <button
                       type="button"
-                      onClick={() => setActiveSubId(null)}
-                      className="text-[11px] text-[var(--text-muted)] underline-offset-4 hover:text-[var(--accent-gold)] hover:underline"
+                      onClick={() => handleSelectParent(activeParent.id)}
+                      className={`transition-colors hover:text-[var(--accent-gold-ink)] ${
+                        !activeSub ? "font-semibold text-[var(--accent-gold-ink)]" : ""
+                      }`}
                     >
-                      Kembali ke induk
+                      {activeParent.label}
                     </button>
-                  )}
+                    {activeSub && (
+                      <>
+                        <ChevronRight className="h-3 w-3" aria-hidden="true" />
+                        <span className="font-semibold text-[var(--accent-gold-ink)]">
+                          {activeSub.label}
+                        </span>
+                      </>
+                    )}
+                  </div>
                 </div>
 
-                <div className="space-y-2">
-                  {activeParent.positionedChildren.map((child) => {
-                    const selected = activeSubId === child.id;
-                    return (
-                      <button
-                        key={child.id}
-                        type="button"
-                        onClick={() =>
-                          handleSelectSub(activeParent.id, child.id)
-                        }
-                        className={`flex w-full items-center justify-between gap-2 rounded-xl border px-3.5 py-2.5 text-left transition-all ${
-                          selected
-                            ? "border-[var(--accent-gold)] bg-[var(--accent-gold-soft)]"
-                            : "border-[var(--border-subtle)] bg-[var(--bg-secondary)]/60 hover:border-[var(--border-strong)]"
-                        }`}
-                      >
-                        <div>
-                          <div
-                            className={`text-xs font-semibold ${
-                              selected
-                                ? "text-[var(--accent-gold-bright)]"
-                                : "text-[var(--text-primary)]"
-                            }`}
-                          >
-                            {child.label}
-                          </div>
-                          <div className="mt-0.5 text-[11px] text-[var(--text-muted)] line-clamp-1">
-                            {child.shortDesc}
-                          </div>
-                        </div>
-                        <ChevronRight
-                          className={`h-3.5 w-3.5 shrink-0 ${
-                            selected
-                              ? "text-[var(--accent-gold)]"
-                              : "text-[var(--text-muted)]"
-                          }`}
-                        />
-                      </button>
-                    );
-                  })}
-                </div>
-              </div>
+                <h3 className="font-serif text-3xl font-semibold tracking-[-0.01em] text-[var(--text-primary)]">
+                  {displayedTitle}
+                </h3>
 
-              {/* Cross-domain Connections */}
-              <div>
-                <div className="mb-2 flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--text-muted)]">
-                  <Compass className="h-3.5 w-3.5 text-[var(--accent-gold)]" />
-                  Terhubung Lintas Bidang ({activeConnections.length})
-                </div>
-                <div className="flex flex-wrap gap-1.5">
-                  {activeConnections.map((conn) => (
-                    <button
-                      key={conn.id}
-                      type="button"
-                      onClick={() => handleSelectParent(conn.id)}
-                      className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-secondary)]/50 px-2.5 py-1 text-[11px] text-[var(--text-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--accent-gold)]"
-                      title={conn.relation}
+                <p className="mt-2 text-sm font-medium text-[var(--accent-gold-ink)]">
+                  {displayedShort}
+                </p>
+
+                <p className="mt-3 text-[15px] leading-relaxed text-[var(--text-secondary)]">
+                  {displayedReflection}
+                </p>
+
+                <div className="mt-4 flex flex-wrap gap-1.5">
+                  {displayedKeywords.map((kw) => (
+                    <span
+                      key={kw}
+                      className="rounded-md border border-[var(--border-subtle)] bg-[var(--bg-secondary)] px-2.5 py-1 text-xs text-[var(--text-secondary)]"
                     >
-                      {conn.label}
-                    </button>
+                      {kw}
+                    </span>
                   ))}
                 </div>
               </div>
-            </div>
-          </motion.div>
-        </AnimatePresence>
+
+              {/* Nested Sub-branches Selector */}
+              <div className="space-y-5 border-t border-[var(--border-subtle)] pt-5">
+                <div>
+                  <div className="mb-2.5 flex items-center justify-between gap-2">
+                    <span className="flex items-center gap-1.5 font-sans text-xs font-semibold uppercase tracking-[0.12em] text-[var(--accent-gold-ink)]">
+                      <GitBranch className="h-3.5 w-3.5" aria-hidden="true" />
+                      Cabang di dalam {activeParent.label}
+                    </span>
+                    {activeSub && (
+                      <button
+                        type="button"
+                        onClick={() => setActiveSubId(null)}
+                        className="text-xs text-[var(--text-muted)] underline-offset-4 hover:text-[var(--accent-gold-ink)] hover:underline"
+                      >
+                        Kembali ke induk
+                      </button>
+                    )}
+                  </div>
+
+                  <div className="space-y-2">
+                    {activeParent.positionedChildren.map((child) => {
+                      const selected = activeSubId === child.id;
+                      return (
+                        <button
+                          key={child.id}
+                          type="button"
+                          aria-pressed={selected}
+                          onClick={() =>
+                            handleSelectSub(activeParent.id, child.id)
+                          }
+                          className={`flex w-full items-center justify-between gap-2 rounded-xl border px-3.5 py-2.5 text-left transition-colors ${
+                            selected
+                              ? "border-[var(--accent-gold)] bg-[var(--accent-gold-soft)]"
+                              : "border-[var(--border-subtle)] bg-[var(--bg-secondary)]/60 hover:border-[var(--border-strong)]"
+                          }`}
+                        >
+                          <div>
+                            <div
+                              className={`text-sm font-semibold ${
+                                selected
+                                  ? "text-[var(--accent-gold-ink)]"
+                                  : "text-[var(--text-primary)]"
+                              }`}
+                            >
+                              {child.label}
+                            </div>
+                            <div className="mt-0.5 line-clamp-1 text-xs text-[var(--text-muted)]">
+                              {child.shortDesc}
+                            </div>
+                          </div>
+                          <ChevronRight
+                            className={`h-4 w-4 shrink-0 ${
+                              selected
+                                ? "text-[var(--accent-gold-ink)]"
+                                : "text-[var(--text-muted)]"
+                            }`}
+                            aria-hidden="true"
+                          />
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+
+                {/* Cross-domain Connections */}
+                <div>
+                  <div className="mb-2 flex items-center gap-1.5 font-sans text-xs font-semibold uppercase tracking-[0.12em] text-[var(--text-muted)]">
+                    <Compass
+                      className="h-3.5 w-3.5 text-[var(--accent-gold-ink)]"
+                      aria-hidden="true"
+                    />
+                    Terhubung Lintas Bidang ({activeConnections.length})
+                  </div>
+                  <div className="flex flex-wrap gap-1.5">
+                    {activeConnections.map((conn) => (
+                      <button
+                        key={conn.id}
+                        type="button"
+                        onClick={() => handleSelectParent(conn.id)}
+                        className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-secondary)]/50 px-2.5 py-1 text-xs text-[var(--text-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--accent-gold-ink)]"
+                        title={conn.relation}
+                      >
+                        {conn.label}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </motion.div>
+          </AnimatePresence>
+        </div>
       </div>
     </div>
   );
