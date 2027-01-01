@@ -10,7 +10,7 @@ export interface GraphNode {
   id: string;
   label: string;
   category: "inti" | "logika" | "batin" | "penyembuhan" | "ekspresi";
-  angleDeg?: number; // radial angle around center for level-1 nodes
+  angleDeg?: number;
   shortDesc: string;
   reflection: string;
   keywords: string[];
@@ -25,131 +25,54 @@ export interface GraphEdge {
 
 export const siteConfig = {
   name: "Teras Makna",
+  fullName: "Teras Makna Indonesia",
   subtitle: "Ruang Refleksi & Kolaborasi",
   domain: "terasmakna.id",
   url: "https://terasmakna.id",
   tagline:
-    "Ruang temu lintas generasi, ilmu, dan karya untuk merawat kesadaran hidup.",
+    "Ruang untuk Mengenal Diri, Bertumbuh, Berkarya, dan Menghidupi Makna.",
+  shortQuote:
+    "Tidak harus menjadi siapa-siapa untuk bisa hadir. Tidak harus mengetahui segalanya untuk bisa berbagi. Kita hanya perlu bersedia saling mendengarkan dan bertumbuh bersama.",
   description:
-    "Komunitas ruang aman lintas generasi dan lintas bidang yang mempertemukan sains, filsafat, spiritualitas, dan karya seni dalam dialog setara untuk merawat kesadaran hidup.",
+    "Teras Makna adalah ruang pertumbuhan dan ekosistem kolaborasi manusia yang mempertemukan pengetahuan, pengalaman, kreativitas, psikologi, nilai kehidupan, dan spiritualitas.",
 
   /**
    * Tautan Komunitas & Kontak
-   * Ganti placeholder di bawah ini dengan tautan resmi Teras Makna.
+   * Ganti telegramCommunity dengan invite link grup Telegram resmi Teras Makna.
    */
   links: {
-    whatsappCommunity: "https://chat.whatsapp.com/IJiiPCezbb24PSAjhhNvwv",
+    telegramCommunity: "https://t.me/terasmakna",
     instagram: "https://instagram.com/terasmakna.id",
     email: "halo@terasmakna.id",
     github: "https://github.com/Teras-Makna",
   },
 
+  nav: [
+    { href: "/", label: "Beranda" },
+    { href: "/tentang", label: "Tentang" },
+    { href: "/ekosistem", label: "Ekosistem" },
+    { href: "/komunitas", label: "Komunitas" },
+    { href: "/program", label: "Program" },
+    { href: "/nilai", label: "Nilai" },
+    { href: "/perjalanan", label: "Perjalanan" },
+  ],
+
   /**
    * Endpoint Form Waitlist (Opsional)
    * Isi dengan endpoint Formspree (misal: "https://formspree.io/f/xxxxxx")
-   * atau biarkan kosong ("") untuk mode preview lokal sementara.
+   * atau biarkan kosong ("") untuk mode konfirmasi lokal.
    */
   waitlistEndpoint: "",
 
-  philosophy: {
-    teras: {
-      title: "Teras",
-      essence: "Ruang Terbuka yang Cair & Setara",
-      description:
-        "Simbol ruang terbuka yang cair, setara, dan hangat tanpa sekat senioritas maupun gelar akademik.",
-    },
-    makna: {
-      title: "Makna",
-      essence: "Titik Temu Utuh Kehidupan",
-      description:
-        "Titik temu antara logika (sains & sosial), kedalaman batin (filsafat & spiritualitas), dan ekspresi diri (seni & karya) untuk memahami kehidupan secara utuh.",
-    },
+  memberEmailBenefit: {
+    badge: "Identitas Resmi Anggota",
+    title: "Dapatkan Email Komunitas Pribadi",
+    example: "username@terasmakna.id",
+    description:
+      "Setiap sahabat yang bergabung bersama Teras Makna berkesempatan mendapatkan alamat email khusus berakhiran @terasmakna.id — sebagai identitas personal untuk korespondensi, publikasi esai, dan kolaborasi lintas karya di dalam ekosistem kami.",
   },
 
-  purpose: {
-    title: "Tujuan Utama",
-    content:
-      "Membangun ruang aman lintas generasi dan lintas bidang yang mengubah wawasan, keresahan hidup, serta bakat/potensi kreatif setiap individu menjadi jati diri yang berkesadaran dan berperan nyata bagi kehidupan.",
-  },
-
-  vision: {
-    title: "Visi",
-    content:
-      "Menjadi ekosistem belajar dan bertumbuh bersama yang memadukan ketajaman nalar, keluhuran rasa spiritual, dan keunikan karya seni untuk melahirkan manusia yang utuh dan berkesadaran.",
-  },
-
-  missions: [
-    {
-      number: "01",
-      title: "Menyediakan Ruang Dialog Setara",
-      description:
-        "Menghubungkan anak muda dan para sepuh dalam obrolan membumi berbasis keresahan dan pengalaman hidup nyata.",
-      pillar: "Dialog Lintas Generasi",
-    },
-    {
-      number: "02",
-      title: "Menjembatani Ilmu & Spiritualitas",
-      description:
-        "Mempertemukan berbagai sudut pandang (neurosains, filsafat, sufisme, ekonomi, dan sospol) sebagai alat memahami kehidupan secara jernih, bukan ajang pamer kepintaran.",
-      pillar: "Sintesis Pengetahuan",
-    },
-    {
-      number: "03",
-      title: "Mengasah Bakat Menjadi Jati Diri",
-      description:
-        "Mewadahi pemuda berbakat (seniman, pelukis, penulis, pemusik) agar potensi unik mereka terhubung dengan kesadaran spiritual dan tidak berhenti sekadar menjadi hobi.",
-      pillar: "Ekspresi & Karya",
-    },
-    {
-      number: "04",
-      title: "Mendorong Dampak Nyata",
-      description:
-        "Menerjemahkan hasil refleksi dan kolaborasi lintas bidang menjadi perilaku sehari-hari serta karya yang bermanfaat bagi harmoni masyarakat sekitar.",
-      pillar: "Aksi & Harmoni",
-    },
-  ],
-
-  kopdar: {
-    badge: "Aktif Berjalan · Tatap Muka",
-    title: "Kopdar & Lingkar Dialog",
-    subtitle:
-      "Sebelum menjadi platform digital, Teras Makna lahir dan bernapas dari perjumpaan nyata — duduk melingkar, menyeduh percakapan jujur tanpa topeng gelar maupun jarak usia.",
-    highlights: [
-      {
-        label: "Tema Percakapan",
-        value: "Kesadaran, Filsafat, Sains & Spiritualitas",
-      },
-      {
-        label: "Format Pertemuan",
-        value: "Tatap Muka (Kopdar) & Diskusi Terbuka",
-      },
-      {
-        label: "Suasana Ruang",
-        value: "Setara, Cair, Tanpa Sekat Senioritas",
-      },
-      {
-        label: "Identitas Anggota",
-        value: "Email Komunitas username@terasmakna.id",
-      },
-    ],
-    memberEmailBenefit: {
-      badge: "Identitas Resmi Anggota",
-      title: "Dapatkan Email Komunitas Pribadi",
-      example: "username@terasmakna.id",
-      description:
-        "Setiap sahabat yang bergabung bersama Teras Makna berkesempatan mendapatkan alamat email khusus berakhiran @terasmakna.id — sebagai identitas personal untuk korespondensi, publikasi esai, dan kolaborasi lintas karya di dalam ekosistem kami.",
-    },
-    topics: [
-      "Kesadaran & Pikiran Manusia",
-      "Neurosains & Refleksi Batin",
-      "Filsafat Hidup & Eksistensi",
-      "Sufisme & Spiritualitas Membumi",
-      "Ekonomi, Sospol & Keresahan Zaman",
-      "Seni sebagai Jalan Pulang",
-    ],
-  },
-
-  ecosystem: [
+  ecosystemComingSoon: [
     {
       id: "ruang-tulis",
       status: "Segera Hadir",
@@ -158,7 +81,11 @@ export const siteConfig = {
       analogy: "Sebuah ruang esai mendalam seperti Medium & Substack",
       description:
         "Platform penulisan independen bagi anggota komunitas dan pemikir lintas disiplin untuk menuangkan refleksi, kajian sains-filsafat, catatan spiritualitas, hingga esai sosial secara tenang tanpa kebisingan algoritma.",
-      pillars: ["Esai Panjang & Kurasi", "Newsletter Reflektif", "Dialog Pembaca"],
+      pillars: [
+        "Esai Panjang & Kurasi",
+        "Newsletter Reflektif",
+        "Dialog Pembaca",
+      ],
     },
     {
       id: "ruang-pulih",
@@ -167,8 +94,12 @@ export const siteConfig = {
       title: "Ruang Pulih",
       analogy: "Pendamping interaktif layaknya Headspace & Fabulous",
       description:
-        "Aplikasi interaktif yang memadukan pendekatan neurosains, psikologi kontemplatif, dan kearifan spiritual untuk menemani proses penyembuhan diri, membangun kebiasaan sadar, dan merawat kesehatan mental sehari-hari.",
-      pillars: ["Jurnal & Refleksi Terpandu", "Ritual Harian Sadar", "Panduan Regulasi Batin"],
+        "Aplikasi interaktif yang memadukan pendekatan neurosains, psikologi kontemplatif, somatik (TRE & letting-in), dan kearifan spiritual untuk menemani proses penyembuhan diri dan merawat kesehatan mental sehari-hari.",
+      pillars: [
+        "Jurnal & Refleksi Terpandu",
+        "Ritual Harian Sadar",
+        "Panduan Regulasi Batin",
+      ],
     },
     {
       id: "ruang-karya",
@@ -177,8 +108,12 @@ export const siteConfig = {
       title: "Ruang Karya",
       analogy: "Galeri hidup bagi seniman, pelukis, penulis & pemusik",
       description:
-        "Wadah berekspresi dan berkolaborasi lintas disiplin yang menghubungkan bakat kreatif pemuda dengan kedalaman makna—mengubah karya dari sekadar hobi menjadi kontribusi nyata bagi harmoni sekitar.",
-      pillars: ["Pameran & Arsip Karya", "Kolaborasi Lintas Bidang", "Resonansi Komunitas"],
+        "Wadah berekspresi dan berkolaborasi lintas disiplin yang menghubungkan bakat kreatif dengan kedalaman makna—mengubah karya dari sekadar hobi menjadi kontribusi nyata bagi harmoni sekitar.",
+      pillars: [
+        "Pameran & Arsip Karya",
+        "Kolaborasi Lintas Bidang",
+        "Resonansi Komunitas",
+      ],
     },
   ],
 
@@ -188,7 +123,7 @@ export const siteConfig = {
         id: "kesadaran",
         label: "Kesadaran",
         category: "inti",
-        shortDesc: "Poros utama seluruh perjumpaan di Teras Makna.",
+        shortDesc: "Memahami diri dan kehidupan sebagai poros utama Teras Makna.",
         reflection:
           "Kesadaran bukan sekadar objek kajian, melainkan ruang hening tempat nalar, penyembuhan batin, rasa spiritual, dan karya saling bertemu secara utuh.",
         keywords: ["Consciousness", "Kehadiran Utuh", "Jati Diri"],
@@ -224,7 +159,7 @@ export const siteConfig = {
         label: "Filsafat",
         category: "batin",
         angleDeg: -90,
-        shortDesc: "Ketajaman bertanya dan keberanian menguji asumsi hidup.",
+        shortDesc: "Menggali makna, nilai, dan pertanyaan kehidupan.",
         reflection:
           "Filsafat di Teras Makna bukan ajang pamer istilah, melainkan pisau jernih untuk membedah keresahan hidup sehari-hari.",
         keywords: ["Nalar Kritis", "Eksistensi", "Etika"],
@@ -260,7 +195,7 @@ export const siteConfig = {
         label: "Spiritualitas & Sufisme",
         category: "batin",
         angleDeg: -30,
-        shortDesc: "Keluhuran rasa batin dan keterhubungan dengan yang hakiki.",
+        shortDesc: "Memahami hubungan manusia dengan Tuhan & dimensi batin.",
         reflection:
           "Menghadirkan kedalaman rasa, kerendahan hati, dan pengalaman batin yang membumi dalam laku hidup sehari-hari.",
         keywords: ["Sufisme", "Kontemplasi", "Keluhuran Rasa"],
@@ -296,7 +231,7 @@ export const siteConfig = {
         label: "Psikologi & Penyembuhan",
         category: "penyembuhan",
         angleDeg: 30,
-        shortDesc: "Merawat luka batin, sistem saraf, dan pemulihan diri yang utuh.",
+        shortDesc: "Memahami emosi, pengalaman, dan proses pemulihan diri.",
         reflection:
           "Menjembatani psikologi modern dan praktik penyembuhan diri—dari pelepasan trauma somatik (TRE) hingga seni menerima rasa (letting-in) secara sadar.",
         keywords: ["TRE", "Letting-In", "Penyembuhan Diri", "Somatik"],
@@ -332,7 +267,7 @@ export const siteConfig = {
         label: "Seni & Karya",
         category: "ekspresi",
         angleDeg: 90,
-        shortDesc: "Ekspresi otentik pelukis, penulis, pemusik, dan kreator.",
+        shortDesc: "Mengekspresikan gagasan, rasa, dan potensi kreatif.",
         reflection:
           "Ketika bakat terhubung dengan kesadaran, karya tidak berhenti sebagai hobi—ia menjadi jembatan makna bagi sesama.",
         keywords: ["Musik & Visual", "Sastra", "Ekspresi Diri"],
@@ -368,7 +303,7 @@ export const siteConfig = {
         label: "Ekonomi & Sospol",
         category: "logika",
         angleDeg: 150,
-        shortDesc: "Membaca realitas sosial dan dampaknya bagi harmoni bersama.",
+        shortDesc: "Memahami kehidupan sosial, sistem, dan kontribusi masyarakat.",
         reflection:
           "Kesadaran sejati tidak menjauh dari realitas; ia turun tangan membaca struktur sosial dan menghadirkan dampak nyata.",
         keywords: ["Realitas Sosial", "Harmoni", "Dampak Nyata"],
@@ -404,7 +339,7 @@ export const siteConfig = {
         label: "Neurosains",
         category: "logika",
         angleDeg: 210,
-        shortDesc: "Memetakan cara kerja otak, persepsi, dan emosi manusia.",
+        shortDesc: "Memahami otak, pikiran, dan perilaku manusia.",
         reflection:
           "Membantu kita memahami mekanisme biologis di balik pikiran, trauma, kebiasaan, dan pengalaman kontemplatif secara jernih.",
         keywords: ["Otak & Persepsi", "Neuroplastisitas", "Sains Kognitif"],
