@@ -9,7 +9,14 @@ import { TerasEmblem } from "@/components/SacredGeometry";
 export const metadata: Metadata = {
   title: "Tentang Teras Makna",
   description:
-    "Sebuah gagasan tentang manusia, pertumbuhan, filosofi nama Teras Makna, lima landasan filosofis, tujuh tujuan, dan empat lingkup dampak bagi kehidupan.",
+    "Sebuah gagasan tentang manusia, pertumbuhan, arti di balik nama Teras Makna, lima pijakan utama, tujuh tujuan, dan empat jejak kebaikan bagi kehidupan.",
+  alternates: { canonical: "/tentang/" },
+  openGraph: {
+    title: "Tentang Teras Makna Indonesia",
+    description:
+      "Arti nama, lima pijakan utama, tujuh tujuan, dan empat jejak kebaikan Teras Makna Indonesia.",
+    url: "/tentang/",
+  },
 };
 
 export default function TentangPage() {

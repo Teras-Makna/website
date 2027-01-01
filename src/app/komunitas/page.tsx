@@ -10,6 +10,13 @@ export const metadata: Metadata = {
   title: "Paguyuban Teras Makna",
   description:
     "Tidak harus hebat untuk bisa menjadi bagian dari Teras Makna. Kenali siapa yang tepat berada di sini, pintu masuk, manfaat, dan budaya paguyuban kami.",
+  alternates: { canonical: "/komunitas/" },
+  openGraph: {
+    title: "Paguyuban Teras Makna Indonesia",
+    description:
+      "Ruang perjumpaan setara tanpa jarak gelar maupun usia untuk belajar, berbagi, berkarya, dan bertumbuh bersama.",
+    url: "/komunitas/",
+  },
 };
 
 export default function KomunitasPage() {

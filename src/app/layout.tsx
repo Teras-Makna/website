@@ -46,32 +46,69 @@ export const metadata: Metadata = {
     template: `%s · ${siteConfig.name}`,
   },
   description: siteConfig.description,
+  applicationName: siteConfig.name,
+  authors: [{ name: siteConfig.fullName, url: siteConfig.url }],
+  creator: siteConfig.fullName,
+  publisher: siteConfig.fullName,
+  category: "community",
+  alternates: {
+    canonical: "/",
+    languages: {
+      "id-ID": "/",
+    },
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
+  manifest: "/manifest.webmanifest",
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icon-512.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: [
+      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+    ],
+  },
   keywords: [
     "Teras Makna",
-    "komunitas filsafat",
-    "kesadaran",
-    "neurosains",
-    "spiritualitas",
-    "psikologi",
-    "penyembuhan diri",
+    "Teras Makna Indonesia",
+    "paguyuban Bojonegoro",
+    "ruang tumbuh diri",
+    "kesadaran diri",
+    "ilmu jiwa",
+    "pemulihan diri",
     "TRE",
     "letting-in",
-    "Bojonegoro",
-    "ruang refleksi",
+    "tasawuf",
+    "filsafat",
+    "ilmu otak dan saraf",
+    "kopdar Bojonegoro",
+    "ruang merenung",
   ],
   openGraph: {
     title: `${siteConfig.name} — ${siteConfig.subtitle}`,
     description: siteConfig.tagline,
     url: siteConfig.url,
-    siteName: siteConfig.name,
+    siteName: siteConfig.fullName,
     locale: "id_ID",
     type: "website",
     images: [
       {
-        url: "/images/logo-teras-makna.jpg",
-        width: 1024,
-        height: 571,
-        alt: "Teras Makna — Ruang Refleksi & Kolaborasi",
+        url: "/images/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Teras Makna — Ruang Merenung & Berkarya Bersama",
       },
     ],
   },
@@ -79,7 +116,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${siteConfig.name} — ${siteConfig.subtitle}`,
     description: siteConfig.tagline,
-    images: ["/images/logo-teras-makna.jpg"],
+    images: ["/images/og-image.jpg"],
   },
 };
 
@@ -104,6 +141,48 @@ const themeInitScript = `
 })();
 `;
 
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${siteConfig.url}/#organization`,
+      name: siteConfig.fullName,
+      alternateName: siteConfig.name,
+      url: siteConfig.url,
+      logo: {
+        "@type": "ImageObject",
+        url: `${siteConfig.url}/icon-512.png`,
+        width: 512,
+        height: 512,
+      },
+      image: `${siteConfig.url}/images/og-image.jpg`,
+      description: siteConfig.description,
+      email: siteConfig.links.email,
+      foundingLocation: {
+        "@type": "Place",
+        name: "Bojonegoro, Jawa Timur, Indonesia",
+      },
+      sameAs: [
+        siteConfig.links.telegramCommunity,
+        siteConfig.links.instagram,
+        siteConfig.links.github,
+      ],
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${siteConfig.url}/#website`,
+      url: siteConfig.url,
+      name: siteConfig.fullName,
+      description: siteConfig.tagline,
+      inLanguage: "id-ID",
+      publisher: {
+        "@id": `${siteConfig.url}/#organization`,
+      },
+    },
+  ],
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -118,6 +197,10 @@ export default function RootLayout({
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
       </head>
       <body className="antialiased">
         <ThemeProvider>

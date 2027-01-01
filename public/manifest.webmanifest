@@ -1,0 +1,28 @@
+{
+  "name": "Teras Makna Indonesia",
+  "short_name": "Teras Makna",
+  "description": "Ruang untuk Mengenal Diri, Bertumbuh, Berkarya, dan Menghidupi Makna.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "lang": "id",
+  "background_color": "#091a2e",
+  "theme_color": "#091a2e",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

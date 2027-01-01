@@ -10,6 +10,13 @@ export const metadata: Metadata = {
   title: "Akar & Perjalanan · Berawal dari Bojonegoro",
   description:
     "Berawal dari Bojonegoro, bertumbuh bersama manusia, bergerak menuju kehidupan yang lebih bermakna.",
+  alternates: { canonical: "/perjalanan/" },
+  openGraph: {
+    title: "Akar & Perjalanan dari Bojonegoro · Teras Makna",
+    description:
+      "Kisah asal-usul Teras Makna dari Bojonegoro dan enam tahap perjalanan bertumbuh menuju kehidupan bermakna.",
+    url: "/perjalanan/",
+  },
 };
 
 export default function PerjalananPage() {

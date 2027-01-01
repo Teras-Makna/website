@@ -16,6 +16,13 @@ export const metadata: Metadata = {
   title: "Mari Bergabung",
   description:
     "Bergabung bersama Teras Makna di grup Telegram, dapatkan alamat surel namamu@terasmakna.id, dan ikuti kabar pembukaan ruang digital kami.",
+  alternates: { canonical: "/bergabung/" },
+  openGraph: {
+    title: "Mari Bergabung · Teras Makna Indonesia",
+    description:
+      "Gabung grup Telegram resmi Teras Makna untuk obrolan harian, kabar kopdar, dan alamat surel @terasmakna.id.",
+    url: "/bergabung/",
+  },
 };
 
 export default function BergabungPage() {

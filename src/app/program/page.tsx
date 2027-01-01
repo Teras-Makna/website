@@ -9,6 +9,13 @@ export const metadata: Metadata = {
   title: "Agenda & Kegiatan",
   description:
     "Tujuh ragam kegiatan Teras Makna: belajar bersama, perenungan diri, bengkel karya, kopdar warga, pendampingan, pameran karya, dan aksi sosial gotong royong.",
+  alternates: { canonical: "/program/" },
+  openGraph: {
+    title: "Agenda & Kegiatan · Teras Makna Indonesia",
+    description:
+      "Tujuh ragam kegiatan dan kopdar tatap muka lintas bidang di Teras Makna Indonesia.",
+    url: "/program/",
+  },
 };
 
 export default function ProgramPage() {

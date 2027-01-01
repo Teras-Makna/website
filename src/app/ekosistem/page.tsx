@@ -11,6 +11,13 @@ export const metadata: Metadata = {
   title: "Ruang Tumbuh Teras Makna",
   description:
     "Enam ruang pertumbuhan yang saling terhubung, peta jejaring makna 7 sudut pandang, dan rencana wadah digital Teras Makna.",
+  alternates: { canonical: "/ekosistem/" },
+  openGraph: {
+    title: "Ruang Tumbuh & Peta Jejaring Makna · Teras Makna",
+    description:
+      "Jelajahi 6 ruang tumbuh, peta keterhubungan 7 sudut pandang (termasuk ilmu jiwa, TRE & letting-in), dan wadah digital Ruang Tulis, Ruang Pulih, serta Ruang Karya.",
+    url: "/ekosistem/",
+  },
 };
 
 const productIcons = {

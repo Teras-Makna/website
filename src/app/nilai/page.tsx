@@ -8,7 +8,14 @@ import { Reveal } from "@/components/Reveal";
 export const metadata: Metadata = {
   title: "Nilai & Prinsip",
   description:
-    "Delapan prinsip fondasi dan tujuh nilai kebersamaan Teras Makna Indonesia untuk merawat ruang yang aman, kritis, inklusif, dan bermartabat.",
+    "Delapan prinsip fondasi dan tujuh nilai kebersamaan Teras Makna Indonesia untuk merawat ruang yang aman, jernih, terbuka, dan bermartabat.",
+  alternates: { canonical: "/nilai/" },
+  openGraph: {
+    title: "Nilai & Prinsip · Teras Makna Indonesia",
+    description:
+      "Pegangan budaya dan etika perjumpaan Teras Makna untuk merawat ruang belajar yang aman dan setara.",
+    url: "/nilai/",
+  },
 };
 
 export default function NilaiPage() {
